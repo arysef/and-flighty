@@ -1,0 +1,2 @@
+-dontwarn com.google.errorprone.annotations.**
+-keep class dev.airframe.**Test { *; }

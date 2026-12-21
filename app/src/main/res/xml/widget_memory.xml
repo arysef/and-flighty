@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialLayout="@layout/trip_tile"
+    android:minWidth="220dp" android:minHeight="110dp"
+    android:minResizeWidth="104dp" android:minResizeHeight="58dp"
+    android:previewImage="@drawable/widget_memory"
+    android:resizeMode="horizontal|vertical" android:updatePeriodMillis="1800000"
+    android:description="@string/widget_memory_summary" android:widgetCategory="home_screen|keyguard"/>

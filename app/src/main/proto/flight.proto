@@ -1,0 +1,1414 @@
+// A selective projection of swiftyspiffy/flighty-mcp at cf2fe370414fc84067f17a91d80a11bbd498e2de.
+// MIT, Copyright (c) 2026 Cole Jelinek. See THIRD_PARTY.md and assets/flighty-mcp.LICENSE.
+// Field numbers are stable on the wire. Only explicit flight changes are encoded for account sync.
+syntax = "proto3";
+package dev.airframe.wire;
+option java_outer_classname = "Wire";
+import "google/protobuf/timestamp.proto";
+
+message SyncRequestProto {
+  repeated SyncChangeRequestProto changes = 1;
+}
+
+message SyncChangeRequestProto {
+  google.protobuf.Timestamp timestamp = 1;
+  oneof change {
+    AirlineSearchFeedbackAction airline_search_feedback_action = 3;
+    AirportSearchFeedbackAction airport_search_feedback_action = 4;
+    FlightFeedbackReportAction flight_feedback_report_action = 16;
+    FlightSearchFeedbackChangeAction flight_search_feedback_change_action = 17;
+    AircraftTypeSearchFeedbackAction aircraft_type_search_feedback_action = 32;
+    ConnectedFriendPushSettingChangeAction connected_friend_push_setting_change_action = 5;
+    ConnectedFriendRelationshipHideChangeAction connected_friend_relationship_hide_change_action = 7;
+    EmailForwardingAddAction email_forwarding_add_action = 9;
+    EmailForwardingRemoveAction email_forwarding_remove_action = 10;
+    FlightDeleteAction flight_delete_action = 11;
+    FlightArchiveAction flight_archive_action = 12;
+    FlightUnarchiveAction flight_unarchive_action = 13;
+    FlightSetMineAction flight_set_mine_action = 14;
+    FlightUnsetMineAction flight_unset_mine_action = 15;
+    ProfileUpdateDetailsAction profile_update_details_action = 20;
+    ProfileUploadAvatarAction profile_upload_avatar_action = 21;
+    TicketInfoAction ticket_info_action = 24;
+    DeleteTripitAccountAction delete_tripit_account_action = 25;
+    FlightDeleteBulkChangeAction flight_delete_bulk_change_action = 29;
+    UserFlightNoteUploadChangeAction user_flight_note_upload_change_action = 31;
+    ManualFlightChangeAction manual_flight_change_action = 33;
+    DeleteManualFlightAction delete_manual_flight_action = 34;
+    ResendVerificationEmail resend_verification_email = 35;
+    CreateFavoriteAirportAction create_favorite_airport_action = 38;
+    UpdateFavoriteAirportAction update_favorite_airport_action = 39;
+    DeleteFavoriteAirportAction delete_favorite_airport_action = 40;
+    ConnectedFriendRelationshipRevokeChangeAction connected_friend_relationship_revoke_change_action = 41;
+    UserDetailsUpdateAction user_details_update_action = 43;
+    ProfileRemoveAvatarAction profile_remove_avatar_action = 45;
+    WhenToLeavePlanChangeAction when_to_leave_plan_change_action = 46;
+  }
+}
+
+message CreateFavoriteAirportAction {
+  optional string airport_id = 1;
+  optional int32 notifications = 2;
+}
+message UpdateFavoriteAirportAction {
+  optional string airport_id = 1;
+  optional int32 notifications = 2;
+}
+message DeleteFavoriteAirportAction {
+  optional string airport_id = 1;
+}
+
+message RemoteFavoriteAirport {
+  optional string id = 1;
+  RemoteAirport airport = 2;
+  optional int32 notifications = 3;
+  google.protobuf.Timestamp created = 4;
+  google.protobuf.Timestamp updated = 5;
+  google.protobuf.Timestamp deleted = 6;
+}
+
+message FlightDeleteAction {
+  optional string flight_id = 1;
+  optional string owner_user_id = 2;
+}
+
+message FlightArchiveAction {
+  optional string flight_id = 1;
+  optional string owner_user_id = 2;
+}
+
+message FlightUnarchiveAction {
+  optional string flight_id = 1;
+  optional string owner_user_id = 2;
+}
+
+message FlightSetMineAction {
+  optional string flight_id = 1;
+}
+
+message FlightUnsetMineAction {
+  optional string flight_id = 1;
+}
+
+message TicketInfoAction {
+  optional string flight_id = 1;
+  optional string pnr = 2;
+  optional string seat_number = 3;
+  optional int32 seat_position = 4;
+  optional int32 cabin_class = 5;
+  optional int32 flight_reason = 6;
+}
+
+message UserFlightNoteUploadChangeAction {
+  optional string flight_id = 1;
+  optional string note = 2;
+}
+
+message ManualFlightChangeAction {
+  optional string flight_id = 1;
+  optional string flight_number = 2;
+  optional string departure_airport_id = 3;
+  optional string departure_terminal = 4;
+  optional string departure_gate = 5;
+  google.protobuf.Timestamp departure_gate_original = 6;
+  google.protobuf.Timestamp departure_gate_actual = 7;
+  google.protobuf.Timestamp departure_runway_original = 8;
+  google.protobuf.Timestamp departure_runway_actual = 9;
+  optional string arrival_scheduled_airport_id = 10;
+  optional string arrival_actual_airport_id = 11;
+  optional string arrival_terminal = 12;
+  optional string arrival_gate = 13;
+  google.protobuf.Timestamp arrival_gate_original = 14;
+  google.protobuf.Timestamp arrival_gate_actual = 15;
+  google.protobuf.Timestamp arrival_runway_original = 16;
+  google.protobuf.Timestamp arrival_runway_actual = 17;
+  optional string airline_id = 18;
+  optional string equipment_id = 19;
+  optional string tail_number = 20;
+  optional string original_flight_id = 21;
+  optional uint32 distance_km = 22;
+  optional bool is_canceled = 23;
+}
+
+message DeleteManualFlightAction {
+  optional string flight_id = 1;
+  optional string owner_user_id = 2;
+}
+
+message SubscribeFlightResponseProto {
+  RemoteUserFlight user_flight = 1;
+}
+
+message SyncResponseProto {
+  SyncResponseProtoSyncPagination pagination = 1;
+  repeated SyncResponseData data = 2;
+}
+
+message SyncResponseProtoSyncPagination {
+  optional string next_url = 1;
+  optional bool more_data = 2;
+}
+
+message SyncResponseData {
+  RemoteAirport remote_airport = 1;
+  RemoteAirline remote_airline = 2;
+  RemoteConnectedFriendPushSetting remote_connected_friend_push_setting = 3;
+  RemoteConnectedFriendRelationship remote_connected_friend_relationship = 4;
+  RemoteConnection remote_connection = 5;
+  RemoteEmailForwardingAddress remote_email_forwarding_address = 7;
+  RemoteProfile remote_profile = 8;
+  RemoteSubscription remote_subscription = 11;
+  RemoteTicket remote_ticket = 12;
+  RemoteTripitAccount remote_tripit_account = 13;
+  RemoteUser remote_user = 14;
+  RemoteUserFlight remote_user_flight = 15;
+  RemoteMetroArea remote_metro_area = 19;
+  RemoteInitialPersonalizationSettings remote_initial_personalization_settings = 20;
+  RemoteAircraftType remote_aircraft_type = 22;
+  RemoteUserFlightNote remote_user_flight_note = 21;
+  RemoteUserManualFlight remote_user_manual_flight = 23;
+  RemoteFavoriteAirport remote_favorite_airport = 24;
+  RemoteConnectionSteps remote_connection_steps = 25;
+  RemoteUserDetails remote_user_details = 26;
+  RemoteWhenToLeavePlan remote_when_to_leave_plan = 27;
+}
+
+message RemoteAirport {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional string timezone = 5;
+  RemoteLocation location = 6;
+  optional string city = 7;
+  optional string country = 8;
+  optional string country_code = 9;
+  optional string region = 10;
+  google.protobuf.Timestamp updated = 13;
+  google.protobuf.Timestamp deleted = 14;
+  optional string website = 15;
+  optional string city_code = 16;
+  optional bool is_schengen = 17;
+}
+
+message RemoteAirline {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional string website = 5;
+  optional string twitter = 6;
+  optional string callsign = 7;
+  optional string phone = 8;
+  optional string facebook = 9;
+  optional string alliance = 10;
+  optional string formatted_phone = 16;
+  optional string phone_url = 17;
+  optional uint64 relevance = 12;
+  google.protobuf.Timestamp created = 13;
+  google.protobuf.Timestamp updated = 14;
+  google.protobuf.Timestamp deleted = 15;
+}
+
+message RemoteTicket {
+  optional string flight_id = 1;
+  optional string pnr = 2;
+  optional string seat_number = 3;
+  optional int32 seat_position = 4;
+  optional int32 flight_reason = 10;
+  optional int32 cabin_class = 5;
+  optional string user_id = 6;
+  google.protobuf.Timestamp created = 7;
+  google.protobuf.Timestamp updated = 8;
+  google.protobuf.Timestamp deleted = 9;
+}
+
+message RemoteUserFlightNote {
+  optional string flight_id = 1;
+  optional string note = 2;
+  google.protobuf.Timestamp created = 3;
+  google.protobuf.Timestamp updated = 4;
+  google.protobuf.Timestamp deleted = 5;
+}
+
+// Access confirmation only. No purchase action or receipt is sent.
+message RemoteSubscription {
+  optional string id = 1;
+  optional string product_id = 2;
+  google.protobuf.Timestamp expiration_date = 4;
+  int32 status = 7;
+  google.protobuf.Timestamp updated = 10;
+  google.protobuf.Timestamp deleted = 11;
+}
+
+message RemoteUser {
+  optional string id = 1;
+  google.protobuf.Timestamp created = 4;
+  google.protobuf.Timestamp updated = 5;
+  google.protobuf.Timestamp deleted = 6;
+}
+
+message RemoteUserFlight {
+  optional string id = 1;
+  RemoteFlight flight = 2;
+  optional bool archived = 3;
+  optional bool random = 4;
+  optional int32 import_source = 7;
+  optional bool is_mine = 5;
+  optional bool has_official_data = 6;
+  optional bool has_pro_upgrade = 8;
+  optional string sharing_url = 10;
+  optional string user_id = 9;
+  google.protobuf.Timestamp created = 11;
+  google.protobuf.Timestamp updated = 12;
+  google.protobuf.Timestamp deleted = 13;
+}
+
+message RemoteUserManualFlight {
+  optional string id = 1;
+  optional string user_id = 2;
+  optional bool archived = 3;
+  optional bool is_mine = 4;
+  optional string original_flight_id = 6;
+  optional string sharing_url = 7;
+  optional int32 import_source = 5;
+  optional string flight_number = 8;
+  RemoteUserManualFlightDeparture departure = 9;
+  RemoteUserManualFlightArrival arrival = 10;
+  RemoteAirline airline = 11;
+  repeated RemoteFlightCodeshare codeshares = 12;
+  RemoteFlightEquipment equipment = 13;
+  repeated RemoteFlight inbounds = 14;
+  google.protobuf.Timestamp created = 15;
+  google.protobuf.Timestamp updated = 16;
+  google.protobuf.Timestamp deleted = 17;
+  optional uint32 distance_km = 18;
+  optional bool is_canceled = 19;
+  optional string airline_id = 20;
+}
+
+message RemoteConnectedFriendRelationship {
+  optional string id = 1;
+  optional string sender_user_id = 2;
+  RemoteProfile sender_profile = 3;
+  optional string receiver_user_id = 5;
+  RemoteProfile receiver_profile = 6;
+  optional bool sender_hiding_flights = 8;
+  optional string receiver_first_name = 9;
+  optional string sender_first_name = 10;
+  google.protobuf.Timestamp created = 11;
+  google.protobuf.Timestamp updated = 12;
+  google.protobuf.Timestamp deleted = 13;
+  optional bool delegates_access = 16;
+  optional bool can_be_delegated = 17;
+}
+
+message RemoteProfile {
+  optional string id = 1;
+  optional string full_name = 2;
+  optional string first_name = 3;
+  google.protobuf.Timestamp created = 4;
+  google.protobuf.Timestamp updated = 5;
+  google.protobuf.Timestamp deleted = 6;
+}
+
+message RemoteLocation {
+  optional double latitude = 1;
+  optional double longitude = 2;
+}
+
+message RemoteConnection {
+  optional string id = 1;
+  optional string flight_id_a = 2;
+  optional string flight_id_b = 3;
+  RemoteAirport waiting_airport = 4;
+  optional string user_id = 5;
+  google.protobuf.Timestamp created = 6;
+  google.protobuf.Timestamp updated = 7;
+  google.protobuf.Timestamp deleted = 8;
+  RemoteConnectionMctDetails mct_details = 9;
+  repeated RemoteConnectionConnectionSteps steps = 10;
+}
+
+message RemoteWhenToLeavePlan {
+  optional string plan_id = 1;
+  optional string user_id = 2;
+  RemoteWhenToLeavePlanFlightRef flight = 3;
+  optional int32 lifecycle = 7;
+  RemoteWhenToLeavePlanInputs inputs = 8;
+  RemoteWhenToLeavePlanDerivedState derived = 9;
+  google.protobuf.Timestamp updated = 11;
+  google.protobuf.Timestamp deleted = 12;
+}
+
+message RemoteWhenToLeavePlanDerivedState {
+  RemoteWhenToLeavePlanCalculation calculation = 1;
+  optional int32 verification = 2;
+  optional int32 monitoring = 3;
+  optional int32 freshness = 4;
+  optional int32 failure = 6;
+  RemoteWhenToLeavePlanEstimate latest_estimate = 7;
+  optional int32 traffic_pattern = 11;
+  google.protobuf.Timestamp accepted_leave_at = 10;
+  google.protobuf.Timestamp displayed_leave_at = 12;
+  optional int64 traffic_increase_seconds = 13;
+}
+
+message RemoteFlight {
+  optional string id = 1;
+  RemoteFlightDeparture departure = 2;
+  RemoteFlightArrival arrival = 3;
+  RemoteAirline airline = 4;
+  optional bool is_canceled = 5;
+  repeated RemoteFlightCodeshare codeshares = 6;
+  RemoteFlightEquipment equipment = 7;
+  optional string callsign = 8;
+  optional bool has_official_data = 9;
+  repeated RemoteFlight inbounds = 10;
+  repeated RemoteFlightChange changes = 11;
+  RemoteFlightFlightRating rating = 12;
+  google.protobuf.Timestamp created = 13;
+  google.protobuf.Timestamp updated = 14;
+  google.protobuf.Timestamp deleted = 15;
+  optional string flight_number = 16;
+  optional uint32 distance = 17;
+  RemoteFlightFaaTmiInfo faa_tmi_info = 18;
+  RemoteFlightEurocontrolRegulation eurocontrol_regulation = 19;
+  RemoteFlightTurnaroundPrediction turnaround_prediction = 20;
+  optional string airline_id = 21;
+}
+
+message RemoteFlightDeparture {
+  RemoteAirport airport = 1;
+  optional string terminal = 2;
+  optional string gate = 3;
+  RemoteFlightSchedule schedule = 4;
+  RemoteFlightFaaTerminalConstraint faa_terminal_constraints = 5;
+  RemoteFlightAirportDelay airport_delay = 6;
+  RemoteFlightAerodromeClosed aerodrome_closed = 7;
+  RemoteFlightCheckInSchedule check_in_schedule = 8;
+  RemoteFlightWeather weather = 9;
+  repeated RemoteFlightNotam notams = 10;
+  optional string airport_id = 11;
+  RemoteFlightDepartureBoardingInfo boarding_info = 12;
+  RemoteFlightGateRange predicted_range = 14;
+  RemoteFlightGatePrediction predicted = 16;
+  RemoteFlightGateConcourse predicted_concourse = 17;
+}
+
+message RemoteFlightArrival {
+  RemoteAirport scheduled_airport = 1;
+  RemoteAirport actual_airport = 2;
+  optional string terminal = 3;
+  optional string gate = 4;
+  optional string baggage_belt = 5;
+  RemoteFlightWeather weather = 6;
+  RemoteFlightSchedule schedule = 7;
+  RemoteFlightFaaTerminalConstraint faa_terminal_constraints = 8;
+  RemoteFlightAirportDelay airport_delay = 9;
+  RemoteFlightAerodromeClosed aerodrome_closed = 10;
+  RemoteFlightFaaPlannedInitiative faa_planned_initiative = 11;
+  repeated RemoteFlightNotam notams = 12;
+  optional string scheduled_airport_id = 13;
+  optional string actual_airport_id = 14;
+  RemoteFlightGateRange predicted_range = 16;
+  RemoteFlightGatePrediction predicted = 18;
+  RemoteFlightGateConcourse predicted_concourse = 19;
+}
+
+message RemoteFlightWeather {
+  optional int32 temperature = 1;
+  optional bool is_night = 3;
+  optional string condition_name = 5;
+  repeated RemoteWeatherWarning warnings = 6;
+  google.protobuf.Timestamp last_updated = 8;
+}
+
+message RemoteFlightChange {
+  google.protobuf.Timestamp event_time = 1;
+  RemoteFlightChangeBaggageEventPayload baggage_event_payload = 2;
+  RemoteFlightChangeEquipmentChangedEventPayload equipment_changed_event_payload = 3;
+  RemoteFlightChangeFlightPlanFilledEventPayload flight_plan_filled_event_payload = 4;
+  RemoteFlightChangeFlightStatusChangedEventPayload flight_status_changed_event_payload = 5;
+  RemoteFlightChangeGateEventsPayload gate_events_payload = 6;
+  RemoteFlightChangeInboundFlightScheduleChangeEventPayload inbound_flight_schedule_change_event_payload = 7;
+  RemoteFlightChangeInboundFlightStatusChangeEventPayload inbound_flight_status_change_event_payload = 8;
+  RemoteFlightChangeScheduleChangeEventPayload schedule_change_event_payload = 9;
+  RemoteFlightChangeTailNumberChangedEventPayload tail_number_changed_event_payload = 10;
+  RemoteFlightChangeTurnaroundPredictionChangeEventPayload turnaround_prediction_change_event_payload = 11;
+}
+
+message SearchRequestProto {
+  SearchRequestProtoFlightNumberSearchProto flight_number_search = 1;
+  SearchRequestProtoRouteSearchProto route_search_proto = 2;
+  optional string departure_date = 3;
+}
+
+message SearchRequestProtoRouteSearchProtoAirportOrMetro {
+  SearchRequestProtoRouteSearchProtoAirport airport = 1;
+  SearchRequestProtoRouteSearchProtoMetro metro = 2;
+}
+
+message SearchResponseProto {
+  optional int32 error = 1;
+  SearchResponseProtoResponse response = 2;
+}
+
+message SearchResponseProtoResponse {
+  repeated RemoteFlight flights = 1;
+}
+
+message GetSharingLinkResponseProto {
+  repeated RemoteUserFlight all_flights = 1;
+  repeated RemoteUserManualFlight manual_flights = 4;
+}
+
+message ClientCapabilitiesProto {
+  map<string, uint32> generations = 1;
+  repeated int32 features = 2;
+}
+
+message FlightyWebsocketsClientMessage {
+  FlightyWebsocketsClientMessageRegisterSession register_session = 1;
+}
+
+message FlightyWebsocketsServerMessage {
+  FlightyWebsocketsServerMessageRequestSync request_sync = 1;
+}
+
+message RemoteAirportCardResponseProto {
+  RemoteAirportCardResponseProtoCurrentStatus departure_current_status = 1;
+  RemoteAirportCardResponseProtoCurrentStatus arrival_current_status = 2;
+  RemoteAirportCardResponseProtoCurrentStatusChart departure_current_status_chart = 3;
+  RemoteAirportCardResponseProtoCurrentStatusChart arrival_current_status_chart = 4;
+  RemoteAirportCardResponseProtoDayPerformance yesterday_performance = 5;
+  RemoteAirportCardResponseProtoDayPerformance today_performance = 6;
+  RemoteAirportCardResponseProtoDayPerformance tomorrow_performance = 7;
+  RemoteAirportCardResponseProtoGoodToKnow good_to_know_today = 8;
+  RemoteAirport airport = 9;
+  RemoteAirportCardResponseProtoCurrentWeather current_weather = 10;
+  RemoteAirportCardResponseProtoGoodToKnow good_to_know_week = 11;
+  optional string share_link = 12;
+  RemoteAirportCardResponseProtoSummary summary = 13;
+  RemoteAirportCardResponseProtoDetailedReport detailed_report = 14;
+}
+
+message RemoteAirportCardResponseProtoCurrentWeather {
+  optional double temperature = 1;
+  optional string condition_title = 2;
+  optional int32 condition_icon = 3;
+  optional uint32 ceiling = 4;
+  optional double ceiling_bucket = 5;
+  optional uint32 wind_speed = 6;
+  optional double wind_speed_bucket = 7;
+  optional uint32 wind_gust_speed = 8;
+  optional double wind_gust_bucket = 9;
+  optional uint32 wind_direction_value = 10;
+  VariableWindProto variable_wind = 11;
+  WindDirectionRangeProto wind_direction_range = 12;
+  optional double visibility_value = 13;
+  PerfectVisibilityProto perfect_visibility = 14;
+  optional double visibility_bucket = 15;
+  optional int32 flight_rules = 16;
+  repeated RemoteWeatherWarning warnings = 17;
+  google.protobuf.Timestamp metar_last_updated = 18;
+  optional string parsed_metar = 19;
+  optional string raw_metar = 20;
+}
+
+message RemoteAirportBoardResponseProto {
+  RemoteAirportBoardResponseProtoDay yesterday = 1;
+  RemoteAirportBoardResponseProtoDay today = 2;
+  RemoteAirportBoardResponseProtoDay tomorrow = 3;
+  RemoteAirport airport = 4;
+  optional string share_link = 5;
+}
+
+message RemoteAirportBoardResponseProtoDay {
+  repeated RemoteFlight flights = 1;
+  repeated RemoteAirportBoardResponseProtoHourlyOperationPerformance hourly_performance = 2;
+}
+
+message RemoteAirportBoardResponseProtoHourlyOperationPerformance {
+  google.protobuf.Timestamp time = 1;
+  optional uint32 on_time = 2;
+  optional uint32 late15 = 3;
+  optional uint32 late45 = 4;
+  optional uint32 canceled = 5;
+  optional uint32 diverted = 6;
+}
+
+message RemoteUserManualFlightDeparture {
+  RemoteAirport airport = 1;
+  optional string terminal = 2;
+  optional string gate = 3;
+  RemoteFlightSchedule schedule = 4;
+  RemoteFlightWeather weather = 5;
+  optional string airport_id = 6;
+}
+
+message RemoteUserManualFlightArrival {
+  RemoteAirport scheduled_airport = 1;
+  RemoteAirport actual_airport = 2;
+  optional string terminal = 3;
+  optional string gate = 4;
+  optional string baggage_belt = 5;
+  RemoteFlightSchedule schedule = 6;
+  RemoteFlightWeather weather = 7;
+  RemoteFlightFlightRating ratings = 8;
+  optional string scheduled_airport_id = 9;
+  optional string actual_airport_id = 10;
+}
+
+message RemoteFlightCodeshare {
+  RemoteAirline airline = 1;
+  optional string flight_number = 2;
+  optional bool operates_aircraft = 3;
+  optional string airline_id = 4;
+}
+
+message RemoteFlightEquipment {
+  optional string tail_number = 1;
+  optional string model_name = 2;
+  optional uint32 range = 3;
+  optional uint32 cruising_speed = 4;
+  optional string iata = 5;
+  optional string icao = 6;
+  optional string first_flight_date = 7;
+  optional uint32 age = 8;
+  optional string plane_name = 9;
+  optional string registration_country_code = 10;
+  optional string manufacturer = 11;
+  optional string model_id = 12;
+  optional string stats_model_name = 13;
+}
+
+message RemoteConnectionMctDetails {
+  optional int32 mct_minutes = 1;
+  optional int32 mct_range_min = 2;
+  optional int32 mct_range_max = 3;
+  optional int32 mct_relaxed_min = 4;
+}
+
+message RemoteConnectionConnectionSteps {
+  optional string title = 1;
+  optional string description = 2;
+  optional int32 estimated_min_time_duration = 3;
+  optional int32 estimated_max_time_duration = 4;
+  optional int32 type = 5;
+}
+
+message RemoteWhenToLeavePlanFlightRef {
+  optional int32 kind = 1;
+  optional string flight_id = 2;
+}
+
+message RemoteFlightFlightRating {
+  optional uint32 early = 1;
+  optional uint32 ontime = 2;
+  optional uint32 late15 = 3;
+  optional uint32 late30 = 4;
+  optional uint32 late45 = 5;
+  optional uint32 cancelled = 6;
+  optional uint32 diverted = 7;
+  optional uint32 delay_mean = 8;
+}
+
+message RemoteFlightFaaTmiInfo {
+  optional int32 tmi = 1;
+  google.protobuf.Timestamp start_time = 2;
+  google.protobuf.Timestamp end_time = 3;
+  optional string reason = 4;
+  optional int32 extension_probability = 5;
+  optional bool flight_is_targeted = 6;
+}
+
+message RemoteFlightEurocontrolRegulation {
+  google.protobuf.Timestamp start_time = 1;
+  google.protobuf.Timestamp end_time = 2;
+  optional string reason = 3;
+  repeated RemoteFlightEurocontrolRegulationImpact impact = 4;
+}
+
+message RemoteFlightTurnaroundPrediction {
+  google.protobuf.Timestamp gate_departure = 1;
+  google.protobuf.Timestamp runway_departure = 2;
+  google.protobuf.Timestamp runway_arrival = 3;
+  google.protobuf.Timestamp gate_arrival = 4;
+  optional bool published = 5;
+}
+
+message RemoteFlightSchedule {
+  google.protobuf.Timestamp gate_original = 1;
+  google.protobuf.Timestamp gate_estimated = 2;
+  google.protobuf.Timestamp gate_actual = 3;
+  google.protobuf.Timestamp runway_original = 4;
+  google.protobuf.Timestamp runway_estimated = 5;
+  google.protobuf.Timestamp runway_actual = 6;
+  optional bool gate_predicted = 7;
+  optional bool runway_predicted = 8;
+  google.protobuf.Timestamp atc_slot_estimated = 9;
+  google.protobuf.Timestamp gate_initial = 10;
+}
+
+message RemoteFlightAirportDelay {
+  optional int32 average_delay_minutes = 1;
+  optional string reason = 2;
+  google.protobuf.Timestamp expiration_time = 3;
+  optional int32 trend = 4;
+  google.protobuf.Timestamp last_updated = 5;
+}
+
+message RemoteFlightCheckInSchedule {
+  google.protobuf.Timestamp open = 1;
+  google.protobuf.Timestamp close = 2;
+}
+
+message RemoteFlightNotam {
+  optional string title = 1;
+  optional string body = 2;
+  google.protobuf.Timestamp start = 3;
+  google.protobuf.Timestamp end = 4;
+}
+
+message RemoteFlightDepartureBoardingInfo {
+  optional int32 boarding_status = 1;
+  google.protobuf.Timestamp last_updated = 2;
+}
+
+message RemoteFlightGatePrediction {
+  optional string gate = 1;
+  optional bool is_unlocked = 2;
+}
+
+message RemoteFlightChangeBaggageEventPayload {
+  optional string new_belt = 1;
+}
+
+message RemoteFlightChangeEquipmentChangedEventPayload {
+  optional string model_name = 1;
+}
+
+message RemoteFlightChangeFlightPlanFilledEventPayload {
+}
+
+message RemoteFlightChangeFlightStatusChangedEventPayload {
+  optional int32 flight_status = 1;
+  google.protobuf.Timestamp time = 2;
+}
+
+message RemoteFlightChangeGateEventsPayload {
+  optional int32 flight_phase = 1;
+  optional string terminal = 2;
+  optional string gate = 3;
+}
+
+message RemoteFlightChangeInboundFlightScheduleChangeEventPayload {
+  optional int32 flight_phase = 1;
+  optional int32 schedule_kind = 2;
+  optional int32 schedule_time_kind = 3;
+  google.protobuf.Timestamp time = 4;
+}
+
+message RemoteFlightChangeInboundFlightStatusChangeEventPayload {
+  optional int32 status = 1;
+}
+
+message RemoteFlightChangeScheduleChangeEventPayload {
+  optional int32 flight_phase = 1;
+  optional int32 schedule_kind = 2;
+  optional int32 schedule_time_kind = 3;
+  google.protobuf.Timestamp time = 4;
+}
+
+message RemoteFlightChangeTailNumberChangedEventPayload {
+  optional string tail_number = 1;
+}
+
+message RemoteFlightChangeTurnaroundPredictionChangeEventPayload {
+  google.protobuf.Timestamp predicted_time = 1;
+}
+
+message SearchRequestProtoFlightNumberSearchProto {
+  optional string airline_id = 1;
+  optional string flight_number = 2;
+}
+
+message SearchRequestProtoRouteSearchProto {
+  SearchRequestProtoRouteSearchProtoAirportOrMetro origin = 1;
+  SearchRequestProtoRouteSearchProtoAirportOrMetro destination = 2;
+}
+
+message SearchRequestProtoRouteSearchProtoAirport {
+  optional string id = 1;
+}
+
+message FlightyWebsocketsClientMessageRegisterSession {
+  repeated string tokens = 1;
+}
+
+message FlightyWebsocketsServerMessageRequestSync {
+}
+
+message RemoteAirportCardResponseProtoCurrentStatus {
+  RemoteAirportCardResponseProtoStatsValue on_time = 1;
+  RemoteAirportCardResponseProtoStatsValue delayed = 2;
+  RemoteAirportCardResponseProtoStatsValue canceled = 3;
+  RemoteAirportCardResponseProtoStatsValue diverted = 4;
+}
+
+message RemoteAirportCardResponseProtoSummary {
+  optional string title = 1;
+  optional string body = 2;
+  repeated RemoteAirportCardResponseProtoSummarySection section = 3;
+  optional int32 airport_status = 4;
+}
+
+message RemoteFlightEurocontrolRegulationImpact {
+  google.protobuf.Timestamp start_time = 1;
+  google.protobuf.Timestamp end_time = 2;
+  optional int32 delay_category = 3;
+}
+
+message RemoteAirportCardResponseProtoStatsValue {
+  optional uint32 absolute = 1;
+  optional double relative = 2;
+}
+
+message RemoteAirportCardResponseProtoSummarySection {
+  optional int32 icon = 1;
+  optional string title = 2;
+  optional string body = 3;
+}
+
+message GetStaticAssetsResponse {
+  repeated StaticAssetProto assets = 1;
+}
+
+message StaticAssetProto {
+  optional int32 kind = 1;
+  optional string download_url = 2;
+  google.protobuf.Timestamp created = 3;
+}
+
+message GetRadarLayersResponseProto {
+  repeated RadarLayerResponseProto layers = 1;
+  google.protobuf.Timestamp next_refresh = 2;
+}
+
+message RadarLayerResponseProto {
+  optional string layer_id = 1;
+  repeated RemoteLocation polygon = 2;
+  optional string download_url = 3;
+  optional int32 product_id = 4;
+}
+
+message RemoteFlightGateRange {
+  optional string start = 1;
+  optional string end = 2;
+  optional bool is_unlocked = 3;
+}
+
+message RemoteFlightGateConcourse {
+  optional string concourse = 1;
+  optional bool is_unlocked = 2;
+}
+
+// Vector outlines in the airport geometry database. These messages are never sent to the network.
+message AtlasShape { repeated RemoteLocation points = 1; }
+message AtlasGate { string name = 1; RemoteLocation center = 2; }
+message AtlasTerminal {
+  string name = 1;
+  AtlasShape shape = 2;
+  repeated AtlasGate gates = 3;
+}
+message AtlasThreshold { string name = 1; RemoteLocation center = 2; double bearing = 3; }
+message AtlasRunway {
+  string name = 1;
+  AtlasShape shape = 2;
+  repeated AtlasThreshold thresholds = 4;
+}
+message AtlasAirport {
+  repeated AtlasTerminal terminals = 1;
+  repeated AtlasRunway runways = 2;
+  AtlasShape boundary = 4;
+}
+
+message RemoteFlightFaaTerminalConstraint {
+  repeated string reasons = 1;
+  google.protobuf.Timestamp expiration_time = 2;
+}
+
+message RemoteFlightAerodromeClosed {
+  google.protobuf.Timestamp start_time = 1;
+  google.protobuf.Timestamp end_time = 2;
+  optional string reason = 3;
+}
+
+message RemoteFlightFaaPlannedInitiative {
+  repeated int32 tmi_type = 1;
+  optional int32 probability = 2;
+  google.protobuf.Timestamp expiration_time = 3;
+}
+message RemoteWeatherWarning {
+  optional string title = 1;
+  optional string description = 2;
+}
+
+message RemoteWhenToLeavePlanPlace {
+  optional double latitude = 1;
+  optional double longitude = 2;
+  optional string label = 3;
+  optional string time_zone = 4;
+  optional int32 source = 5;
+  optional int32 quality = 6;
+  optional string provider_place_id = 7;
+  optional int32 accuracy_meters = 8;
+  optional string country_code = 9;
+}
+
+message RemoteWhenToLeavePlanAllowanceItem {
+  optional int32 activity = 1;
+  optional int64 seconds = 2;
+}
+
+message RemoteWhenToLeavePlanAllowance {
+  optional int32 mode = 1;
+  optional int64 total_seconds = 2;
+  repeated RemoteWhenToLeavePlanAllowanceItem items = 3;
+}
+
+message RemoteWhenToLeavePlanFlightContext {
+  google.protobuf.Timestamp original_departure = 1;
+  optional string departure_airport_id = 2;
+  optional string terminal = 3;
+  optional string airport_time_zone = 4;
+}
+
+message RemoteWhenToLeavePlanEstimate {
+  optional int32 surface = 1;
+  optional int32 intent = 2;
+  RemoteWhenToLeavePlanPlace origin = 3;
+  RemoteWhenToLeavePlanPlace destination = 4;
+  google.protobuf.Timestamp requested_arrival = 5;
+  google.protobuf.Timestamp requested_departure = 6;
+  google.protobuf.Timestamp checked_at = 8;
+  optional int64 duration_seconds = 9;
+  optional int64 static_duration_seconds = 10;
+  optional int64 distance_meters = 11;
+  google.protobuf.Timestamp returned_departure = 12;
+  google.protobuf.Timestamp returned_arrival = 13;
+  google.protobuf.Timestamp inferred_departure = 14;
+  optional int32 traffic_level = 15;
+}
+
+message RemoteWhenToLeavePlanInputs {
+  optional int32 travel_mode = 1;
+  RemoteWhenToLeavePlanPlace origin = 2;
+  RemoteWhenToLeavePlanPlace destination = 3;
+  optional int64 manual_duration_seconds = 4;
+  RemoteWhenToLeavePlanAllowance allowance = 5;
+  optional int64 travel_buffer_seconds = 6;
+  optional bool traffic_updates_requested = 7;
+  RemoteWhenToLeavePlanFlightContext context = 8;
+  RemoteWhenToLeavePlanEstimate native_preview = 9;
+  optional bool departure_reminders_requested = 10;
+}
+
+message RemoteWhenToLeavePlanCalculation {
+  google.protobuf.Timestamp airport_arrival_target = 1;
+  google.protobuf.Timestamp route_arrival_target = 2;
+  google.protobuf.Timestamp leave_at = 3;
+  optional int32 leave_provenance = 4;
+}
+
+message RemotePublicHoliday {
+  optional string date = 1;
+  optional string name = 2;
+  optional bool observed = 3;
+  optional string actual_date = 4;
+}
+
+message RemotePublicHolidays {
+  optional string country_code = 1;
+  optional string time_zone = 2;
+  optional string from_date = 3;
+  optional string to_date = 4;
+  repeated RemotePublicHoliday holidays = 5;
+}
+
+message WhenToLeavePlanChangeAction {
+  optional string plan_id = 1;
+  RemoteWhenToLeavePlanFlightRef flight = 2;
+  optional int32 operation = 3;
+  RemoteWhenToLeavePlanInputs inputs = 4;
+}
+
+message AirportsHomeMapRequestProto {
+  repeated RemoteLocation bounding_box_coordinates = 1;
+}
+
+message AirportsHomeRequestProto {
+  repeated string airport_ids_to_include = 1;
+}
+
+message RemoteAirportCardResponseProtoCurrentStatusChart {
+  repeated RemoteAirportCardResponseProtoCurrentStatusChartChartValue past = 1;
+  repeated RemoteAirportCardResponseProtoCurrentStatusChartChartValue now = 2;
+  repeated RemoteAirportCardResponseProtoCurrentStatusChartChartValue future = 3;
+  google.protobuf.Timestamp future_uncertainty_date = 4;
+}
+
+message RemoteAirportCardResponseProtoCurrentStatusChartChartValue {
+  google.protobuf.Timestamp time = 1;
+  optional uint32 value = 2;
+}
+
+message RemoteAirportCardResponseProtoDayPerformance {
+  RemoteAirportCardResponseProtoDayPhasePerformance departure_performance = 1;
+  RemoteAirportCardResponseProtoDayPhasePerformance arrival_performance = 2;
+  RemoteAirportCardResponseProtoDayPhasePerformance total_performance = 3;
+  optional string date = 4;
+}
+
+message RemoteAirportCardResponseProtoDayPhasePerformance {
+  RemoteAirportCardResponseProtoStatsValue on_time = 1;
+  RemoteAirportCardResponseProtoStatsValue delayed = 2;
+  RemoteAirportCardResponseProtoStatsValue canceled = 3;
+  RemoteAirportCardResponseProtoStatsValue diverted = 4;
+  optional uint32 num_operations = 5;
+  repeated RemoteAirportCardResponseProtoDisruptedRoute disrupted_routes = 6;
+  repeated RemoteAirportCardResponseProtoDisruptedAirline disrupted_airlines = 7;
+}
+
+message RemoteAirportCardResponseProtoRouteCount {
+  RemoteAirport airport = 1;
+  optional uint32 count_departures = 2;
+  optional uint32 count_arrivals = 3;
+}
+
+message RemoteAirportCardResponseProtoAirlineCount {
+  RemoteAirline airline = 1;
+  optional uint32 count_departures = 2;
+  optional uint32 count_arrivals = 3;
+}
+
+message RemoteAirportCardResponseProtoDisruptedRoute {
+  RemoteAirport airport = 1;
+  RemoteAirportCardResponseProtoStatsValue delayed = 2;
+  RemoteAirportCardResponseProtoStatsValue canceled = 3;
+  RemoteAirportCardResponseProtoStatsValue diverted = 4;
+  optional uint32 total = 5;
+}
+
+message RemoteAirportCardResponseProtoDisruptedAirline {
+  RemoteAirline airline = 1;
+  RemoteAirportCardResponseProtoStatsValue delayed = 2;
+  RemoteAirportCardResponseProtoStatsValue canceled = 3;
+  RemoteAirportCardResponseProtoStatsValue diverted = 4;
+  optional uint32 total = 5;
+}
+
+message RemoteAirportCardResponseProtoGoodToKnow {
+  optional uint32 num_departures = 1;
+  RemoteAirportCardResponseProtoGoodToKnowRankInfo num_departures_rank = 2;
+  repeated RemoteAirportCardResponseProtoAirlineCount airlines = 3;
+  RemoteAirportCardResponseProtoGoodToKnowRankInfo airlines_rank = 4;
+  repeated RemoteAirportCardResponseProtoRouteCount destinations = 5;
+  RemoteAirportCardResponseProtoGoodToKnowRankInfo destinations_rank = 6;
+  optional uint32 num_countries = 7;
+  RemoteAirportCardResponseProtoGoodToKnowRankInfo num_countries_rank = 8;
+}
+
+message RemoteAirportCardResponseProtoGoodToKnowRankInfo {
+  optional uint32 rank = 1;
+  optional double percentile = 2;
+}
+
+message RemoteAirportCardResponseProtoDetailedReport {
+  RemoteAirportCardResponseProtoDetailedReportNotices notices = 1;
+  RemoteAirportCardResponseProtoDetailedReportWeather weather = 2;
+  repeated RemoteAirportCardResponseProtoDetailedReportItem departures = 3;
+  repeated RemoteAirportCardResponseProtoDetailedReportItem arrivals = 4;
+}
+
+message RemoteAirportCardResponseProtoDetailedReportNotices {
+  repeated RemoteAirportCardResponseProtoDetailedReportItem today = 1;
+  repeated RemoteAirportCardResponseProtoDetailedReportItem tomorrow = 2;
+}
+
+message RemoteAirportCardResponseProtoDetailedReportWeather {
+  RemoteAirportCardResponseProtoDetailedReportWeatherSection current = 1;
+  RemoteAirportCardResponseProtoDetailedReportWeatherSection future = 2;
+}
+
+message RemoteAirportCardResponseProtoDetailedReportWeatherSection {
+  repeated RemoteAirportCardResponseProtoDetailedReportWeatherItem items = 1;
+  optional string footer = 2;
+  optional string raw = 3;
+}
+
+message RemoteAirportCardResponseProtoDetailedReportWeatherItem {
+  optional string title = 1;
+  optional string body = 2;
+}
+
+message RemoteAirportCardResponseProtoDetailedReportItem {
+  optional string title = 1;
+  optional string body = 2;
+  optional string footer = 3;
+  optional string raw = 4;
+  optional int32 id = 5;
+}
+
+message RemoteAirportsHomeMapResponseProto {
+  repeated RemoteAirportsHomeResponseProtoAirportData airports = 1;
+}
+
+message RemoteAirportsHomeResponseProto {
+  repeated RemoteAirportsHomeResponseProtoSection sections = 1;
+  repeated RemoteAirportsHomeResponseProtoAirportData airports = 2;
+}
+
+message RemoteAirportsHomeResponseProtoSection {
+  optional string name = 1;
+  repeated string airport_ids = 2;
+  repeated string country_code_allow_list = 3;
+  repeated RemoteLocation zoom_polygon = 4;
+}
+
+message RemoteAirportsHomeResponseProtoAirportData {
+  RemoteAirport airport = 1;
+  optional double departure_current_on_time_percentage = 2;
+  optional double departure_current_cancelled_percentage = 3;
+  optional int32 departure_current_delay = 4;
+  optional double arrival_current_on_time_percentage = 5;
+  optional double arrival_current_cancelled_percentage = 6;
+  optional int32 arrival_current_delay = 7;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue departure_today_on_time = 8;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue departure_today_delayed = 9;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue departure_today_canceled = 10;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue arrival_today_on_time = 11;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue arrival_today_delayed = 12;
+  RemoteAirportsHomeResponseProtoAirportDataTodayValue arrival_today_canceled = 13;
+  optional int32 airport_status = 14;
+  repeated string warnings = 15;
+  optional int32 size = 16;
+  optional uint32 cumulative_delay = 17;
+}
+
+message RemoteAirportsHomeResponseProtoAirportDataTodayValue {
+  optional double relative = 1;
+  optional uint32 absolute = 2;
+}
+
+message RemoteMiniAirportStatus {
+  optional int32 category = 1;
+  RemoteMiniAirportStatusPhaseStatus departures = 2;
+  RemoteMiniAirportStatusPhaseStatus arrivals = 3;
+  google.protobuf.Timestamp last_updated = 4;
+}
+
+message RemoteMiniAirportStatusPhaseStatus {
+  optional uint32 delays = 1;
+  repeated RemoteAirportCardResponseProtoDetailedReportItem items = 2;
+  optional string delay_reason = 3;
+}
+
+message PerfectVisibilityProto {
+  optional double value = 1;
+}
+
+message WindDirectionRangeProto {
+  optional uint32 start = 1;
+  optional uint32 end = 2;
+}
+
+message VariableWindProto {
+
+}
+
+// Friend invitations never change the user's profile implicitly.
+message ConnectedFriendsInviteLinkAcceptRequestProto {}
+
+message ConnectedFriendsInviteLinkResponseProto {
+  optional string invite_url = 1;
+  optional string token = 2;
+  google.protobuf.Timestamp expires_at = 3;
+  optional int32 remaining_uses = 4;
+}
+
+message ConnectedFriendsInviteLinkAcceptResponseProto {
+  optional int32 status = 1;
+  google.protobuf.Timestamp expires_at = 2;
+  optional int32 remaining_uses = 3;
+}
+
+message ConnectedFriendsInviteLinkLookupResponseProto {
+  optional int32 status = 1;
+  google.protobuf.Timestamp expires_at = 2;
+  optional int32 remaining_uses = 3;
+  RemoteProfile profile = 4;
+}
+
+message RemoteConnectedFriendPushSetting {
+  optional string id = 1;
+  optional string user_id = 2;
+  optional string followed_user_id = 3;
+  optional int32 tier = 4;
+  optional bool new_flight_alert = 5;
+  optional bool is_default = 6;
+  google.protobuf.Timestamp created = 7;
+  google.protobuf.Timestamp updated = 8;
+  google.protobuf.Timestamp deleted = 9;
+}
+
+message ConnectedFriendPushSettingChangeAction {
+  optional string followed_user_id = 1;
+  optional int32 tier = 2;
+  optional bool new_flight_alert = 3;
+}
+
+message ConnectedFriendRelationshipHideChangeAction {
+  optional string other_user_id = 1;
+  optional bool hiding_my_flights = 2;
+}
+
+message ConnectedFriendRelationshipRevokeChangeAction {
+  optional string other_user_id = 1;
+}
+
+message ProfileUpdateDetailsAction {
+  optional string full_name = 1;
+  optional string first_name = 2;
+}
+
+message ProfileUploadAvatarAction {
+  optional bytes image_data = 1;
+}
+
+message ProfileRemoveAvatarAction {}
+message UserDetailsUpdateAction {
+  repeated string passports = 1;
+}
+
+message RemoteUserDetails {
+  repeated string passports = 1;
+  google.protobuf.Timestamp created = 2;
+  google.protobuf.Timestamp updated = 3;
+  google.protobuf.Timestamp deleted = 4;
+}
+
+message RemoteMetroArea {
+  optional string iata = 1;
+  optional string name = 2;
+  optional string country_code = 3;
+  repeated string airport_id = 4;
+  optional int32 relevance = 5;
+  google.protobuf.Timestamp created = 6;
+  google.protobuf.Timestamp updated = 7;
+  google.protobuf.Timestamp deleted = 8;
+}
+
+message SearchRequestProtoRouteSearchProtoMetro {
+  optional string id = 1;
+}
+
+message RemoteEmailForwardingAddress {
+  optional string id = 1;
+  optional string email = 2;
+  optional int32 status = 3;
+  google.protobuf.Timestamp created = 4;
+  google.protobuf.Timestamp updated = 5;
+  google.protobuf.Timestamp deleted = 6;
+}
+
+message RemoteTripitAccount {
+  optional string id = 1;
+  optional string username = 2;
+  optional int32 status = 3;
+  google.protobuf.Timestamp created = 4;
+  google.protobuf.Timestamp updated = 5;
+  google.protobuf.Timestamp deleted = 6;
+}
+
+message TriggerExportRequestProto {
+  optional string email = 1;
+}
+
+message TriggerBulkImportRequestProto {
+  optional string email = 1;
+  optional int32 service = 2;
+}
+message EmailForwardingAddAction {
+  optional string email = 1;
+}
+
+message EmailForwardingRemoveAction {
+  optional string email = 1;
+}
+
+message DeleteTripitAccountAction {
+
+}
+
+message FlightDeleteBulkChangeAction {
+  google.protobuf.Timestamp since = 1;
+}
+
+message ResendVerificationEmail {
+  optional string email = 1;
+}
+
+message RemoteConnectionSteps {
+  optional string id = 1;
+  optional string connection_id = 2;
+  optional string flight_id_a = 3;
+  optional string flight_id_b = 4;
+  optional string user_id = 5;
+  optional int32 state = 7;
+  repeated RemoteConnectionStepsConnectionStep steps = 8;
+  google.protobuf.Timestamp created = 9;
+  google.protobuf.Timestamp updated = 10;
+  google.protobuf.Timestamp deleted = 11;
+}
+
+message RemoteConnectionStepsConnectionStep {
+  optional string title = 1;
+  optional string description = 2;
+  optional int32 estimated_min_time_duration = 3;
+  optional int32 estimated_max_time_duration = 4;
+  optional int32 type = 5;
+}
+
+message CLIUserStatsDistributionsProto {
+  optional int32 schema_version = 1;
+  optional int32 calculation_version = 2;
+  optional int32 year = 3;
+  google.protobuf.Timestamp generated_at = 4;
+  repeated CLIUserStatsDistributionsProtoMetricThresholds thresholds = 10;
+  repeated CLIUserStatsDistributionsProtoAirline airline_thresholds = 11;
+  repeated CLIUserStatsDistributionsProtoAirport airport_thresholds = 12;
+}
+
+message CLIUserStatsDistributionsProtoThreshold {
+  optional int32 top_percent = 1;
+  optional int64 value = 2;
+}
+
+message CLIUserStatsDistributionsProtoMetricThresholds {
+  optional int32 metric = 1;
+  repeated CLIUserStatsDistributionsProtoThreshold thresholds = 2;
+}
+
+message CLIUserStatsDistributionsProtoAirline {
+  optional string airline_id = 1;
+  repeated CLIUserStatsDistributionsProtoMetricThresholds thresholds = 2;
+}
+
+message CLIUserStatsDistributionsProtoAirport {
+  optional string airport_id = 1;
+  CLIUserStatsDistributionsProtoMetricThresholds flight_count = 2;
+}
+
+message SharingSubscribeFlightResponseProto {
+  repeated RemoteUserFlight user_flight = 1;
+  repeated RemoteProfile profiles = 2;
+  repeated RemoteUserManualFlight manual_flights = 3;
+}
+
+message AirlineSearchFeedbackAction {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional bool is_new = 5;
+  optional bool is_change = 6;
+  optional bool is_private_aviation = 7;
+  optional string additional_comments = 8;
+  optional string email = 9;
+}
+
+message AirportSearchFeedbackAction {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional bool is_new = 5;
+  optional bool is_change = 6;
+  optional bool is_private_aviation = 7;
+  optional string additional_comments = 8;
+  optional string email = 9;
+}
+
+message FlightFeedbackReportAction {
+  optional string flight_id = 1;
+  optional bool wrong_terminal = 2;
+  optional bool wrong_gate = 3;
+  optional bool wrong_departure_status = 4;
+  optional bool wrong_arrival_status = 5;
+  optional bool not_showing_delay = 6;
+  optional bool not_showing_cancellation = 7;
+  optional bool showing_wrong_cancellation = 8;
+  optional bool wrong_aircraft_type = 9;
+  optional bool wrong_tail_number = 10;
+  optional bool data_missing = 11;
+  optional bool other_issue = 12;
+  optional string additional_comments = 13;
+}
+
+message FlightSearchFeedbackChangeAction {
+  optional string id = 1;
+  optional string flight_number = 2;
+  optional string departure_airport = 3;
+  optional string arrival_airport = 4;
+  google.protobuf.Timestamp departure_time = 5;
+  google.protobuf.Timestamp arrival_time = 6;
+  optional bool is_new = 7;
+  optional bool is_change = 8;
+  optional bool is_private_aviation = 9;
+  optional string additional_comments = 10;
+  optional string email = 11;
+}
+
+message AircraftTypeSearchFeedbackAction {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional bool is_new = 5;
+  optional bool is_change = 6;
+  optional bool is_private_aviation = 7;
+  optional string additional_comments = 8;
+  optional string email = 9;
+}
+
+message AutocompleteAircraftTypeRequestProto {
+  optional string tail_number = 1;
+  optional string departure_date = 2;
+}
+
+message AutocompleteAircraftTypeResponseProto {
+  RemoteAircraftType aircraft_type = 1;
+}
+
+message RemoteAircraftType {
+  optional string id = 1;
+  optional string name = 2;
+  optional string iata = 3;
+  optional string icao = 4;
+  optional string manufacturer = 5;
+  google.protobuf.Timestamp created = 6;
+  google.protobuf.Timestamp updated = 7;
+  google.protobuf.Timestamp deleted = 8;
+  optional uint32 relevance = 9;
+  optional string stats_model_name = 10;
+}
+
+message RemoteInitialPersonalizationSettings {
+  repeated string airline_ids = 1;
+  repeated string airport_ids = 2;
+  google.protobuf.Timestamp created = 3;
+  google.protobuf.Timestamp updated = 4;
+  google.protobuf.Timestamp deleted = 5;
+}

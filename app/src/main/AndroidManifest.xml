@@ -1,0 +1,109 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
+    </queries>
+    <application android:label="Airframe" android:theme="@style/AppTheme" android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher" android:supportsRtl="true" android:usesCleartextTraffic="false"
+        android:fullBackupContent="false" android:dataExtractionRules="@xml/extraction_rules" android:name=".Airframe">
+        <activity android:name=".ReceiveFlightsActivity" android:exported="true" android:noHistory="true"
+            android:excludeFromRecents="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".FlightsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" android:launchMode="singleTop"/>
+        <activity android:name=".LaunchActivity" android:exported="false" android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay" android:noHistory="true"
+            android:excludeFromRecents="true" />
+        <activity-alias android:name="dev.airframe.FlightShortcutEntry" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="true" />
+        <!-- Retain the original launcher component identity for upgrades. Explicit app intents
+             always target FlightsActivity, which remains available under every selected icon. -->
+        <activity-alias android:name="dev.airframe.MainActivity" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="true" android:icon="@mipmap/ic_launcher" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.lamps" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_lamps" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.atlas" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_atlas" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.flip" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_flip" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.spectrum" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_spectrum" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.swift" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_swift" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="dev.airframe.icon.landing" android:targetActivity=".LaunchActivity"
+            android:exported="true" android:enabled="false" android:icon="@mipmap/ic_landing" android:label="Airframe">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <receiver android:name=".NextFlightWidget" android:label="@string/widget_next" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_next"/>
+        </receiver>
+        <receiver android:name=".TravelMemoryWidget" android:label="@string/widget_memory" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_memory"/>
+        </receiver>
+        <receiver android:name=".ProgressWidget" android:label="@string/widget_progress" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_progress"/>
+        </receiver>
+        <provider android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.exports" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/shared_reports"/>
+        </provider>
+        <receiver android:name=".TimetableAlarm" android:exported="false" />
+        <service android:name=".MonitorService" android:foregroundServiceType="dataSync" android:exported="false"/>
+    </application>
+</manifest>

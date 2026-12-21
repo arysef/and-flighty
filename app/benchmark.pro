@@ -1,0 +1,25 @@
+# Retain the methods used by the isolated test APK for repeatable UI calibration.
+-keep,allowoptimization class dev.airframe.** { *; }
+-keep,allowoptimization class androidx.activity.ComponentActivity { *; }
+-keep,allowoptimization class androidx.activity.compose.ComponentActivityKt { *; }
+-keep,allowoptimization class androidx.activity.EdgeToEdge* { *; }
+-keep,allowoptimization class androidx.compose.runtime.** { *; }
+-keep,allowoptimization class androidx.compose.ui.semantics.** { *; }
+-keep,allowoptimization class androidx.compose.ui.Modifier** { *; }
+-keep,allowoptimization class androidx.compose.foundation.layout.Box* { *; }
+-keep,allowoptimization class com.google.protobuf.** { *; }
+-keep,allowoptimization class okhttp3.** { *; }
+-keep,allowoptimization class okio.** { *; }
+-keep,allowoptimization class kotlinx.coroutines.** { *; }
+-keep,allowoptimization class kotlin.** { *; }
+-keep,allowoptimization class androidx.tracing.** { *; }
+-keep,allowoptimization class androidx.activity.** { *; }
+-keep,allowoptimization class androidx.test.** { *; }
+-keep,allowoptimization class androidx.lifecycle.** { *; }
+-keep,allowoptimization class androidx.core.app.** { *; }
+-keep,allowoptimization class androidx.compose.ui.unit.** { *; }
+-keep,allowoptimization class androidx.compose.ui.platform.** { *; }
+-keep,allowoptimization class androidx.compose.ui.Alignment** { *; }
+-keep,allowoptimization class androidx.compose.ui.layout.** { *; }
+-keep,allowoptimization class androidx.compose.ui.node.** { *; }
+-keep,allowoptimization class androidx.annotation.** { *; }

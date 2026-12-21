@@ -1,0 +1,3 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+<path android:pathData="M0,0h108v108h-108Z"><aapt:attr name="android:fillColor"><gradient android:type="radial" android:centerX="33" android:centerY="17" android:gradientRadius="84"><item android:offset="0.000" android:color="#292732"/><item android:offset="0.500" android:color="#111116"/><item android:offset="1.000" android:color="#050508"/></gradient></aapt:attr></path>
+</vector>

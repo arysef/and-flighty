@@ -1,0 +1,9 @@
+<resources>
+    <string name="widget_open">Open Airframe</string>
+    <string name="widget_next">Next Flight</string>
+    <string name="widget_next_summary">Upcoming flights, countdowns, gates and times</string>
+    <string name="widget_memory">Travel Memories</string>
+    <string name="widget_memory_summary">Your personal Passport milestones and past flights</string>
+    <string name="widget_progress">Flight Progress</string>
+    <string name="widget_progress_summary">Airborne progress and gate information</string>
+</resources>

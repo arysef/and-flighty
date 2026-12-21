@@ -1,0 +1,19 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+
+# Terminal and runway indexes contain byte offsets into the corresponding tables.
+# A trailing tab represents an empty field.
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.idx binary
+*.afd binary
+*.afi binary
+*.afm binary
+*.afr binary
+*.bin binary
+*.jar binary
+*.webp binary
+*.jpg binary
+*.png binary

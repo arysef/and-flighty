@@ -1,0 +1,4 @@
+From,To,Gate Departure (Scheduled),Gate Departure (Actual),Take off (Actual),Landing (Actual),Gate Arrival (Scheduled),Gate Arrival (Actual),Airline,Flight,Aircraft Type Name,Tail Number,Seat,Cabin Class,Notes
+SFO,LHR,2026-03-01T18:00,2026-03-01T18:05,2026-03-01T18:27,2026-03-02T12:14,2026-03-02T12:45,2026-03-02T12:27,BA,284,Boeing 777-300ER,,12A,PREMIUM_ECONOMY,"Sample history, overnight flight"
+LHR,CDG,2026-03-04T09:00,2026-03-04T09:01,2026-03-04T09:22,2026-03-04T11:14,2026-03-04T11:20,2026-03-04T11:26,AF,1381,Airbus A320,,4B,ECONOMY,Sample connection
+CDG,SFO,2026-03-09T10:20,2026-03-09T10:25,2026-03-09T10:47,2026-03-09T13:44,2026-03-09T13:40,2026-03-09T13:58,AF,84,Boeing 777-300ER,,9A,BUSINESS,Sample return

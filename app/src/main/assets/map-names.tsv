@@ -1,0 +1,2853 @@
+water	Southern Ocean	-64.30247	-12.85719	16029	1
+water	Indian Ocean	-35.18901	71.91960	14753	1
+water	South Pacific Ocean	-29.10069	-124.03884	10875	1
+water	North Pacific Ocean	20.83353	-139.56584	9996	1
+water	South Atlantic Ocean	-34.57646	-18.39098	8523	1
+water	North Atlantic Ocean	41.55989	-34.33616	8098	1
+water	Philippine Sea	18.87278	133.56392	3614	1
+water	Mediterranean Sea	34.54361	17.04856	3385	1
+water	Caribbean Sea	15.08443	-74.81965	3121	1
+water	South China Sea	12.19720	114.44156	3000	1
+water	Arabian Sea	14.33789	62.68892	2923	1
+water	Coral Sea	-19.40951	157.27431	2838	1
+water	Tasman Sea	-40.33382	160.80727	2449	1
+water	Bay of Bengal	14.55663	87.46423	2009	1
+water	Sea of Japan	41.20336	136.74916	1961	1
+water	Sea of Okhotsk	51.52501	150.02380	1834	1
+water	Gulf of Mexico	25.39381	-88.87657	1799	1
+water	Weddell Sea	-75.09454	-42.16726	1781	1
+water	Red Sea	20.29598	38.65868	1742	1
+water	Ross Sea	-75.25236	-163.31314	1717	1
+water	Gulf of Alaska	58.54085	-146.16053	1606	1
+water	Labrador Sea	55.72834	-52.86867	1431	1
+water	Hudson Bay	59.95720	-86.39684	1259	1
+water	Caspian Sea	42.98695	49.58149	1167	1
+water	Black Sea	43.39506	35.64365	1141	1
+water	Beaufort Sea	72.02442	-137.10339	1121	1
+water	Baffin Bay	73.03688	-67.16837	971	1
+water	Persian Gulf	25.60590	53.47886	937	1
+water	Lake Tanganyika	-5.67645	29.58132	608	1
+water	Lake Superior	47.16747	-86.57278	580	1
+water	Lake Malawi	-11.93941	34.54424	548	1
+water	Lake Michigan	43.07025	-86.99270	499	1
+water	Lake Baikal	53.47776	108.17468	480	1
+water	Lake Balkhash	46.17636	74.25674	452	1
+water	Lake Winnipeg	53.12083	-98.29108	448	1
+water	Great Slave Lake	61.67760	-113.97209	420	1
+water	Lake Huron	44.68635	-82.22171	405	1
+water	Lake Victoria	-0.88158	33.23283	390	1
+water	Lake Erie	42.18874	-81.16686	379	1
+water	Great Bear Lake	65.92693	-120.47225	348	1
+water	Lake Ontario	43.65951	-77.62945	321	1
+water	Lake Ladoga	60.84032	31.48791	209	1
+water	South Aral Sea	44.87565	58.45432	176	1
+water	Lake Albert	1.71111	30.93031	155	1
+water	McLeod Bay	62.79198	-109.30251	143	1
+water	North Aral Sea	46.45985	60.64213	119	1
+water	Lake Saint Clair	42.43219	-82.67235	55	1
+region	Krasnoyarsk Krai	65.56020	95.20290	2886	2
+region	Sakha Republic	65.59640	130.98900	2720	2
+region	Western Australia	-25.84830	121.64600	2381	2
+region	Inner Mongolia	41.59380	111.62300	2256	2
+region	Queensland	-23.13640	144.77800	2055	2
+water	Greenland Sea	76.20245	-7.03433	2003	2
+water	Sargasso Sea	27.53219	-60.04188	1975	2
+region	Tibet	31.45150	88.41370	1957	2
+water	Gulf of Guinea	3.48183	1.86284	1947	2
+region	Amazonas	-4.21774	-63.78530	1942	2
+region	Quebec	52.25930	-73.71680	1932	2
+region	Alaska	65.36090	-151.60400	1920	2
+region	Xinjiang	41.12200	85.42530	1888	2
+water	Norwegian Sea	68.52476	2.43127	1806	2
+region	Nunavut	64.38530	-97.14430	1784	2
+region	Khabarovsk Krai	57.02320	135.44300	1773	2
+water	Mozambique Channel	-20.88947	39.73307	1770	2
+water	Laccadive Sea	6.39378	75.16418	1694	2
+region	Ontario	50.52440	-84.79430	1689	2
+water	Barents Sea	74.86897	39.27684	1675	2
+water	Bering Sea	57.49945	-170.71901	1665	2
+region	Northern Territory	-20.10260	133.78000	1654	2
+water	Java Sea	-5.14767	112.56671	1645	2
+region	British Columbia	54.69430	-124.66200	1616	2
+region	Northwest Territories	64.08310	-119.94200	1601	2
+region	Kamchatka Krai	56.53250	160.18700	1565	2
+region	Irkutsk	56.82550	105.96600	1464	2
+water	Kara Sea	75.72364	77.12763	1442	2
+region	Pará	-4.44313	-52.64910	1432	2
+water	Banda Sea	-5.93746	127.14351	1425	2
+region	Gansu	38.73930	100.73500	1403	2
+region	Khanty-Mansi Autonomous Okrug	61.43150	71.38060	1390	2
+region	South Australia	-29.65040	135.78300	1342	2
+water	Arafura Sea	-9.41679	135.25049	1255	2
+region	Texas	31.13100	-98.76070	1251	2
+region	Mato Grosso	-13.39260	-55.92350	1234	2
+region	Qinghai	35.26520	96.23770	1233	2
+region	Tanzania	-7.12608	35.28265	1230	2
+region	Alberta	55.28160	-115.00000	1224	2
+region	Manitoba	54.85000	-97.38280	1224	2
+region	Saskatchewan	52.13760	-105.06533	1224	2
+water	Andaman Sea	11.04059	95.53802	1217	2
+region	Republic of Buryatia	52.90610	109.34100	1207	2
+region	Yamalo-Nenets Autonomous Okrug	65.41170	75.18740	1201	2
+region	New South Wales	-32.47510	146.78100	1180	2
+region	Minas Gerais	-18.58950	-44.48080	1177	2
+water	Laptev Sea	75.62888	120.56260	1170	2
+water	Davis Strait	64.01803	-57.92129	1153	2
+water	East China Sea	29.15079	125.83348	1145	2
+region	Heilongjiang	46.84510	127.97000	1127	2
+region	Bahia	-12.36510	-41.80270	1089	2
+water	North Sea	56.14998	2.82455	1088	2
+region	Sichuan	30.54310	102.38400	1073	2
+region	Yukon	63.60880	-135.70000	1073	2
+water	Timor Sea	-10.78583	127.45759	1071	2
+region	California	36.74960	-119.59100	1053	2
+region	Zabaykalsky Krai	52.15900	116.55900	1031	2
+region	Maranhão	-5.01897	-45.38900	1030	2
+region	Komi Republic	64.11940	55.81830	1026	2
+region	Amur	52.92360	128.35400	1024	2
+region	Chukotka Autonomous Okrug	66.75170	170.51600	1010	2
+region	Newfoundland and Labrador	54.59219	-61.71230	988	2
+region	Magadan	62.62570	153.79700	959	2
+water	Chukchi Sea	69.35604	-171.59650	957	2
+water	Celebes Sea	3.83567	121.95854	951	2
+region	Sakhalin	50.77282	142.86378	948	2
+region	Nenets Autonomous Okrug	67.82710	56.28770	939	2
+region	São Paulo	-22.22670	-48.52060	925	2
+water	Bellingshausen Sea	-72.10110	-83.54240	922	2
+region	Montana	46.99650	-110.04400	916	2
+region	Tocantins	-10.22300	-48.25020	914	2
+region	Northern Cape	-29.74370	20.99610	910	2
+region	Piauí	-8.08698	-43.19740	906	2
+region	Yunnan	24.46030	101.66100	900	2
+water	Yellow Sea	35.40947	123.62907	896	2
+region	Madhya Pradesh	22.94040	78.42140	893	2
+region	Shaanxi	33.77130	108.36300	876	2
+region	Rajasthan	26.74680	73.85560	873	2
+region	Maharashtra	19.47230	75.46470	868	2
+water	Sulu Sea	8.39044	120.31910	863	2
+region	Andhra Pradesh	14.49756	78.73462	862	2
+region	Papua	-4.10825	138.68900	849	2
+region	Tomsk	58.44670	82.22990	835	2
+water	Gulf of Thailand	9.59854	101.91579	824	2
+region	Acre	-8.92850	-70.29760	809	2
+region	Victoria	-37.00820	144.75000	804	2
+region	Goiás	-15.86300	-49.57860	788	2
+region	North Carolina	35.61520	-78.86600	781	2
+region	Tennessee	35.75140	-86.34150	780	2
+region	Idaho	43.78250	-114.13300	778	2
+region	Nevada	39.42990	-117.02000	778	2
+region	Oklahoma	35.45200	-97.13090	777	2
+region	Jilin	43.29780	126.46600	776	2
+region	Guangdong	23.79240	113.72000	770	2
+region	Guangxi	23.74510	108.75600	770	2
+region	Rondônia	-10.97120	-63.14390	765	2
+region	Mato Grosso do Sul	-20.67560	-54.55020	763	2
+region	Karnataka	14.36810	75.66700	760	2
+region	Rio Grande do Sul	-29.72770	-53.65600	759	2
+region	East Kalimantan	1.28915	116.35400	752	2
+region	Uttar Pradesh	26.72010	80.99660	747	2
+region	Florida	28.15680	-81.62280	745	2
+region	Roraima	1.93803	-61.33250	743	2
+region	Hubei	30.98570	112.26400	739	2
+region	Orenburg	51.51570	56.21490	739	2
+region	Michigan	43.43430	-84.94790	735	2
+region	Hebei	38.52050	115.31400	730	2
+region	Nebraska	41.50020	-99.68550	728	2
+region	Tuva Republic	51.60510	93.99270	724	2
+region	Arkhangelsk	63.31320	41.99390	723	2
+region	Pernambuco	-8.47283	-37.29580	722	2
+water	Bay of Campeche	19.58768	-93.52965	717	2
+region	Chhattisgarh	21.80440	82.30690	708	2
+region	Shandong	36.32710	118.11400	704	2
+region	Eastern Cape	-32.06220	26.64170	703	2
+water	Baltic Sea	56.03105	18.17693	694	2
+region	Vologda	59.63970	40.93330	689	2
+region	Shanxi	37.75860	112.38900	685	2
+region	Virginia	37.74030	-78.24310	685	2
+region	Primorsky Krai	44.86220	134.59400	684	2
+region	Karelia	63.52950	33.14460	671	2
+region	Paraná	-24.66180	-51.32280	665	2
+region	Sverdlovsk	58.89520	61.70780	660	2
+region	Kentucky	37.39940	-85.57290	655	2
+region	Minnesota	46.05920	-93.36400	653	2
+region	England	52.46471	-1.43747	650	2
+region	Kansas	38.50000	-98.33090	648	2
+region	Oregon	43.83330	-120.38600	648	2
+region	West Bengal	23.05230	87.72890	637	2
+region	Altai Republic	52.42680	82.86670	636	2
+region	Assam	26.33020	92.99290	635	2
+region	Odisha	20.62500	84.43410	635	2
+region	Novosibirsk	55.31390	80.08320	633	2
+region	Arizona	34.30460	-111.93500	631	2
+region	New Mexico	34.50020	-106.02400	631	2
+region	Amapá	1.41157	-51.68420	629	2
+region	Perm Krai	58.87350	56.58780	621	2
+region	Jiangxi	27.63970	116.01700	618	2
+region	Tyumen	57.26390	68.51860	616	2
+region	Illinois	39.94600	-89.19910	615	2
+region	Hunan	27.66670	111.71200	607	2
+region	Tamil Nadu	11.01590	78.27040	607	2
+region	Colorado	38.99980	-105.54300	606	2
+region	South Dakota	44.47110	-100.25500	606	2
+region	Western Cape	-33.50350	20.97450	601	2
+region	West Kalimantan	-0.06365	111.30400	595	2
+region	Washington	47.48650	-120.36100	593	2
+region	Guizhou	26.80330	106.55900	587	2
+region	Henan	33.90550	113.48400	583	2
+region	Anhui	31.95370	117.25300	582	2
+region	Missouri	38.54870	-92.44600	581	2
+region	Liaoning	41.38600	123.07000	580	2
+region	Saratov	51.67420	46.63680	578	2
+water	Bay of Biscay	45.89680	-4.27395	577	2
+region	Omsk	56.04710	73.39950	573	2
+region	Arunachal Pradesh	28.40560	94.46730	569	2
+region	Wyoming	42.99990	-107.55200	569	2
+region	North West	-26.39990	25.74030	565	2
+region	Ceará	-5.37602	-39.34290	564	2
+region	Central Kalimantan	-1.84217	113.28600	563	2
+region	North Dakota	47.46750	-100.30200	563	2
+region	Utah	39.50070	-111.54400	556	2
+region	Limpopo	-23.58590	29.13010	555	2
+region	Kirov	58.19260	50.11120	554	2
+region	Bashkortostan	54.20860	56.55750	552	2
+region	Murmansk	67.96090	34.32120	540	2
+region	Iowa	42.04230	-93.38910	537	2
+region	Mississippi	32.86570	-89.71890	536	2
+region	Wisconsin	44.37090	-89.58310	536	2
+region	Alabama	32.85510	-86.71840	532	2
+region	New York	43.19880	-75.32420	531	2
+region	Free State	-28.58150	26.49140	530	2
+region	Santa Catarina	-27.03920	-51.15860	528	2
+region	Fujian	26.40800	118.17800	525	2
+region	Kemerovo	54.64620	87.16760	519	2
+region	Jiangsu	32.98440	119.94200	518	2
+region	Georgia	32.85470	-83.40780	516	2
+region	Central Sulawesi	-1.30097	120.15300	511	2
+water	Amundsen Sea	-73.95952	-107.16449	501	2
+region	Kerala	10.36660	76.52370	500	2
+region	Bihar	25.68530	85.81340	498	2
+region	Pennsylvania	40.86010	-77.60940	488	2
+region	Chelyabinsk	54.11310	60.23830	487	2
+region	Maine	45.14800	-69.19730	487	2
+region	Louisiana	30.52740	-91.99910	480	2
+region	West Papua	-1.32525	132.82500	480	2
+region	Telangana	17.42731	78.46844	479	2
+region	Rostov	47.99130	41.26130	476	2
+region	KwaZulu-Natal	-28.74680	30.82310	475	2
+region	Jharkhand	23.52210	85.05840	465	2
+region	Republic of Khakassia	53.36430	89.84050	459	2
+region	Ningxia	37.17620	106.03800	458	2
+region	Volgograd	49.50140	44.44880	454	2
+region	Tver	57.02970	34.54450	453	2
+region	Arkansas	34.75630	-92.14280	452	2
+region	Republic of Kalmykia	46.51910	45.46810	451	2
+region	North Sumatra	2.36304	99.21610	450	2
+region	Scotland	56.51058	-3.83798	450	2
+region	Leningrad	59.99050	32.77360	446	2
+region	South Sumatra	-3.38240	104.07300	445	2
+region	Zhejiang	29.10840	119.97000	444	2
+region	South Carolina	33.85780	-80.64710	443	2
+region	Indiana	39.88740	-86.13960	442	2
+region	Republic of Tatarstan	55.37400	50.73640	442	2
+region	Ohio	40.09240	-82.67190	436	2
+region	Paraíba	-7.34234	-36.27260	436	2
+region	South Sulawesi	-3.74440	119.99000	430	2
+region	Kurgan	55.43160	65.35050	426	2
+region	West Virginia	38.64220	-80.71280	424	2
+region	Republic of Dagestan	42.36000	47.14240	423	2
+region	Kostroma	58.38820	43.46890	420	2
+region	Riau	0.39689	101.74500	417	2
+region	Nova Scotia	45.22930	-62.81130	414	2
+region	East Java	-7.88129	112.61600	406	2
+region	New Brunswick	46.58220	-66.45580	405	2
+region	Krasnodar Krai	45.83970	39.46880	404	2
+region	Rio Grande do Norte	-5.66157	-36.54720	403	2
+region	Rio de Janeiro	-22.40490	-43.11520	403	2
+region	Nizhny Novgorod	56.13840	44.77510	402	2
+region	Mpumalanga	-25.98930	30.14210	395	2
+region	Novgorod	58.42280	32.94540	386	2
+region	Aceh	4.41533	96.99560	385	2
+region	Stavropol Krai	44.98100	43.27910	384	2
+region	Maryland	39.38740	-77.04540	382	2
+region	Pskov	57.24490	29.12290	382	2
+region	Jambi	-1.65497	102.82300	380	2
+region	Espírito Santo	-19.69160	-40.54360	378	2
+region	West Sumatra	-0.64261	100.61100	375	2
+region	Astrakhan	47.03340	47.72270	371	2
+water	Irish Sea	53.67360	-5.10150	365	2
+region	Haryana	29.10030	76.27100	363	2
+region	East Nusa Tenggara	-8.58443	120.68900	355	2
+region	North Maluku	1.53685	127.82762	346	2
+region	Central Java	-7.29010	109.89600	345	2
+region	Alagoas	-9.77391	-36.69170	338	2
+region	Maluku	-3.13001	129.35926	337	2
+region	Voronezh	50.77740	40.52230	335	2
+region	Tasmania	-42.13830	146.60300	334	2
+region	Uttarakhand	30.05760	79.28410	331	2
+region	Punjab	31.02450	75.37620	329	2
+region	Jewish	48.64000	132.75800	328	2
+region	Penza	53.05620	44.81590	326	2
+region	Samara	53.17830	50.43770	324	2
+region	Serbia	43.86187	21.18436	317	2
+region	Moscow	55.15080	38.67100	316	2
+region	South Kalimantan	-3.00713	115.45100	314	2
+region	Kursk	51.73580	36.29210	305	2
+region	West Sulawesi	-2.69615	119.31600	305	2
+region	Bengkulu	-3.48606	102.36800	304	2
+region	Meghalaya	25.48040	91.30310	303	2
+region	Udmurt Republic	57.34330	52.79570	299	2
+region	Smolensk	54.67260	33.08030	298	2
+region	Massachusetts	42.37390	-71.99930	295	2
+region	Republic of Mordovia	54.11540	44.46310	295	2
+region	Ulyanovsk	53.92480	47.37730	294	2
+region	New Hampshire	43.59930	-71.63010	290	2
+region	Vladimir	55.89660	40.62070	290	2
+region	Belgorod	50.87570	37.27700	282	2
+region	Mizoram	23.20370	92.84090	281	2
+region	Mari El Republic	56.54070	47.91310	280	2
+region	West Java	-6.90763	107.63800	278	2
+region	Bryansk	53.08680	33.28030	273	2
+region	West Nusa Tenggara	-8.77814	117.34724	272	2
+region	Ivanovo	57.12130	41.62440	271	2
+region	New Jersey	40.04490	-74.46530	270	2
+region	Yaroslavl	57.73290	39.25470	269	2
+region	Ryazan	54.33630	40.62580	261	2
+region	Gorontalo	0.76050	122.33100	260	2
+region	Lampung	-4.91900	105.05900	255	2
+region	Hainan	19.18650	109.82500	254	2
+region	Vermont	44.08860	-72.73170	254	2
+region	Kaluga	54.24210	35.34160	249	2
+region	Tambov	52.78080	41.59450	248	2
+region	North Sulawesi	0.85304	124.44600	239	2
+region	Flemish Region	51.12132	4.65877	232	2
+water	Lake Onega	61.74009	35.55339	230	2
+region	Walloon Region	50.33958	5.22748	229	2
+region	Sergipe	-10.59180	-37.38360	227	2
+region	Southeast Sulawesi	-4.07460	122.11900	226	2
+region	Wales	52.08693	-3.78871	219	2
+region	Oryol	52.87780	36.41660	218	2
+region	Vojvodina	45.40283	19.99959	210	2
+region	Tula	54.06680	37.41610	209	2
+region	Kaliningrad	54.66360	21.22870	208	2
+region	Manipur	24.74420	93.84570	205	2
+region	Nagaland	26.10940	94.56640	203	2
+region	Lipetsk	52.74620	39.20730	201	2
+region	Gauteng	-26.16820	28.20740	199	2
+region	Bangka Belitung Islands	-2.00877	105.91839	190	2
+region	Chuvash Republic	55.48830	47.16620	190	2
+region	Prince Edward Island	46.34170	-63.38620	187	2
+region	Tripura	23.85190	91.70310	178	2
+region	Northern Ireland	54.64163	-7.19417	177	2
+region	Chechen Republic	43.21530	45.75700	172	2
+region	Banten	-6.25794	106.16700	171	2
+region	Kabardino-Balkaria	43.37570	43.39820	167	2
+region	Republic of Adygea	44.46580	40.12930	165	2
+region	Connecticut	41.64860	-72.75940	160	2
+region	Karachay-Cherkess Republic	43.70730	41.68660	160	2
+water	Lagoa Mirim	-32.68040	-52.89109	157	2
+water	Titicaca	-15.87196	-69.30899	157	2
+region	Delaware	38.86570	-75.41120	154	2
+region	Hawaii	19.63325	-155.52612	151	2
+region	Republic of North Ossetia-Alania	42.99690	44.16530	142	2
+water	Lake Eyre North	-28.38887	137.32627	140	2
+region	Bali	-8.34120	115.17900	139	2
+region	Kagoshima Prefecture	31.83196	130.46383	129	2
+water	Nicaragua	11.37971	-85.18483	128	2
+region	Gunma Prefecture	36.55920	139.02500	119	2
+water	Vänern	58.80755	12.95118	117	2
+region	Sikkim	27.57090	88.44820	114	2
+region	Republic of Ingushetia	43.36610	44.84680	112	2
+water	Great Salt Lake	41.11328	-112.55632	111	2
+region	Goa	15.31330	73.99510	100	2
+region	Nagasaki Prefecture	32.95384	129.99338	92	2
+region	Okinawa Prefecture	26.57126	128.01185	89	2
+region	Australian Capital Territory	-35.46180	148.98300	87	2
+region	Rhode Island	41.62420	-71.50820	79	2
+water	Lake Tana	12.01568	37.33818	76	2
+region	Riau Islands	4.01049	108.19557	66	2
+water	Scotia Sea	-61.18513	-54.70501	65	2
+water	Lake Okeechobee	26.94208	-80.84096	57	2
+water	Lake Chad	13.11668	14.52634	56	2
+water	Drake Passage	-64.54798	-64.02787	13	2
+region	Andes	-21.23491	-68.09008	7261	3
+region	Antarctic Plateau	-84.16065	64.28572	7102	3
+region	Sahara	21.97486	12.67798	5727	3
+region	West Antarctica	-81.39411	-109.28638	4634	3
+region	Siberia	62.40049	113.61228	4509	3
+region	North European Plain	62.32092	43.43690	4339	3
+region	East Antarctica	-78.76420	89.99915	4196	3
+region	Canadian Shield	62.66846	-101.43891	3852	3
+region	Amazon basin	-6.76325	-61.30418	3592	3
+region	Indian subcontinent	22.31675	78.22693	2944	3
+region	Great Plains	44.85105	-102.20715	2888	3
+region	Tibetan Plateau	35.39752	93.01373	2882	3
+region	Great Dividing Range	-22.62412	147.61094	2821	3
+region	Rocky Mountains	43.12604	-109.89046	2718	3
+region	Greenland	75.10528	-39.92921	2645	3
+region	Arabian Peninsula	20.52131	48.11116	2600	3
+water	Great Australian Bight	-36.60499	132.13119	2488	3
+region	Congo basin	-1.12927	21.49195	2374	3
+region	Kazakh Steppe	50.48506	69.33076	2254	3
+region	Mainland Southeast Asia	19.10655	100.19509	2048	3
+region	Western Plateau	-25.67640	125.64015	2039	3
+region	Himalayas	28.11912	87.03086	1932	3
+region	Gobi Desert	41.74551	101.93816	1897	3
+region	Central America	16.97292	-90.81492	1889	3
+region	Ural Mountains	56.96383	58.89250	1867	3
+region	Tian Shan	42.56252	82.51037	1841	3
+region	Transantarctic Mountains	-77.80950	160.81485	1780	3
+region	Scandinavia	65.46812	17.00513	1751	3
+region	Madagascar	-19.30687	46.86677	1500	3
+region	Antarctic Peninsula	-70.94204	-64.37827	1264	3
+region	North China Plain	36.38608	116.53683	1120	3
+region	Iberian Peninsula	38.78972	-3.57041	1086	3
+region	Caucasus Mountains	43.07239	43.33510	1001	3
+water	Gulf of California	26.04109	-110.35576	960	3
+water	Gulf of Aden	12.64923	48.14400	948	3
+region	Balochistan	27.51940	65.55120	920	3
+region	North Darfur	16.46020	25.50600	910	3
+region	Alps	46.71194	10.67024	853	3
+water	Hudson Strait	61.91081	-69.95078	833	3
+region	Northern	19.31510	28.83290	808	3
+region	Río Negro	-40.12610	-67.36410	780	3
+region	Santa Cruz	-49.04280	-69.65960	711	3
+region	Santa Fe	-30.77640	-60.85930	710	3
+water	Tyrrhenian Sea	40.22948	11.77324	708	3
+water	Gulf of Carpentaria	-14.76967	138.66746	701	3
+water	Gulf of Bothnia	61.88042	19.48566	690	3
+region	Chubut	-43.99950	-67.86420	685	3
+region	River Nile	17.55800	33.76230	676	3
+water	Adriatic Sea	42.97254	15.55673	670	3
+region	Salta	-25.02030	-64.47150	633	3
+region	Khyber Pakhtunkhwa	34.94070	72.64020	628	3
+region	Aysén	-46.87160	-73.38990	624	3
+region	Mendoza	-34.84840	-68.54230	623	3
+region	Córdoba	-32.32750	-63.75010	620	3
+water	English Channel	49.59559	-4.20410	595	3
+region	North Kordofan	14.52950	29.61220	594	3
+region	Red Sea	19.52890	35.88730	571	3
+region	South Kordofan	11.45040	29.83000	569	3
+region	Antofagasta	-23.31780	-68.87390	567	3
+water	White Sea	65.54898	38.19196	564	3
+region	Catamarca	-26.77090	-67.00860	554	3
+region	Neuquén	-38.35790	-69.98330	552	3
+region	Sindh	26.37340	68.86850	538	3
+region	Jonglei	7.24610	32.57950	526	3
+region	Western Equatoria	5.41296	28.61690	519	3
+water	Gulf of Oman	24.23372	59.39895	517	3
+region	Iceland	64.85498	-19.01589	514	3
+region	Santiago del Estero	-27.68820	-63.44500	509	3
+region	Chaco	-26.50900	-60.87520	504	3
+region	Western Bahr el Ghazal	7.31134	26.38040	497	3
+region	Atacama	-27.44690	-69.91230	496	3
+region	Formosa	-24.91460	-59.94940	491	3
+region	South Darfur	11.36940	24.59640	491	3
+region	La Pampa	-37.38610	-65.83860	481	3
+region	Upper Nile	10.35770	32.52510	475	3
+region	La Rioja	-29.37620	-67.52830	467	3
+region	San Luis	-33.94690	-66.13500	462	3
+region	Eastern Equatoria	4.79636	33.53510	457	3
+water	James Bay	53.67441	-80.43611	453	3
+region	San Juan	-30.97000	-68.66120	438	3
+region	Entre Ríos	-32.02750	-59.28240	433	3
+region	Los Lagos	-41.48546	-72.31288	419	3
+region	West Soudan	14.21090	23.08630	414	3
+region	Niger State	9.95553	5.45494	413	3
+region	Borno State	12.00190	13.15330	409	3
+region	East Darfur	11.02630	26.52950	399	3
+region	Corrientes	-28.83870	-57.64820	394	3
+region	Adamawa State	9.47906	12.57680	388	3
+region	Kwara State	8.80445	4.46906	384	3
+region	Bavaria	49.00560	11.39660	366	3
+region	Blue Nile	11.16570	34.11550	365	3
+region	White Nile	13.59510	32.36330	357	3
+region	Unity	8.99929	29.88830	355	3
+region	Taraba State	7.93608	10.54280	353	3
+region	Coquimbo	-30.58380	-70.77490	350	3
+region	Kebbi State	11.77120	4.06548	348	3
+region	Lakes	6.88023	30.13690	339	3
+region	Al Qadarif	14.02830	35.03510	338	3
+region	Bauchi State	10.41010	9.88584	334	3
+region	Lower Saxony	52.77500	8.86184	332	3
+region	Northern Bahr el Ghazal	8.90381	27.53500	322	3
+region	Central Darfur	12.19830	23.34670	320	3
+region	Jujuy	-23.17640	-65.70540	316	3
+region	Sennar	13.21000	34.25200	314	3
+region	Yobe State	12.31560	11.58810	311	3
+water	Lake Athabasca	59.24943	-108.67393	304	3
+region	Central Equatoria	4.68142	31.28540	301	3
+region	Kassala	15.62650	35.59790	300	3
+region	Kaduna State	10.32940	7.43906	295	3
+region	Khartoum	15.73380	32.98230	295	3
+region	Misiones	-27.12620	-54.84060	295	3
+region	Nasarawa State	8.50412	8.27694	294	3
+region	Sokoto State	13.06030	5.43660	286	3
+water	Lake Saimaa	62.14644	28.67332	282	3
+region	Kogi State	7.78485	6.61420	279	3
+region	Tarapacá	-20.24270	-69.36830	279	3
+region	Jigawa State	12.07140	9.36225	271	3
+region	Benue State	7.48719	8.70736	268	3
+region	Warrap	7.85589	28.69940	268	3
+region	Zamfara State	12.00840	6.12834	257	3
+region	Baden-Württemberg	48.59000	9.00328	252	3
+region	Hesse	50.60980	8.95873	251	3
+region	North Rhine-Westphalia	51.61460	7.65708	250	3
+region	Mecklenburg-Western Pomerania	53.75280	12.56470	249	3
+region	Katsina State	12.50560	7.58609	248	3
+region	Brandenburg	52.81560	12.92060	244	3
+region	Cross River State	5.93762	8.67873	243	3
+region	Biobío	-36.97910	-72.34750	237	3
+region	Oyo State	8.18969	3.61681	237	3
+region	Saxony-Anhalt	51.93380	11.67960	236	3
+region	Araucanía	-38.73800	-72.38060	235	3
+region	Badajoz	38.57310	-6.26724	234	3
+region	Plateau State	8.95327	9.60601	230	3
+region	Kano State	11.73230	8.54146	226	3
+region	Cáceres	39.72790	-6.08204	223	3
+region	Valparaíso	-32.48840	-70.93600	222	3
+region	Maule	-35.60670	-71.58110	221	3
+region	Rhineland-Palatinate	49.86850	7.36974	220	3
+region	Tucumán	-26.97110	-65.33870	220	3
+region	Saxony	51.00530	13.45960	219	3
+region	Asturias	43.32610	-5.84196	215	3
+water	Gulf of Honduras	16.33418	-87.98084	214	3
+region	Ondo State	7.14440	5.19165	213	3
+region	Al Jazirah	14.67710	33.33620	212	3
+region	Ogun State	7.01845	3.29255	212	3
+region	Toledo	39.74010	-3.95134	212	3
+region	Zaragoza	41.58140	-1.05380	211	3
+water	Reindeer Lake	57.21346	-102.35577	211	3
+region	Ciudad Real	38.89360	-3.74727	207	3
+region	Edo State	6.52416	5.84934	204	3
+region	Gombe State	10.43420	11.24210	195	3
+region	Burgos	42.34800	-3.60703	194	3
+region	Delta State	5.44265	5.88195	194	3
+region	Thuringia	50.90520	11.09760	194	3
+region	León	42.60060	-5.75872	192	3
+region	O'Higgins	-34.52550	-71.07560	188	3
+region	Granada	37.26650	-3.24110	186	3
+region	Arica y Parinacota	-18.32070	-69.68040	185	3
+water	Laguna Madre	25.05286	-97.61016	184	3
+region	Los Ríos	-40.11860	-72.68290	182	3
+region	Lagos	6.43313	3.52478	181	3
+water	Lake Manitoba	50.53465	-98.33936	180	3
+region	Lleida	42.01430	1.11518	179	3
+region	Santiago	-33.45680	-70.75270	179	3
+water	Lake Winnipegosis	52.72165	-99.87433	178	3
+region	Teruel	40.62500	-0.80941	177	3
+water	Issyk-Kul	42.38637	77.10951	175	3
+region	Huesca	42.18630	-0.01281	174	3
+region	Cuenca	39.91150	-2.15126	173	3
+region	Albacete	38.83400	-1.94309	172	3
+region	Córdoba	37.96990	-4.74788	171	3
+region	Schleswig-Holstein	54.13150	9.84605	171	3
+region	Guadalajara	40.84220	-2.53087	169	3
+region	Ñuble	-36.61933	-72.06843	167	3
+region	Seville	37.43800	-5.73917	166	3
+region	Málaga	36.83800	-4.68606	164	3
+region	Jaén	37.98290	-3.43703	163	3
+region	Trentino-South Tyrol	46.70700	11.44110	160	3
+region	Lugo	42.94670	-7.44266	159	3
+region	Huelva	37.62170	-6.90248	156	3
+region	Salamanca	40.83240	-5.99260	156	3
+region	Navarre	42.74930	-1.63845	155	3
+region	Rivers State	4.99790	6.81969	154	3
+region	Murcia	37.91360	-1.45758	153	3
+water	Lake Mistassini	50.91363	-73.65235	151	3
+region	Zamora	41.68370	-5.84292	149	3
+region	Bayelsa State	4.73907	5.97421	148	3
+region	Soria	41.64630	-2.55925	146	3
+water	Manicouagan	51.34355	-68.33572	145	3
+region	Palencia	42.33860	-4.59868	143	3
+region	Valencia	39.30030	-0.71225	143	3
+region	Community of Madrid	40.45930	-3.67012	141	3
+region	A Coruña	43.10260	-8.39736	140	3
+water	Syvash	45.80380	34.81697	139	3
+region	Almería	37.15630	-2.22473	137	3
+region	Cantabria	43.21820	-4.02085	137	3
+region	Potenza	40.33310	15.94080	137	3
+region	Valladolid	41.57150	-4.83256	135	3
+region	Abia State	5.57402	7.56019	134	3
+water	Rybinsk	58.44563	38.43979	134	3
+region	Girona	42.08440	2.79123	133	3
+region	Ourense	42.16090	-7.59234	132	3
+region	Ávila	40.56110	-4.87934	132	3
+region	Enugu State	6.55396	7.38408	131	3
+region	Messina	38.04650	14.91170	129	3
+region	Rome	41.96500	12.73080	129	3
+region	Brescia	45.63100	10.35740	128	3
+region	Segovia	41.20660	-4.04672	127	3
+water	Lake of the Woods	49.09833	-94.90506	127	3
+region	Barcelona	41.65750	2.00777	125	3
+region	Osun State	7.47613	4.54911	123	3
+region	Ebonyi State	6.32648	7.98254	122	3
+region	Tarragona	41.14760	0.87301	122	3
+region	Cosenza	39.55550	16.31230	121	3
+region	Cádiz	36.48280	-5.82488	121	3
+region	Turin	45.16090	7.47211	121	3
+region	Anambra State	6.30827	6.98472	120	3
+region	Palermo	37.88900	13.55830	119	3
+region	Castellón	40.22200	-0.09751	118	3
+region	La Rioja	42.31790	-2.40337	118	3
+region	Cagliari	39.45020	9.25740	117	3
+region	Trentino	46.04150	10.99470	117	3
+water	Mälaren	59.43478	17.42853	117	3
+region	Alicante	38.54180	-0.53388	116	3
+region	Akwa Ibom State	4.89926	7.90963	115	3
+region	Perugia	43.10110	12.49250	114	3
+region	Cuneo	44.48620	7.63034	113	3
+region	Salerno	40.43620	15.21890	112	3
+region	Udine	46.08390	13.19610	110	3
+region	Latina	41.38150	13.08780	109	3
+region	Sondrio	46.20350	9.81202	109	3
+region	Pontevedra	42.52570	-8.49980	107	3
+region	Rovigo	45.05320	11.86950	106	3
+region	Federal Capital Territory	8.78852	7.18889	105	3
+region	Foggia	41.54760	15.51110	105	3
+water	Lake Nipigon	49.90051	-88.48022	104	3
+region	Nuoro	40.33240	9.40063	103	3
+region	L'Aquila	42.05750	13.60340	102	3
+region	Agrigento	37.45220	13.49380	101	3
+region	Bari	40.92800	16.77060	101	3
+region	Catania	37.58820	14.96900	101	3
+water	Wollaston Lake	58.21714	-103.35571	101	3
+region	Ekiti State	7.67104	5.35929	100	3
+region	Sassari	40.63610	8.68451	97	3
+region	Balearic Islands	39.61620	2.99156	96	3
+region	Modena	44.43110	10.85160	94	3
+region	Taranto	40.60810	17.10950	93	3
+region	Grosseto	42.81940	11.20460	92	3
+region	Ferrara	44.77300	11.93050	91	3
+water	IJsselmeer	52.66598	5.42131	91	3
+region	Aosta	45.71260	7.35059	88	3
+region	Belluno	46.31690	12.14490	88	3
+region	Oristano	40.00010	8.73034	88	3
+region	Vercelli	45.84160	8.15956	88	3
+region	Viterbo	42.42990	11.97060	88	3
+region	Florence	43.73040	11.32330	87	3
+region	Mantua	45.13960	10.73550	87	3
+region	Matera	40.45330	16.48760	87	3
+region	Venice	45.45910	12.16470	87	3
+region	Verona	45.45280	11.04330	87	3
+region	Alessandria	44.81020	8.74818	86	3
+region	Cremona	45.22600	9.99563	86	3
+region	Imo State	5.55004	7.01557	86	3
+region	Siena	43.22050	11.42070	86	3
+region	Vicenza	45.71200	11.47530	86	3
+region	Araba / Álava	42.89020	-2.69660	85	3
+region	Reggio Emilia	44.66990	10.61860	85	3
+region	Avellino	40.94040	15.10440	84	3
+region	Biscay	43.23920	-2.79530	84	3
+region	Frosinone	41.61060	13.55750	84	3
+region	Parma	44.63550	10.04000	84	3
+region	Syracuse	37.08690	15.05490	84	3
+region	Reggio Calabria	38.23630	16.01520	83	3
+region	Terni	42.57880	12.48620	83	3
+region	Bologna	44.39490	11.41490	82	3
+region	Caltanissetta	37.22300	14.15980	82	3
+region	Pavia	45.13960	9.25580	82	3
+region	Catanzaro	38.87800	16.47360	81	3
+region	Olbia-Tempio	40.92820	9.28605	81	3
+region	Arezzo	43.52980	11.77580	80	3
+region	Lecce	40.16700	18.20940	80	3
+region	Liguria	44.46750	9.15064	80	3
+region	Pisa	43.55280	10.67590	80	3
+region	Sahel	14.19992	20.77968	5867	4
+region	Brazilian Highlands	-16.60193	-46.31420	3205	4
+region	Central Lowlands	40.69910	-90.78841	2774	4
+region	Wilkes Land	-77.89992	118.38894	2691	4
+region	Patagonia	-40.61939	-68.01567	2429	4
+region	Atlantic coastal plain	31.17957	-84.07219	2263	4
+region	New Guinea	-4.76613	140.92271	2198	4
+region	Pontic-Caspian steppe	51.01543	45.82872	2163	4
+region	Appalachian Mountains	36.17270	-84.19607	2044	4
+region	Atlas Mountains	33.45214	-2.55941	2005	4
+region	Central Siberian Plateau	65.71555	104.74589	1976	4
+region	Queen Maud Land	-77.23384	14.60691	1934	4
+region	Kunlun Mountains	36.11784	84.87579	1926	4
+region	Mato Grosso Plateau	-10.01510	-56.76214	1830	4
+region	Kalahari Desert	-25.05102	21.48321	1706	4
+region	Selva	-4.75560	-73.12716	1696	4
+water	Solomon Sea	-7.22427	152.36674	1670	4
+region	horn of Africa	6.28885	45.23185	1612	4
+region	Pampas	-34.72619	-63.16261	1603	4
+region	Gran Chaco	-24.12481	-60.53106	1596	4
+region	Anatolia	39.69538	36.58523	1585	4
+water	Great Barrier Reef	-21.57789	151.52622	1585	4
+region	Ethiopian Highlands	9.07741	36.64520	1549	4
+water	Northwest Passage	74.36059	-97.04101	1507	4
+region	Indo-Gangetic Plain	26.12191	83.97047	1468	4
+region	Altai Mountains	46.80654	92.03185	1410	4
+region	Mongolian Plateau	47.19942	108.16666	1373	4
+region	Balkans	42.30875	22.17555	1351	4
+region	Eastern	22.98750	50.17140	1335	4
+region	Coast Mountains	54.17791	-128.55412	1310	4
+region	Llanos	6.57928	-69.52257	1298	4
+region	Kamchatka Peninsula	56.76822	160.18669	1288	4
+region	Sumatra	0.27247	101.02087	1283	4
+region	Turan Depression	41.45475	62.95703	1253	4
+region	Great Artesian Basin	-26.68313	142.87271	1244	4
+region	Borneo	1.01168	114.45610	1241	4
+region	Annamite Range	14.66214	107.37213	1220	4
+region	Marie Byrd Land	-79.34725	-126.85730	1211	4
+region	Cascade Range	46.71786	-121.48117	1210	4
+region	Rub' al Khali	20.39844	50.48603	1191	4
+water	Bismarck Sea	-3.68401	147.71871	1190	4
+region	Brooks Range	68.73686	-152.01443	1174	4
+region	Great Basin	39.02412	-116.43868	1161	4
+region	Greater Khingan	48.71171	121.27101	1152	4
+region	Caatinga	-5.93544	-39.29653	1123	4
+region	Karaganda	48.08230	70.19250	1109	4
+region	Tombouctou	19.90730	-3.29500	1105	4
+region	Zagros Mountains	30.36450	51.32954	1018	4
+region	Honshu	36.35075	138.82067	980	4
+region	Great Britain	52.79487	-1.63068	960	4
+region	Talos Dome	-75.15124	152.30735	958	4
+region	Stanovoy Range	55.74484	131.15480	938	4
+region	Manchurian Plain	43.98640	123.09251	930	4
+region	Riyadh	23.34320	45.14040	920	4
+region	Rift Valley	1.15655	36.01690	914	4
+water	Strait of Malacca	5.88278	98.61473	893	4
+water	Ceram Sea	-2.51678	131.05445	891	4
+region	Malay Peninsula	4.46635	102.12365	888	4
+water	Gulf of Saint Lawrence	48.34085	-61.17021	877	4
+region	Rockefeller Plateau	-80.79187	-136.16674	853	4
+region	Deccan Plateau	17.10810	77.22591	851	4
+region	Hodh Ech Chargui	18.02250	-7.19158	849	4
+region	Siwalik Hills	28.03608	83.07490	847	4
+region	Tiris Zemmour	24.33490	-8.99419	846	4
+region	Bolshezemelskaya Tundra	66.68408	56.16101	841	4
+region	Northern Borders	29.22700	43.31240	827	4
+region	Adrar	20.76340	-10.33390	820	4
+region	Hindu Kush	35.80277	70.87212	816	4
+region	North Island	-38.01987	175.62109	799	4
+region	East Kazakhstan	48.34050	81.97680	786	4
+region	Aktobe	48.02880	58.93730	780	4
+region	Cuando Cubango	-16.31100	19.92180	740	4
+water	Makassar Strait	-2.01634	118.00916	735	4
+region	Kostanay	51.28540	64.12910	729	4
+region	Kyzylorda	44.60120	63.61510	721	4
+region	Yamal Peninsula	70.91262	69.87147	716	4
+region	Hollick-Kenyon Plateau	-79.24932	-98.72353	714	4
+region	Sistan and Baluchestan	27.42680	61.04710	711	4
+region	Atyrau	47.77440	51.75850	709	4
+region	North Eastern	1.01482	40.27480	708	4
+water	Ionian Sea	37.90951	18.56398	704	4
+region	Almaty	45.07070	78.22460	697	4
+region	Ömnögovi	43.46360	103.76200	694	4
+region	Sonora	29.52930	-110.48500	686	4
+region	Chihuahua	28.97300	-106.23200	685	4
+region	Al-Jowf	29.55890	38.36510	682	4
+region	South Island	-42.47119	172.36359	682	4
+water	Molucca Sea	0.34374	125.97356	681	4
+region	Kerman	30.12340	56.95670	672	4
+region	Moxico	-13.28100	21.00330	662	4
+region	Central	-14.51990	28.37550	659	4
+region	Kidal	19.42580	1.09427	657	4
+region	Hormozgan	27.64550	56.25050	653	4
+region	Makkah	21.43480	40.25420	650	4
+region	Gao	16.44820	1.26410	632	4
+water	Shelikhov Gulf	59.88350	157.77129	622	4
+region	Alaska Range	63.23245	-146.01398	615	4
+region	Akmola	51.92800	69.85190	608	4
+region	Northwestern	-12.73030	24.78470	608	4
+region	Tamaulipas	24.08080	-98.51970	606	4
+region	Dome A	-80.37042	77.37110	602	4
+region	Dome C	-75.10272	123.37709	602	4
+region	Dome F	-77.32659	39.70265	602	4
+region	Yazd	32.70740	55.52420	601	4
+region	Turkistan	42.71870	68.75330	597	4
+region	Coahuila	27.44730	-101.88500	593	4
+region	Veracruz	19.09260	-96.59530	593	4
+region	American Highland	-74.18461	72.81813	585	4
+region	Mangystau	44.03510	53.85380	581	4
+region	West Kazakhstan	49.89090	50.51450	579	4
+region	Manica	-20.81100	33.46780	578	4
+region	Dornod	48.77660	114.26100	576	4
+region	Bayankhongor	45.83170	99.69550	575	4
+region	Ha'il	27.26520	41.70760	574	4
+region	Razavi Khorasan	35.58400	58.79760	573	4
+region	Baja California Sur	25.06560	-111.45200	570	4
+region	Govi-Altai	45.46270	95.77760	563	4
+region	Otjozondjupa	-20.00320	18.28760	560	4
+region	Hardap	-24.51080	17.21670	559	4
+region	Balkan	39.72440	55.25710	558	4
+region	Isfahan	32.98370	52.41950	556	4
+region	Tabuk	27.91460	36.80140	556	4
+region	Lebap	38.64210	63.44650	552	4
+region	Tete	-15.42590	32.77510	548	4
+region	Al Madinah	24.92790	39.43780	545	4
+region	Jambyl	44.31520	72.48880	530	4
+region	Mopti	14.78730	-3.21795	527	4
+region	North Kazakhstan	54.45280	69.06820	526	4
+region	Kunene	-19.87570	13.98470	525	4
+region	Baja California	30.33990	-115.20900	524	4
+region	Ahal	38.81030	59.08380	519	4
+region	Coast	-2.51514	39.58160	517	4
+region	Betpak-Dala	44.68639	70.65931	516	4
+region	Sinaloa	25.60410	-108.00100	515	4
+region	Karas	-27.02760	17.49030	514	4
+region	Dornogovi	44.40880	109.82500	513	4
+region	Nuevo León	25.61780	-99.83070	512	4
+region	Fars	29.40070	53.07930	509	4
+region	Karakoram	35.46112	77.38783	509	4
+region	Pamir mountains	38.49845	74.11854	508	4
+region	Taymyr Peninsula	75.42585	109.02909	508	4
+region	Lunda Norte	-8.47220	19.62680	504	4
+region	Durango	24.56600	-104.80800	503	4
+region	Sofala	-18.77260	34.85440	499	4
+water	Aegean Sea	38.75305	24.79785	499	4
+region	Oaxaca	16.94000	-96.20870	498	4
+region	Pavlodar	52.20760	76.37510	496	4
+region	Tagant	18.61650	-10.32840	494	4
+region	Ellsworth Mountains	-79.70666	-82.16957	492	4
+water	Florida Strait	25.35822	-79.37830	492	4
+region	Malanje	-9.14742	16.97310	490	4
+region	Atsimo-Andrefana	-23.31420	44.40110	486	4
+region	Mary	36.79940	62.59380	486	4
+region	Muchinga	-11.37010	32.02340	478	4
+region	Semnan	35.42430	54.43810	478	4
+region	Navoiy	42.17260	64.27220	474	4
+region	Niassa	-13.49180	36.42270	472	4
+region	Wassoulou	11.15500	-6.54441	470	4
+water	Gulf of Tonkin	19.90386	107.69906	468	4
+region	Zacatecas	23.37850	-102.57900	459	4
+region	Cunene	-16.62710	15.28100	456	4
+region	Gaza	-23.12310	32.87950	455	4
+region	Luapula	-11.64710	29.40450	454	4
+region	Zambezi	-17.84910	23.12290	452	4
+region	Koulikoro	13.75140	-7.54325	449	4
+region	Batha	14.08230	18.62220	448	4
+region	Kayes	13.79590	-10.19840	446	4
+region	Nampula	-14.94970	38.78150	444	4
+region	Guerrero	17.76080	-100.09100	443	4
+region	Khovd	46.80370	92.45840	443	4
+water	Sea of the Hebrides	56.00535	-6.93840	443	4
+region	Zavkhan	48.61500	96.17280	441	4
+region	Western	-15.78150	23.76420	440	4
+region	Inhambane	-22.76315	34.46396	434	4
+region	Jalisco	20.30260	-103.60200	434	4
+region	Najran	18.29310	45.69170	434	4
+region	Ireland	53.41978	-7.40320	433	4
+region	Zambezia	-16.42130	37.13050	433	4
+region	South Khorasan	32.45630	59.48900	432	4
+water	Río de la Plata	-35.38243	-56.60015	432	4
+region	Khövsgöl	50.14560	99.82050	430	4
+region	Sri Lanka	7.74305	80.71491	430	4
+water	Bohai Sea	38.63717	119.74598	428	4
+region	Southern	-16.69060	26.95830	424	4
+region	Lunda Sul	-10.23410	20.38210	423	4
+region	West Azerbaijan	36.66660	45.67340	422	4
+water	Korea Strait	33.73761	128.48555	421	4
+water	Seto Inland Sea	33.83233	132.32398	421	4
+region	Bié	-12.79970	17.49210	416	4
+region	Namibe	-15.82490	12.65250	416	4
+region	Kanem	15.26410	15.80010	415	4
+region	Quintana Roo	19.38610	-88.34400	415	4
+region	Menabe	-20.31190	45.04810	413	4
+water	Gulf of Maine	43.08363	-69.01075	413	4
+region	Sükhbaatar	46.18470	113.90400	412	4
+region	Trarza	17.93390	-14.60570	411	4
+region	Arkhangai	48.00610	100.92000	410	4
+region	Uvs	49.69110	92.84310	410	4
+region	Cabo Delgado	-12.51000	39.31460	409	4
+region	San Luis Potosí	22.44650	-100.32400	405	4
+water	Gulf of Finland	59.93158	26.29806	404	4
+region	Omaheke	-22.05260	19.47380	403	4
+region	Chiapas	16.52700	-92.58100	400	4
+water	Amundsen Gulf	70.60703	-121.04401	398	4
+region	Toamasina	-17.80140	48.38680	395	4
+region	'Asir	19.34840	42.95030	393	4
+region	Dundgovi	45.41320	106.11600	391	4
+water	Balearic Sea	40.31117	1.97632	391	4
+region	Salamat	10.58110	20.60540	385	4
+region	Bayan-Ölgii	48.88110	89.81270	383	4
+region	Eastern	-13.76170	31.83410	382	4
+region	Michoacán	19.24580	-101.93600	380	4
+region	Huíla	-14.73480	14.98440	379	4
+water	Bristol Bay	57.68594	-159.85053	376	4
+region	Övörkhangai	45.77850	102.85700	375	4
+region	Daşoguz	41.39810	58.76900	374	4
+region	Khentii	47.71160	110.54200	374	4
+region	Töv	47.15330	106.55400	372	4
+region	Erongo	-22.21660	15.08240	370	4
+water	Taiwan Strait	24.16260	119.25921	370	4
+region	Northern	-9.79906	30.75390	368	4
+region	Sava	-14.30740	49.86210	368	4
+region	Bahr el Gazel	14.53040	16.94960	366	4
+region	Campeche	18.66240	-90.28070	364	4
+region	Pensacola Mountains	-83.06381	-53.16825	364	4
+region	Uíge	-6.95896	15.44750	364	4
+region	Assaba	16.58350	-11.71060	357	4
+region	Guéra	11.31220	18.09460	355	4
+region	Bulgan	49.00140	103.19600	350	4
+region	Melaky	-17.62030	44.89280	348	4
+region	Al-Qassim	25.94780	43.27160	343	4
+region	Khuzestan	31.34840	48.75580	343	4
+region	Mazandaran	36.23100	52.21230	342	4
+region	Cuanza Sul	-10.92320	15.05040	341	4
+region	Hadjer-Lamis	12.76950	15.82350	341	4
+region	Sila	12.23360	21.13470	341	4
+region	Ségou	13.58520	-5.51952	337	4
+region	Wadi Fira	15.04570	21.55960	335	4
+region	Tabasco	18.12520	-92.82740	333	4
+region	Mainland Tasmania	-42.04055	146.89039	328	4
+water	Ungava Bay	59.37098	-67.56364	327	4
+water	Viscount Melville Sound	73.85135	-110.52636	327	4
+region	Bushehr	28.82730	51.42250	326	4
+region	Puebla	18.54900	-97.88890	326	4
+water	Amazon	-0.48506	-51.09645	325	4
+region	Sofia	-15.29090	48.46450	322	4
+region	Vitebsk	55.30730	28.67470	318	4
+region	Kavango	-18.52240	19.49680	316	4
+region	Bengo	-8.99949	13.90700	313	4
+water	Melville Bay	75.48088	-61.28056	307	4
+region	Gomel	52.19690	29.51890	306	4
+region	Mahilioŭ	53.82410	30.40410	306	4
+region	Selenge	48.85360	106.46000	305	4
+region	Yucatán	20.66300	-88.98360	304	4
+region	Dakhlet Nouadhibou	20.84290	-16.13540	303	4
+region	Brest	52.42890	25.38260	300	4
+water	Bay of Fundy	44.91813	-66.09557	300	4
+water	Chesapeake Bay	37.94861	-76.07272	300	4
+region	Hodh El Gharbi	16.48320	-9.69143	299	4
+water	Gulf of Panama	7.98860	-79.49971	298	4
+region	Zaire	-6.78301	13.60960	297	4
+region	Chari-Baguirmi	11.46800	16.20950	295	4
+region	East Azerbaijan	37.85010	46.77230	295	4
+region	Maputo	-25.55710	32.32090	295	4
+region	Lorestan	33.53230	48.41410	294	4
+water	Gulf of Mannar	8.29209	78.81114	291	4
+water	Tikahtnu Inlet	59.54070	-152.35447	291	4
+region	Betsiboka	-17.23200	47.19630	289	4
+region	Moyen-Chari	9.08520	18.48270	289	4
+region	Qashqadaryo	38.77740	66.02310	287	4
+region	Lusaka	-15.44260	29.08460	285	4
+region	Ardabil	38.91130	47.72410	284	4
+region	Bukhara	39.94600	63.77290	284	4
+region	Khomas	-22.70560	17.12040	284	4
+region	Benguela	-12.79930	13.81190	282	4
+region	Anosy	-24.22000	46.29040	281	4
+region	Fergana Valley	40.63828	71.81325	281	4
+region	Brakna	17.08240	-13.62980	280	4
+water	Bristol Channel	51.22312	-5.12712	278	4
+region	Boeny	-16.31870	46.31490	264	4
+region	Vatovavy-Fitovinany	-21.39900	47.92100	264	4
+region	Nayarit	21.79340	-104.82400	262	4
+region	Ohangwena	-17.57890	16.77980	259	4
+region	Huambo	-12.55870	15.69470	258	4
+water	Päijänne	61.67736	25.50780	258	4
+region	Diana	-13.59160	49.08000	256	4
+water	Lake Turkana	3.77241	36.05247	252	4
+region	Grodno	53.48550	25.08390	251	4
+region	Guanajuato	20.81410	-100.90400	249	4
+region	Inchiri	20.07340	-15.34500	249	4
+region	Oshikoto	-18.53810	17.01790	248	4
+region	Copperbelt	-13.10440	27.92720	247	4
+region	Kurdistan	35.57780	46.86360	246	4
+region	Ouaddaï	13.47140	21.10680	246	4
+water	San Jorge Gulf	-46.14413	-66.62670	245	4
+region	Markazi	34.55950	49.96400	242	4
+region	Kermanshah	34.27960	46.68930	240	4
+region	Atsimo-Atsinanana	-23.31420	47.37740	235	4
+region	Tashkent	41.24700	69.95110	235	4
+region	Tandjilé	9.67051	16.49940	233	4
+region	Golestan	37.31200	55.00420	230	4
+region	Lac	13.43100	14.67440	228	4
+region	Ihorombe	-22.40830	46.21280	226	4
+region	Omusati	-18.30990	14.89180	226	4
+water	Lake Zaysan	48.51306	83.44628	226	4
+region	Logone Oriental	8.12559	16.23000	224	4
+region	Mayo-Kebbi Est	9.71626	15.43730	222	4
+water	Bay of Plenty	-37.45430	176.84369	221	4
+region	Antananarivo	-19.74250	46.88570	219	4
+region	Jazan	17.30280	42.72600	217	4
+region	Ilam	33.23690	46.81160	216	4
+region	State of Mexico	19.32750	-99.74160	213	4
+region	Amoron'i Mania	-20.54490	46.78220	210	4
+region	Gilan	37.05030	49.51620	209	4
+region	North Khorasan	37.57890	57.04750	208	4
+region	Tehran	35.51460	51.65480	208	4
+region	Cuanza Norte	-9.69880	14.94580	205	4
+region	Mandoul	8.67832	17.54930	204	4
+region	Samarqand	39.99260	66.31260	203	4
+region	Hidalgo	20.53540	-98.92210	202	4
+region	Surxondaryo	37.98350	67.42690	202	4
+region	Haute Matsiatra	-21.44230	46.57330	200	4
+region	Xorazm	41.24890	61.24810	200	4
+region	Qazvin	36.05520	49.69960	198	4
+region	Zanjan	36.39890	48.29590	198	4
+region	Hamadan	34.83420	48.57380	196	4
+water	Lake Torrens	-30.92540	137.80209	196	4
+water	Gulf of Lion	42.95221	3.97111	193	4
+region	Gorgol	16.02960	-12.85650	192	4
+region	Androy	-24.81920	45.50690	191	4
+region	Jizzakh	40.39050	67.65560	191	4
+region	Nyanza	-0.61430	34.76408	191	4
+region	Querétaro	20.73920	-99.96630	190	4
+region	Oshana	-18.49610	15.66200	184	4
+water	Yangtze	31.52619	121.40264	181	4
+water	Gulf of Kutch	22.60137	69.41288	176	4
+region	Mayo-Kebbi Ouest	9.26179	14.73570	175	4
+region	Chaharmahal and Bakhtiari	31.99750	50.52980	174	4
+region	Qom	34.66620	50.97800	168	4
+region	Kohgiluyeh and Boyer-Ahmad	30.69770	50.79470	167	4
+region	Fergana	40.45793	71.49192	159	4
+region	Central	-0.70999	36.84630	158	4
+region	Al-Baha	20.16050	41.41650	155	4
+region	Cabinda	-4.80148	12.54300	153	4
+region	Namangan	40.87460	71.29640	151	4
+water	Lake Champlain	44.41922	-73.32280	149	4
+region	Guidimaka	15.33520	-12.12350	147	4
+region	Logone Occidental	8.77035	15.93060	147	4
+water	Churchill Lake	55.98508	-108.33144	144	4
+water	Lake Gairdner	-31.56622	135.95863	144	4
+region	Western	0.53705	34.53060	142	4
+water	General Carrera/Buenos Aires	-46.46710	-71.59362	137	4
+region	Andijan	40.44910	72.36510	132	4
+water	Khövsgöl Nuur	51.20297	100.54577	130	4
+water	Singapore Strait	1.19212	103.73316	124	4
+water	Nettilling Lake	66.57607	-70.72973	121	4
+region	Colima	19.13250	-103.91500	117	4
+water	Mweru	-9.04266	28.67256	117	4
+region	Tlaxcala	19.39560	-98.16100	115	4
+water	Iliamna Lake	59.54542	-155.12598	115	4
+water	Dubawnt Lake	63.18483	-101.51817	105	4
+region	Aguascalientes	22.03750	-102.35100	104	4
+water	Hongze Lake	33.25929	118.51972	104	4
+water	Baker Lake	64.16712	-95.25895	103	4
+water	Qinghai	36.88438	100.15083	102	4
+region	Alborz	35.96510	50.78480	101	4
+water	Tonlé Sap	13.01420	103.92165	101	4
+water	Lake Frome	-30.75741	139.81058	97	4
+water	Lake Mackay	-22.41038	128.84518	96	4
+region	Morelos	18.74200	-99.07850	91	4
+water	Lake Khanka	44.96149	132.44112	90	4
+region	Sirdaryo	40.45798	68.75537	87	4
+water	Uvs	50.31801	92.77319	84	4
+region	Luanda	-8.95941	13.31660	83	4
+water	Lake Srednye Kuyto	65.14604	31.22612	78	4
+water	Tharthar	33.95068	43.23334	73	4
+water	Martre	63.41323	-118.21420	70	4
+water	Lake Razazah	32.78831	43.58164	68	4
+water	Columbia River	46.23342	-123.73771	66	4
+water	Dead Sea	31.53520	35.48348	51	4
+water	Lake Disappointment	-23.46939	122.77619	50	4
+water	Lake Winnebago	44.01447	-88.41749	46	4
+water	Salton Sea	33.24418	-115.73140	46	4
+water	Lake Pskov	58.05972	27.89358	42	4
+water	Llanquihue	-41.12126	-72.82258	41	4
+water	Vistula Lagoon	54.37454	19.53460	40	4
+water	Lake Tahoe	39.10183	-120.03867	36	4
+water	St. Marys River	46.44881	-84.14794	32	4
+water	Oneida Lake	43.21306	-75.89840	31	4
+water	Strait of Gibraltar	35.79912	-5.83300	17	4
+region	Libyan Desert	21.98431	25.52092	2624	5
+region	Cordillera Oriental	-12.92364	-71.95677	2586	5
+region	Great Rift Valley	11.68550	41.19415	2296	5
+region	Guiana Highlands	3.38625	-57.95123	1913	5
+region	Enderby Land	-74.87380	46.62353	1871	5
+region	Barren Grounds	64.88781	-105.10268	1840	5
+region	Namib	-23.90239	15.04911	1607	5
+region	West Siberian Plain	62.16351	79.42799	1586	5
+region	Altiplano	-20.03716	-67.80162	1453	5
+region	Cordillera Blanca	3.86883	-75.92741	1427	5
+region	Murray–Darling basin	-32.38739	145.15217	1420	5
+region	New Swabia	-76.36924	5.01594	1405	5
+region	Katanga Plateau	-11.68203	26.87507	1393	5
+water	Davis Sea	-64.95358	95.22023	1360	5
+region	Baffin Island	69.14470	-71.57359	1333	5
+water	East Siberian Sea	73.64214	159.18535	1322	5
+region	Mexican Plateau	28.81548	-106.15173	1320	5
+region	Scandinavian Mountains	61.81707	8.95516	1284	5
+region	Tarim Basin	39.14124	82.91887	1260	5
+region	Drakensberg	-29.93211	28.87498	1237	5
+region	Cordillera Occidental	4.06257	-76.74302	1225	5
+region	Pacific Coast Ranges	41.20176	-123.43288	1167	5
+region	Sierra Madre Occidental	27.06624	-108.01818	1154	5
+region	Western Ghats	15.31340	74.63691	1141	5
+region	Crystal Mountain	-2.07290	11.92275	1139	5
+region	Atacama Desert	-22.94592	-69.38819	1125	5
+region	Cordillera Occidental	-14.79605	-73.90999	1124	5
+region	Sierra Madre del Sur	18.33042	-99.95965	1110	5
+region	Sierra Madre Oriental	26.73581	-101.59674	1077	5
+region	Yablonoi Mountains	53.79831	116.59459	1061	5
+region	Eastern Ghats	19.05110	83.07693	1051	5
+region	Piedmont	35.59458	-79.98878	1035	5
+region	Java	-7.34138	110.58948	1032	5
+region	Karakum Desert	39.52900	59.91074	1029	5
+region	Baja California Peninsula	27.42903	-113.05334	1010	5
+region	Orientale	2.40438	26.78500	999	5
+region	Katanga	-8.48374	26.25120	988	5
+region	Sikhote-Alin	46.54483	136.82463	965	5
+region	Chaco Austral	-27.25670	-62.07381	946	5
+region	Kyzyl Kum	43.30488	63.71170	931	5
+region	Mitumba Mountains	-0.79397	28.96552	911	5
+region	Yunnan-Guizhou Plateau	26.32297	102.31213	906	5
+region	Prince Olav Coast	-70.22527	51.06904	904	5
+region	Verkhoyansk Range	65.25407	129.60426	878	5
+region	Équateur	1.21836	20.47310	878	5
+region	Mesopotamia	35.77569	41.46489	859	5
+region	Chaco Boreal	-21.31176	-60.17394	857	5
+region	Caspian Depression	47.40092	48.35309	853	5
+region	Great Victoria Desert	-28.29150	128.05909	844	5
+region	Victoria Land	-72.19007	165.29448	836	5
+region	Sulawesi	-1.99617	120.39592	822	5
+region	Bandundu	-4.61778	18.44740	819	5
+region	Ellsworth Land	-76.60279	-91.47902	814	5
+region	Knud Ramussen Land	80.36700	-56.35067	806	5
+region	Columbia Plateau	45.14185	-118.52153	805	5
+region	Ahag	23.37564	6.39926	796	5
+region	Colorado Plateau	36.95361	-110.31167	796	5
+region	Bolívar	6.00608	-63.86280	795	5
+region	Eastern Sayan Mountains	53.79514	96.80583	795	5
+region	Princess Martha Coast	-73.57668	-8.43250	786	5
+region	Labrador	57.31030	-63.97280	785	5
+region	Nullabor Plain	-31.09136	127.75524	774	5
+region	Western Desert	27.36622	28.14787	768	5
+region	Ellesmere Island	81.14618	-73.16740	764	5
+water	Foxe Basin	66.45137	-78.96478	760	5
+region	Kemp Land	-70.18331	61.17681	759	5
+region	North Siberian Lowland	71.91324	107.91371	758	5
+region	Qilian Mountains	38.24002	98.65242	754	5
+region	Great Sandy Desert	-20.61950	124.87464	744	5
+region	Mackenzie Mountains	62.87810	-128.73365	735	5
+region	Carpathian Mountains	46.94510	24.42529	732	5
+region	Cumberland Plateau	36.31810	-86.06184	722	5
+region	Thar Desert	27.02548	71.22865	721	5
+region	Nubian Desert	20.26078	34.52041	715	5
+region	Alaska North Slope	69.66412	-155.86408	711	5
+region	Hejaz Mountains	26.18830	37.72139	697	5
+region	Kasaï-Oriental	-4.40511	24.08420	689	5
+region	Mac. Robertson Land	-71.07517	66.08021	687	5
+region	Ingrid Christensen Coast	-70.87526	76.97926	686	5
+region	Prince Harald Coast	-71.60962	40.10790	677	5
+region	Luzon	16.88723	121.32644	673	5
+region	High Atlas	32.16866	-5.42069	672	5
+region	Apure	7.04050	-68.55000	670	5
+region	Saharan Atlas	34.57757	3.31439	667	5
+region	Allegheny Plateau	41.93026	-78.69179	665	5
+region	Altyn-Tagh	38.43944	89.44988	659	5
+region	Victoria Island	70.92488	-109.94973	657	5
+region	Pantanal	-18.48870	-56.31328	646	5
+region	Palmer Land	-71.24196	-64.23730	637	5
+region	Sierra Nevada	37.93492	-119.83345	636	5
+region	Sudd	7.77371	31.54208	636	5
+region	Yucatan Peninsula	18.34506	-89.90125	633	5
+region	Graham Land	-65.66284	-62.88554	632	5
+region	Syrian Desert	32.29774	40.20149	629	5
+region	Vindhya Range	23.48196	77.70718	629	5
+region	Elburz Mountains	36.17164	52.66156	622	5
+region	Kasaï-Occidental	-4.87578	21.71440	619	5
+region	Cordillera Real	-19.18329	-66.15637	616	5
+water	Prydz Bay	-69.55783	71.46388	613	5
+region	Guelmim-Es Semara	28.15810	-10.05020	611	5
+region	Khorat Plateau	17.33660	101.56728	607	5
+region	Yungas	-14.36187	-65.30061	605	5
+water	McMurdo Sound	-76.01007	165.70440	598	5
+region	Appennino Ligure	42.30050	13.34625	595	5
+region	Princess Ragnhild Coast	-72.23047	28.12924	583	5
+region	Amazon Delta	-2.27375	-49.94069	582	5
+region	Lesser Khingan	48.30614	129.07653	580	5
+region	Central Russian Upland	52.37830	36.79774	578	5
+region	Asir Mountains	19.68896	42.27235	576	5
+region	Alaska Peninsula	58.60961	-155.72089	550	5
+region	Newfoundland	48.57843	-55.78826	547	5
+region	Maniema	-3.26017	26.03360	546	5
+region	Shan Plateau	21.63178	96.64552	540	5
+region	Suss-Massa-Draa	30.67320	-7.71517	539	5
+region	Wilhelm II Coast	-68.75554	87.05288	535	5
+region	Princess Astrid Coast	-72.12311	13.06089	523	5
+region	Mindanao	7.67905	125.08613	517	5
+region	Al Anbar	33.23170	41.53070	515	5
+water	Bight of Benin	5.83373	3.43093	513	5
+region	Tibesti Mountains	21.13336	17.92055	511	5
+region	Tarbagatai Mountains	47.77085	81.67448	507	5
+water	Bass Strait	-39.83635	145.86752	506	5
+region	Lapland	67.58110	26.56140	499	5
+region	Chugach Mountains	60.91872	-143.32182	497	5
+region	East	3.78379	14.16740	496	5
+region	Likouala	1.45488	17.53440	496	5
+region	Arnhem Land	-13.30218	134.16789	494	5
+region	Cape York Peninsula	-13.21772	142.64553	489	5
+region	Coats Land	-77.84392	-27.42964	488	5
+water	Gulf of Papua	-8.25447	144.89012	486	5
+region	Hokkaidō	43.46638	143.03212	484	5
+water	Bransfield Strait	-63.01655	-58.99400	483	5
+water	Sea of Crete	36.05897	24.65761	483	5
+region	Barinas	8.22379	-69.97980	477	5
+region	Nanling Mountains	24.56608	111.60356	475	5
+region	Central Highlands	13.81885	107.79200	470	5
+region	George V Coast	-68.83021	145.32396	467	5
+region	Morogoro	-8.69673	36.92200	464	5
+water	Yana Bay	72.90630	137.17106	460	5
+region	Matabeleland South	-20.89130	28.88710	459	5
+water	Lincoln Sea	82.69995	-53.89919	459	5
+water	Gulf of Sidra	31.40938	18.26838	456	5
+region	Kongo Central	-5.31907	14.20520	451	5
+region	Meknès-Tafilalet	31.79160	-4.78602	451	5
+region	Manicaland	-18.93990	32.12060	450	5
+region	Adamawa	6.80472	13.21700	448	5
+region	Pyrenees	42.71485	0.83753	447	5
+region	Budd Coast	-67.94947	112.10939	446	5
+region	Oates Land	-70.31834	157.93026	444	5
+region	Shackleton Coast	-83.41052	163.44495	443	5
+water	Gulf of Corcovado	-43.49138	-73.34073	443	5
+region	Helmand	30.92780	63.98240	442	5
+region	Tierra del Fuego	-53.85010	-68.80559	442	5
+region	Kigoma	-4.41836	30.40570	441	5
+region	Knox Coast	-67.97976	104.88496	439	5
+region	Sangha	1.12682	15.74660	436	5
+region	Badakhshan	36.78100	70.80360	435	5
+region	Midlands	-19.08280	29.43230	435	5
+region	Yukon Plateau	62.28730	-136.38004	430	5
+water	Gulf of Boothia	69.10631	-86.86865	430	5
+region	Sichuan Basin	30.13373	105.34203	429	5
+region	South	2.79256	11.73100	429	5
+region	Gorno-Badakhshan	38.24920	72.71890	428	5
+region	Laâyoune-Boujdour-Sakia El Hamra	25.94920	-13.27800	424	5
+region	Matabeleland North	-18.75820	27.22150	422	5
+region	Dabie Mountains	31.30720	115.64050	416	5
+region	Oued Ed-Dahab	23.01160	-14.98150	416	5
+region	Oriental	33.61610	-2.51580	413	5
+region	Singida	-5.59564	34.41490	411	5
+region	Clarie Coast	-67.92613	132.83149	410	5
+region	Bari	9.95583	50.17770	407	5
+region	Farah	32.53140	62.64980	392	5
+region	Zulia	9.58469	-72.54820	386	5
+region	Ruvuma	-10.71360	36.33650	384	5
+region	Jalal-Abad	41.58860	72.45060	383	5
+region	Issyk-Kul	42.03870	77.94720	382	5
+region	Banzare Coast	-68.06763	125.85487	379	5
+region	Queen Mary Coast	-68.10795	96.31251	379	5
+region	Naryn	41.34380	75.97660	376	5
+region	Kola	67.22472	38.18801	375	5
+region	Mudug	5.51036	48.10090	375	5
+region	Taiwan	23.72066	120.93443	373	5
+region	South Kivu	-3.10474	28.11590	371	5
+water	Geographe Bay	-32.33300	115.37725	371	5
+water	Bight of Biafra	4.00508	8.28583	369	5
+region	Brong-Ahafo	8.16555	-1.42805	368	5
+region	North	8.90981	13.89080	368	5
+water	Gulf St Vincent	-34.70387	136.58249	368	5
+region	Herat	34.15510	62.48450	367	5
+region	Adélie Coast	-68.03672	139.03913	365	5
+region	Vancouver Island	49.60114	-125.64589	364	5
+region	Northern	9.27258	-1.11905	363	5
+region	Mashonaland West	-17.01760	29.50250	361	5
+region	Tabora	-6.82145	32.65950	361	5
+region	Masvingo	-20.78440	31.08750	360	5
+region	Guárico State	8.72370	-66.47940	357	5
+region	Putorana Plateau	68.68482	104.10932	355	5
+region	Cuvette	-0.39311	15.95480	354	5
+region	Dodoma	-5.73233	35.96080	354	5
+region	Ogooué-Ivindo	0.72338	12.87390	354	5
+region	Manyara	-4.88783	36.45910	352	5
+region	Far North	10.72270	14.53670	351	5
+region	Centre	4.73268	11.73830	347	5
+region	Wuyi Mountains	26.91025	117.05299	346	5
+region	Aïr Mountains	18.58764	8.85321	344	5
+region	Gedo	3.05384	42.05240	344	5
+region	Iringa	-7.83931	35.54530	344	5
+water	Sea of Azov	46.20082	37.06852	342	5
+region	Galguduud	5.09616	46.67950	341	5
+region	Ghōr	34.00200	64.92240	341	5
+region	Lindi	-9.44338	38.42340	341	5
+water	Gulf of Tehuantepec	15.86500	-94.61883	341	5
+region	Chuy	42.65120	75.14560	340	5
+region	Niari	-2.97914	12.36460	340	5
+region	Northern Ostrobothnia	65.15990	26.23560	340	5
+region	Mbeya	-8.29695	33.52810	338	5
+region	Kandahar	31.13500	65.71630	337	5
+region	North Kivu	-0.65913	28.59390	336	5
+region	Volta	7.33855	0.39632	336	5
+region	Lower Juba	0.00790	41.80880	335	5
+region	Odessa	46.03150	29.75680	335	5
+region	Anzoátegui	9.05586	-64.19490	332	5
+region	Falcón	11.08970	-69.76040	332	5
+region	Berkner Island	-79.26783	-47.12700	330	5
+region	Shandong Peninsula	36.83012	120.19334	326	5
+region	Woleu-Ntem	1.43947	11.83130	326	5
+region	Mawson Coast	-68.32693	63.06971	325	5
+water	Skagerrak	58.09402	9.56135	325	5
+region	Kyushu	32.78353	131.22800	324	5
+water	Cumberland Sound	65.28106	-66.00711	322	5
+region	Enugu Nigeria	5.24745	6.33973	319	5
+region	Crimean Peninsula	45.42609	33.96051	318	5
+region	Aldan Highlands	57.76016	128.86336	316	5
+region	Nimruz	30.75280	62.20690	316	5
+region	Sabrina Coast	-68.38203	118.61887	313	5
+water	Sulzberger Bay	-76.89860	-153.09750	313	5
+region	Khujand	39.63350	69.16090	310	5
+region	Kirovohrad	48.42610	31.82880	308	5
+water	Karaginsky Gulf	59.49457	164.15611	308	5
+region	Delta Amacuro	8.78915	-61.58630	306	5
+region	Katavi	-6.42770	31.34040	306	5
+water	Wrigley Gulf	-74.15424	-129.55214	306	5
+region	Shinyanga	-3.65098	33.20150	304	5
+water	Joseph Bonaparte Gulf	-14.22448	128.54356	303	5
+water	M'Clure Strait	75.06136	-120.25563	300	5
+water	Uda Gulf	55.42107	137.24591	300	5
+water	Kattegat	56.84729	11.60134	298	5
+region	Al Muthanna	30.43810	45.28430	297	5
+region	Arusha	-3.02634	36.08650	297	5
+region	Pwani	-7.36349	38.80684	294	5
+region	Sucre	10.47290	-63.35420	294	5
+water	Vincennes Bay	-66.39190	108.62679	294	5
+region	Mara	-1.58906	34.02270	293	5
+region	Dnipropetrovsk	48.63130	34.95550	292	5
+region	Ngounié	-1.48647	11.18590	292	5
+region	Southwest	5.12818	9.24481	291	5
+region	Nugal	8.46102	48.84900	290	5
+region	Lower Shebelle	1.63602	44.18500	289	5
+water	Kane Basin	79.35551	-70.35173	289	5
+water	Kuybyshev	55.30964	49.65831	289	5
+region	Mashonaland East	-18.21410	31.66600	288	5
+region	Cuvette-Ouest	0.03486	14.55800	287	5
+region	Mashonaland Central	-16.88220	31.39220	286	5
+region	Osh	40.11220	73.17700	286	5
+region	Batken	39.79020	70.88820	284	5
+region	Plateaux	-2.04221	15.37770	284	5
+region	Haut-Ogooué	-1.13187	13.61980	283	5
+water	Bahía Grande	-51.02696	-68.68780	283	5
+region	Sicily	37.54930	14.03618	282	5
+region	Najaf	30.93220	43.75510	281	5
+region	Nineveh	35.92280	42.74690	280	5
+region	Ogooué-Maritime	-1.06678	9.37827	275	5
+region	Bay	2.67209	43.54500	274	5
+water	Gulf of Martaban	16.08524	96.90528	273	5
+water	Gulf of Khambhat	20.70805	72.22645	272	5
+water	Scoresby Sound	70.57682	-24.81657	272	5
+water	Marguerite Bay	-68.44260	-68.40615	271	5
+region	Rukwa	-7.89580	31.33370	270	5
+water	Lützow-Holm Bay	-69.24400	37.45793	269	5
+region	Mtwara	-10.81400	39.22120	268	5
+region	Marrakesh-Tensift-El Haouz	31.34720	-8.43749	266	5
+water	Sobradinho	-9.89066	-42.19787	266	5
+region	Pool	-3.71115	15.04360	263	5
+region	Donetsk	48.14500	37.79330	262	5
+region	Sardinia	40.16721	9.05108	261	5
+region	Hiran	4.36813	45.49840	260	5
+region	Isthmus of Panama	9.04871	-78.56287	260	5
+region	Kyiv	50.08940	31.02140	258	5
+region	Western	5.70024	-2.34206	258	5
+region	Kagera	-1.77904	31.25780	257	5
+region	Saladin	34.34210	43.72940	255	5
+region	Shikoku	33.84046	133.96565	251	5
+region	Sumy	50.81530	34.31590	251	5
+region	Luhansk	48.90840	39.00330	250	5
+region	Ashanti	6.75219	-1.32960	246	5
+region	Geita	-3.09999	31.69680	246	5
+region	Isthmus of Tehuantepec	17.58475	-94.64987	246	5
+region	Ogooué-Lolo	-0.97267	12.52840	245	5
+region	Poltava	49.69780	33.77230	245	5
+water	Uchiura Bay	41.73031	142.09428	244	5
+region	Basra	30.43255	47.63171	240	5
+region	North Karelia	62.78790	29.96370	240	5
+region	Central Finland	62.52460	25.39340	239	5
+region	Tanga	-5.18525	38.14120	239	5
+region	Ghazni	33.40790	67.80060	238	5
+water	Shark Bay	-25.55303	113.78337	238	5
+region	Khmelnytskyi	49.55370	27.01870	237	5
+region	Walgreen Coast	-75.83848	-107.95608	237	5
+region	Cherkasy	49.15060	31.22410	236	5
+water	Smallwood	53.97134	-65.27489	236	5
+region	Diyala	33.98820	45.10460	235	5
+region	Kharkiv	49.46550	36.46120	234	5
+region	Khatlon	37.80630	69.10550	234	5
+region	Middle Juba	1.55342	42.47060	234	5
+region	Talas	42.47950	72.27270	233	5
+region	Taza-Al Hoceïma-Taounate	34.55260	-4.21989	233	5
+region	Littoral	4.19380	10.09320	232	5
+region	Fès-méknas-boulmane	33.23430	-4.17332	231	5
+region	Zhytomyr	50.68980	28.46430	230	5
+region	Faryab	35.80430	64.76780	229	5
+region	Zaporizhzhia	47.33460	35.71230	228	5
+water	Gulf of Riga	57.85181	23.34552	228	5
+region	Monagas	9.50395	-63.08690	226	5
+region	Chernihiv	51.25970	32.02870	225	5
+region	Moyen-Ogooué	-0.37416	10.57240	225	5
+water	Storfjorden	77.77047	19.81603	225	5
+water	Torres Strait	-9.81493	141.92881	225	5
+region	Sulaymaniyah	35.33200	45.43310	223	5
+water	Disko Bay	69.17579	-51.85559	222	5
+water	Vestfjorden	67.58191	14.01632	222	5
+region	Nyanga	-2.97713	10.97680	221	5
+region	Mwanza	-2.67284	32.66850	220	5
+region	Mykolaiv	47.09020	31.64980	220	5
+region	Middle Shebelle	3.00561	46.05490	219	5
+region	North	-21.00820	165.05800	218	5
+region	Badghis	35.26990	63.84950	217	5
+region	Lékoumou	-3.23780	13.47270	217	5
+region	Lara	10.15520	-69.80530	216	5
+region	Njombe	-9.39902	34.88710	215	5
+region	Bakool	4.40611	43.83500	214	5
+region	Lviv	49.81520	24.03720	214	5
+region	Rivne	51.04800	26.38410	213	5
+water	Norton Sound	63.90282	-163.31936	212	5
+region	Erbil	36.23710	44.18060	210	5
+region	Vinnytsia	48.96230	28.72330	209	5
+region	Simiyu	-2.96688	34.21720	208	5
+region	Ostrobothnia	63.03540	22.14820	207	5
+region	Kainuu	64.54960	28.44100	205	5
+region	Takhar	36.83350	69.81240	203	5
+region	Ivano-Frankivsk	48.66500	24.63630	202	5
+region	Paktika	32.51060	68.65100	202	5
+region	Uusimaa	60.41790	24.84750	202	5
+region	Central	5.49477	-1.26555	201	5
+region	Sar-e Pol	35.70620	66.21580	201	5
+region	Urozgan	33.84460	66.30110	200	5
+region	Kilimanjaro	-4.01115	37.65110	198	5
+region	South	-21.81689	166.21039	198	5
+water	Lake Taymyr	74.59823	102.45800	198	5
+region	Bouenza	-4.36333	13.49100	197	5
+region	Northern Savonia	63.19330	27.57020	197	5
+region	Miranda	10.26160	-66.32290	196	5
+region	Ternopil	49.47390	25.54380	195	5
+region	Wasit	32.61390	45.56350	195	5
+region	Chaouia-Ouardigha	33.09770	-7.07750	194	5
+water	Sakhalin Gulf	53.79248	141.44190	194	5
+region	Portuguesa	9.15625	-69.37760	193	5
+region	Balkh	36.68510	67.21850	191	5
+region	Chernivtsi	48.28920	26.21560	191	5
+region	Doukkala Abda	32.40590	-8.71360	191	5
+water	Kamchatka Gulf	55.61280	162.28736	189	5
+water	San Matías Gulf	-41.58268	-64.27906	189	5
+region	Maysan	31.80890	47.07390	188	5
+region	Estuaire	0.32201	10.13650	186	5
+region	Jowzjan	36.89710	65.96170	186	5
+region	Merida	8.49098	-71.23980	186	5
+water	Gulf of Guayaquil	-3.08039	-80.56407	186	5
+water	Mackenzie Bay	69.34141	-137.15170	186	5
+region	Kouilou	-4.36840	11.95490	185	5
+region	Zakarpattia	48.36340	23.38680	185	5
+region	Volyn	51.12470	24.84440	184	5
+water	Porpoise Bay	-66.66384	128.20438	183	5
+region	Corsica	42.08630	9.09642	182	5
+region	Southern Savonia	61.81520	27.96930	181	5
+region	Zabul	32.40330	67.14010	180	5
+water	Vilkitsky Strait	77.76559	101.87533	180	5
+region	Northwest	6.34548	10.40020	179	5
+region	Bamyan	34.96930	67.23650	178	5
+region	Mekong Delta	10.35713	105.76959	178	5
+region	Cojedes	9.30182	-68.37380	177	5
+region	Baghlan	35.85880	68.98310	176	5
+water	Gulf of Masirah	19.97911	58.11452	176	5
+region	Upper East	10.81830	-0.77978	175	5
+water	Hangzhouwan	30.50937	121.49476	175	5
+region	Tadla-Azilal	32.16480	-6.36087	174	5
+water	Gulf of Gabès	34.22261	10.65490	174	5
+region	Eastern	6.42584	-0.46043	173	5
+region	Upper West	10.40400	-2.14449	172	5
+water	Frobisher Bay	62.70737	-66.23063	172	5
+region	Kra Isthmus	9.97582	98.89023	171	5
+region	Pirkanmaa	61.99248	23.24824	171	5
+region	South Karelia	61.38464	29.01096	170	5
+water	Kotzebue Sound	66.55183	-162.84209	170	5
+water	Olenyok Gulf	73.24165	121.37434	168	5
+region	Dhi Qar	31.19100	46.42030	167	5
+region	Southern Ostrobothnia	62.75210	23.14860	167	5
+water	Kronotsky Gulf	53.90508	160.37869	166	5
+region	Gould Coast	-84.10629	-161.24820	162	5
+region	Tangier-Tetouan	35.28840	-5.35664	162	5
+region	West	5.36694	10.58890	161	5
+region	Maidan Wardak	34.42690	68.10870	158	5
+region	Satakunta	61.47730	22.10120	158	5
+water	Ligurian Sea	43.77196	8.93211	156	5
+region	Duhok	37.08750	43.22810	155	5
+region	Samangan	36.05060	67.68300	153	5
+region	Nuristan	35.28980	70.75670	152	5
+region	Nangarhar	34.21530	70.30270	151	5
+water	East Korea Bay	39.41577	127.94776	150	5
+region	Aragua	10.16180	-67.32520	146	5
+region	Finland Proper	60.61340	22.71280	143	5
+water	Boca Grande	8.98571	-60.69867	142	5
+region	Gharb-Chrarda-Béni Hssen	34.53560	-5.95020	141	5
+region	Kirkuk	35.32810	44.03540	139	5
+region	Tachira	7.85734	-72.00390	139	5
+water	Gulf of Penas	-47.22324	-74.84943	139	5
+region	Greater Accra	5.83921	0.10531	136	5
+water	Kakhovka	47.48500	35.00724	135	5
+region	Parwan	34.99840	68.89950	130	5
+region	Volga Delta	46.16931	48.14915	130	5
+region	Babylon	32.68330	44.50990	129	5
+region	Rabat-Salé-Zemmour-Zaër	33.69860	-6.42079	129	5
+region	Al-Qādisiyyah	31.60810	45.10750	128	5
+water	Lake Urmia	37.98457	45.29189	128	5
+water	Ronne Entrance	-72.42981	-74.79921	125	5
+region	Päijänne Tavastia	60.92621	25.80578	123	5
+water	Vättern	58.21556	14.41056	122	5
+region	Trujillo	9.49508	-70.55190	120	5
+region	Vargas state	10.58180	-66.85660	120	5
+region	Brazzaville	-4.06879	15.33190	119	5
+water	Lake Van	38.60883	42.88228	118	5
+region	Central Ostrobothnia	63.67510	24.00970	117	5
+region	Kunduz	36.90430	68.68200	117	5
+region	Tavastia Proper	60.92390	24.42240	116	5
+water	Southern Indian Lake	57.34353	-98.30007	116	5
+region	Paktia	33.57500	69.38260	114	5
+water	La Grande 3	53.80289	-75.48031	114	5
+water	Lake Vygozero	63.63516	34.60866	111	5
+water	Lake Mead	36.15593	-114.42044	110	5
+region	Logar	34.08570	69.30470	109	5
+water	Lake Powell	37.03733	-111.42770	109	5
+region	Yaracuy	10.34660	-68.74470	108	5
+water	Poyang	29.05516	116.39791	108	5
+water	Robert-Bourassa Reservoir	53.68242	-76.98414	108	5
+region	Kymenlaakso	60.79054	26.95325	106	5
+water	Cedar Lake	53.42079	-100.41670	106	5
+region	Karbala	32.50200	43.76510	104	5
+region	Kunar	34.90130	71.10610	104	5
+region	Kabul	34.49490	69.38460	100	5
+water	Lake Kivu	-1.96838	29.19383	99	5
+water	Pielinen	63.31637	29.40989	99	5
+region	Carabobo	10.15480	-67.97450	98	5
+water	Argentino	-50.24288	-72.50678	96	5
+water	Kremenchuk	49.26477	32.78054	96	5
+region	Laghman	34.72730	70.20850	93	5
+water	Hulun	48.99045	117.47857	93	5
+water	Kainji	10.37187	4.55174	92	5
+water	Sarygamysh	41.88628	57.39897	90	5
+region	Khost	33.36300	69.82110	89	5
+water	Dixon Entrance	54.38277	-132.36826	89	5
+water	Lake Peipus	58.67542	27.45453	88	5
+water	Lake Chany	54.79915	77.44238	87	5
+region	Middle Andaman	12.59343	92.82323	86	5
+water	Lake Nipissing	46.27050	-79.83617	85	5
+water	Kasba Lake	60.31378	-102.18325	84	5
+region	Valdes Peninsula	-42.56920	-63.95315	83	5
+water	Bahía Blanca	-39.10887	-61.75315	83	5
+water	Inari	68.96565	27.72618	82	5
+water	Alakol	46.14267	81.73282	81	5
+region	Danube Delta	45.13641	29.26116	79	5
+water	Mar Chiquita	-30.69563	-62.58688	78	5
+water	Pyaozero	66.04234	31.06669	78	5
+region	South Andaman Island	11.80863	92.67332	77	5
+water	Boknafjord	59.19099	5.80623	77	5
+water	Siling	31.78860	89.03568	75	5
+water	Lake Tuz	38.74679	33.37590	74	5
+water	Namtso	30.68955	90.51593	73	5
+region	Mississippi River Delta	29.26045	-89.37506	72	5
+water	Oulujärvi	64.30005	27.21177	71	5
+region	North Andaman Island	13.23290	92.94282	70	5
+water	Tai	31.16616	120.17446	70	5
+water	Lake Edward	-0.35732	29.58422	69	5
+water	Cree Lake	57.43245	-106.44738	68	5
+water	Khar-Us	47.93386	92.14760	68	5
+region	Cape Cà Mau	8.85651	105.07581	67	5
+water	Lake Bangweulu	-11.20283	29.76110	66	5
+water	Lake Claire	58.50117	-112.02525	64	5
+water	Lake Kovdozero	66.77748	31.99211	64	5
+water	Bosten	41.99054	87.02996	62	5
+water	Lake Geneva	46.46559	6.53430	62	5
+water	Lake Sakami	53.24399	-76.74451	59	5
+water	Lake Topozero	65.64022	32.13822	59	5
+water	Wiyâshâkimî	56.21285	-74.53085	56	5
+water	Seneca Lake	42.59999	-76.90586	55	5
+water	St. Helena Bay	-32.67753	18.21894	53	5
+water	Cayuga Lake	42.76223	-76.75106	52	5
+water	Lake Il'Men'	58.28690	31.31476	52	5
+water	Scott Lake	59.97180	-106.16530	52	5
+water	Teshekpuk Lake	70.59451	-153.59773	50	5
+water	Lake Segozerskoye	63.32103	33.69439	49	5
+water	Saint-Jean	48.56723	-71.99345	46	5
+water	Flathead Lake	47.88914	-114.10296	43	5
+water	Rikkavesi	62.79614	29.70260	40	5
+water	Maputo Bay	-25.59026	32.84384	38	5
+water	Koitere	62.91887	30.70683	35	5
+water	Liangzi	30.25227	114.56124	35	5
+water	Enriquillo	18.49060	-71.64550	34	5
+water	Lake Taupo	-38.79725	175.93492	33	5
+water	Longgan	29.95258	116.18567	32	5
+water	Yellowstone Lake	44.45486	-110.35238	31	5
+water	Daguan Lake	30.00954	116.42520	29	5
+water	Neagh	54.58723	-6.41202	29	5
+water	Nerpichye	69.32229	160.02871	28	5
+water	Bosporus	41.14023	29.07033	23	5
+water	La Pérouse Strait	45.44402	141.84900	22	5
+water	Yucatán Channel	21.49478	-86.94440	22	5
+region	Laurentides	50.36470	-69.45575	1615	6
+region	New Guinea Highlands	-5.40830	142.79438	1516	6
+region	Banadir	4.05990	47.26705	1350	6
+region	Ténéré	18.20850	12.60375	1229	6
+region	Tamanghasset	23.00890	6.39695	1131	6
+region	Chihuahuan Desert	29.99173	-104.99341	1117	6
+region	Cuba	22.10937	-79.51932	1109	6
+region	Columbia Kootenay Mountain	49.78551	-117.66526	898	6
+region	El Djouf	21.42365	-6.81765	862	6
+region	Qinling	33.69126	109.61610	849	6
+region	Serra da Mantiquiera	-22.08268	-43.83912	831	6
+region	Iwembere Steppe	-5.30741	31.61579	828	6
+region	Sonoran Desert	32.07775	-112.35109	826	6
+region	Adamawa Plateau	7.03412	11.44633	820	6
+region	Sredinny Range	57.30273	160.18900	819	6
+region	Taklamakan	38.91080	82.96644	811	6
+region	Laurentian Upland	45.87636	-89.13500	809	6
+region	Hamada du Draa	28.45526	-6.51775	806	6
+region	Chilean Central Valley	-38.22900	-72.32872	765	6
+water	Saint Lawrence River	49.56068	-66.33905	763	6
+region	Muchinga Mountains	-14.80917	29.67726	759	6
+region	Korean Peninsula	36.75803	128.04476	757	6
+region	Calanshio Sand Sea	27.93464	22.21079	749	6
+water	Gulf of Ob	70.32946	73.26033	748	6
+region	Serra Geral	-26.02054	-51.28773	739	6
+region	Taihang Mountains	38.28557	113.74248	702	6
+region	Lüliang Mountains	37.63956	112.08522	700	6
+region	Hexi Corridor	40.11227	99.67298	696	6
+region	Stanovoy Range	56.59141	112.35310	690	6
+region	Loess Plateau	36.05314	107.44166	689	6
+region	Sarawak	2.44952	113.34400	683	6
+region	Kazakh Uplands	48.49888	73.82069	680	6
+region	Tassili n'Ajjer	25.64481	7.96793	672	6
+region	Ungava Peninsula	59.31058	-73.38114	672	6
+region	Illizi	26.85060	8.76280	670	6
+region	Pontic Mountains	40.65086	39.46320	669	6
+region	Kuhrud Mountains	31.90409	52.63565	668	6
+region	Ogaden	6.76356	44.48512	664	6
+region	Tassili oua-n-Ahaggar	21.00661	5.67889	648	6
+region	Dinaric Alps	43.53821	19.05692	644	6
+region	Hispaniola	18.87527	-70.97296	641	6
+region	Central Valley	38.50921	-121.49745	630	6
+region	Anti-Atlas	30.28462	-7.80444	627	6
+region	Koryak Mountains	62.55332	171.10285	625	6
+region	Ouargla	31.00140	6.25270	623	6
+region	Bié Plateau	-12.83012	19.44164	615	6
+region	Béchar	30.18820	-2.81838	615	6
+region	Khangai Mountains	47.18751	99.79731	605	6
+region	Erg Chech	24.24084	-3.25990	602	6
+region	Serra do Mar	-27.22191	-49.18636	594	6
+region	Hadhramaut	15.36344	48.82039	575	6
+region	Vychegda Lowland	62.37461	52.28858	572	6
+region	Selwyn Mountains	60.92452	-126.89070	571	6
+region	Ozarks	36.57324	-92.05091	564	6
+region	Tindouf	27.49850	-5.82850	563	6
+region	Qaidam Basin	37.22880	93.87563	561	6
+region	Abakan Range	51.66471	89.77851	557	6
+region	Dângrêk Mountains	14.51326	102.65515	550	6
+region	Grand Erg Oriental	30.40753	7.53303	550	6
+region	Kachin State	25.79260	97.29780	544	6
+region	Mahaica-Berbice	2.56716	-57.49230	543	6
+region	Grand Erg Occidental	30.09568	-0.47771	541	6
+region	Shan State	21.51850	98.15930	540	6
+region	Satpura Range	21.88417	77.62175	532	6
+region	Ordos Desert	39.21128	107.98528	530	6
+region	Chersky Range	66.11637	141.61919	529	6
+water	Gulf of Anadyr	64.02766	-177.74825	528	6
+region	Fraser Plateau	53.47950	-124.38965	517	6
+region	Kolyma mountains	63.04827	159.13477	509	6
+region	Riverina	-34.69455	146.00343	509	6
+region	Junggar Basin	44.95139	86.41920	508	6
+region	Alataw Mountains	45.03612	79.56199	507	6
+region	Yin Mountains	41.67544	108.91843	499	6
+region	Edwards Plateau	31.46091	-99.30544	488	6
+region	Western	-7.48919	142.01000	483	6
+region	Kolyma Lowland	69.21906	156.16143	478	6
+region	Kayin State	17.39960	97.65100	476	6
+region	Chukchi Peninsula	66.56471	-176.78249	473	6
+region	Borohoro Mountains	43.80476	84.64062	460	6
+region	Arakan Mountains	19.28489	94.59137	458	6
+region	Tannu-Ola mountains	51.10367	93.40937	457	6
+region	Rakhine State	20.27470	93.63960	455	6
+region	Mosquito Coast	13.41820	-84.07320	452	6
+region	Lesser Caucasus	39.83140	46.07850	451	6
+region	Cantabrian Mountains	43.10810	-5.05271	447	6
+region	Ghardaïa	31.15470	3.11396	444	6
+region	Gyda Peninsula	70.16544	76.40331	441	6
+region	Dalou Mountains	27.78745	105.61394	440	6
+region	Naga hills	25.45685	94.32974	440	6
+region	Malabar Coast	12.76003	74.96056	438	6
+region	Sabah	5.31115	117.09500	434	6
+region	Alexander Island	-71.69954	-69.75015	432	6
+region	Three Gorges	30.89805	109.67482	432	6
+region	Dasht-e Lut	31.87492	57.72889	430	6
+region	Gibson Desert	-24.43218	125.02137	425	6
+region	Kimberley Plateau	-16.08788	126.71169	424	6
+region	Haute-Kotto Prefecture	7.48168	22.84920	419	6
+region	El Bayadh	32.77530	0.97186	415	6
+region	Balkan Mountains	42.97297	24.87916	414	6
+region	Sierra Morena	38.04567	-5.69402	413	6
+region	Sierra Madre de Chiapas	16.75490	-92.15267	409	6
+region	Debub	16.82532	38.63831	408	6
+region	Timor	-8.89614	125.57506	407	6
+water	Denmark Strait	66.26782	-25.38951	407	6
+region	Prince Charles Mountains	-72.13025	66.16747	403	6
+region	Gulf	-7.21915	144.81200	400	6
+region	Ganges Delta	23.21017	89.19367	396	6
+water	Strait of Magellan	-52.89559	-70.60501	396	6
+region	Bamingui-Bangoran Prefecture	8.21272	20.63180	388	6
+region	Melville Peninsula	67.98332	-84.26210	387	6
+region	Banks Island	73.06349	-121.36567	384	6
+region	Jutland	56.13735	9.42366	383	6
+region	Chin State	21.92620	93.37270	382	6
+region	Mbomou Prefecture	5.48563	23.46010	382	6
+region	Hamgyong Mountains	41.17426	128.40021	380	6
+region	El Oued	33.11370	7.03557	377	6
+region	Haut-Mbomou Prefecture	6.15735	25.85100	373	6
+region	Homs	34.15030	38.14250	373	6
+region	West New Britain	-5.91003	149.81300	372	6
+region	Ford Ranges	-78.04754	-146.27080	371	6
+region	Upper Demerara-Berbice	2.66930	-58.96480	370	6
+region	Khasi Hills	25.81938	92.13502	364	6
+water	Salish Sea	49.09197	-123.41802	363	6
+water	Yenisei Gulf	72.07272	81.32641	363	6
+region	Coromandel Coast	12.74205	80.16179	362	6
+region	Central	-9.84123	148.03400	361	6
+region	East Sepik	-4.25081	143.39100	360	6
+region	Cumberland Peninsula	66.79373	-65.02249	356	6
+region	Ouaka Prefecture	5.99454	20.70640	353	6
+region	Western Sayan	52.34218	93.43702	353	6
+water	Jones Sound	75.98551	-85.86903	346	6
+region	Kathiawar	21.90904	70.63818	345	6
+region	Halmahera Island	1.53652	127.84297	344	6
+region	Ouham Prefecture	6.92835	17.87740	341	6
+region	Ustyurt Plateau	44.00809	55.26411	335	6
+region	Huíla Plateau	-15.80322	14.33149	332	6
+region	Palawan Island	9.64406	118.54089	331	6
+region	Seram Island	-3.13030	129.36895	331	6
+region	Djelfa	34.15080	3.70376	330	6
+region	Tambacounda	13.92780	-13.28780	321	6
+region	Murzuq Desert	24.73978	13.25984	318	6
+region	Yukon Flats	66.68509	-145.73960	316	6
+region	Madang	-5.08973	145.08600	313	6
+region	Sandaun	-3.45778	141.74100	313	6
+region	Vakaga Prefecture	9.80170	22.24370	313	6
+region	Pomeroon-Supenaam	6.18361	-59.98380	312	6
+water	Lake Volta	7.62824	0.11099	309	6
+water	Gulf of Suez	28.89295	32.95303	306	6
+region	Antalya	37.11410	30.95640	302	6
+region	Saint-Louis	16.30510	-14.99450	302	6
+region	Southern Red Sea	13.57120	41.73890	299	6
+region	King Edward VII Land	-78.48765	-151.69657	292	6
+region	Ombella-M'Poko Prefecture	5.17659	17.80200	289	6
+region	Konya	38.04000	32.46900	286	6
+region	Southern Highlands	-6.38625	143.44600	281	6
+water	Khatanga Gulf	73.67512	109.07541	280	6
+region	Chin Hills	22.44289	93.03126	277	6
+region	Liaodong Peninsula	40.24512	122.93149	277	6
+region	Sainyabuli	17.75020	101.14300	275	6
+region	Mambéré-Kadéï	4.53240	15.88880	273	6
+region	North Hamgyong	41.86660	129.41700	272	6
+region	Oro	-9.11432	148.22700	271	6
+water	Sea of Marmara	40.75474	28.37771	267	6
+region	Deir ez-Zor	35.07360	40.27500	266	6
+region	New Ireland	-4.19333	152.88026	266	6
+water	Lake Nasser	23.30820	32.92333	265	6
+region	Al-Hasakah	36.35360	40.90920	263	6
+region	Ankara	39.82900	32.57800	263	6
+region	Laghouat	33.45210	2.75622	263	6
+region	Vientiane	18.91860	102.15600	263	6
+region	Pahang	3.84557	102.49100	260	6
+region	Gash-Barka	15.02970	37.60580	259	6
+region	Bolikhamsai	18.53800	104.03900	257	6
+region	Ouham-Pendé Prefecture	6.67901	16.01080	256	6
+region	Crete	35.19210	25.06520	254	6
+water	Lake Oahe	45.65927	-100.66500	254	6
+region	East Macedonia and Thrace	41.10430	25.20760	252	6
+region	Sivas	39.42900	37.29070	252	6
+region	Hainan Island	19.24656	109.73973	250	6
+region	Perak	4.74737	101.05900	249	6
+region	Matam	15.46470	-13.50630	246	6
+region	Naama	33.16490	-0.83056	246	6
+region	Grand Canyon	36.26240	-112.72265	245	6
+region	Salt Range	33.57652	74.04048	245	6
+region	Morobe	-6.39920	146.83000	244	6
+region	Kédougou	12.84200	-12.19030	243	6
+region	Sierra Nevada	37.37574	-3.34231	242	6
+region	Yarlung Tsangpo Grand Canyon	28.84446	95.24360	239	6
+region	Nana-Mambéré Prefecture	5.67426	15.45640	237	6
+region	Irrawaddy Delta	16.77868	95.39986	236	6
+region	Louga	15.41830	-15.51620	236	6
+region	Biskra	34.75690	5.46698	235	6
+region	Luang Prabang	20.07880	102.54900	232	6
+region	Rif Dimashq	33.52860	37.07280	231	6
+region	Nile Delta	30.83842	31.02741	226	6
+region	Khammouane	17.61510	105.34300	225	6
+region	Gangwon	37.79510	128.22000	224	6
+region	Jamaica	18.14814	-77.20367	224	6
+region	Mersin	36.66140	33.82680	224	6
+region	Dalmatia	43.88395	16.19477	222	6
+region	Northern Red Sea	16.62630	37.91750	222	6
+region	East New Britain	-5.65441	151.50700	221	6
+region	Shackleton Range	-80.54133	-23.94055	221	6
+region	Gaspé Peninsula	48.62905	-65.60520	220	6
+region	Terengganu	4.94214	103.01300	220	6
+region	Muğla	37.05010	28.64820	219	6
+region	Savannakhet	16.49370	105.77100	219	6
+region	South Hamgyong	40.23400	127.92200	219	6
+region	Kolda	12.95740	-14.42200	218	6
+region	Pinar del Río	22.49520	-83.67400	218	6
+region	Negros	10.43949	123.10920	216	6
+region	Adana	37.40060	35.75550	215	6
+region	Barima-Waini	7.74233	-59.75020	215	6
+region	Şanlıurfa	37.31890	39.05080	214	6
+region	Tébessa	34.94370	7.78338	211	6
+region	Milne Bay	-10.26600	149.98328	210	6
+water	Lake Kariba	-16.69319	28.43493	210	6
+region	Central Greece	38.63730	22.61020	209	6
+region	Holguín	20.80800	-76.18920	209	6
+region	Lobaye Prefecture	4.07603	17.68190	209	6
+region	Potaro-Siparuni	4.93151	-59.22380	209	6
+region	Kouroussa Prefecture	10.72210	-10.02040	208	6
+region	Kankan	10.13190	-9.12624	206	6
+region	Upper Takutu-Upper Essequibo	5.36479	-58.24550	206	6
+region	Centre Macedonia	40.88360	22.85190	205	6
+region	Cyprus	35.03786	33.26744	205	6
+region	Plateaux	7.38285	1.05973	204	6
+region	Nagano Prefecture	36.06660	138.01900	203	6
+region	Diyarbakır	38.02610	40.27060	202	6
+region	Johor	2.00649	103.41200	202	6
+region	Niigata Prefecture	37.54710	139.00500	202	6
+region	İzmir	38.24260	27.39770	202	6
+water	Lake Sakakawea	47.79447	-102.36178	202	6
+region	Balıkesir	39.71930	27.83550	201	6
+region	Chagang	40.65480	126.40400	201	6
+region	Erzincan	39.68740	39.51210	200	6
+region	Lena Delta	72.85733	126.13567	200	6
+region	M'Sila	35.35920	4.37961	200	6
+region	Erzurum	39.96780	41.40300	198	6
+region	Hama	35.23520	37.22000	197	6
+region	Peloponnese	37.33190	22.35010	197	6
+region	Tyrol	47.20820	11.38000	196	6
+region	Lower Austria	48.24770	15.74480	195	6
+region	Styria	47.39010	14.85650	195	6
+region	Tiaret	34.90480	1.55627	194	6
+region	Houaphanh	20.37290	104.03900	193	6
+region	Aleppo	36.10540	37.60100	192	6
+water	Lake Maracaibo	9.85138	-71.58261	192	6
+region	Thessalia	39.53220	22.19140	191	6
+region	Flood Range	-75.95676	-133.77080	190	6
+region	Salavan	15.76140	106.24800	190	6
+region	Iwate Prefecture	39.57150	141.36400	189	6
+region	Kelantan	5.40349	102.00500	189	6
+region	Mandiana Prefecture	10.72210	-8.66537	189	6
+region	Samsun	41.27610	36.01980	189	6
+region	Ağrı	39.59250	43.36470	188	6
+region	Carinthia	46.72010	13.86950	188	6
+region	Basse-Kotto Prefecture	5.00365	21.30190	187	6
+region	Mon State	16.30450	97.80620	187	6
+region	South Pyongan	39.50050	126.15800	187	6
+region	Van	38.52120	43.56840	187	6
+region	Yozgat	39.54760	35.13280	185	6
+region	Ryanggang	40.96110	127.87500	183	6
+region	Batna	35.59230	5.78213	182	6
+region	Siguiri Prefecture	11.57010	-9.39360	182	6
+region	Akita Prefecture	39.73180	140.33400	181	6
+region	Phongsaly	21.61530	102.24500	181	6
+region	Faranah	9.98517	-10.88100	180	6
+region	Tokat	40.44420	36.57240	180	6
+region	Afyonkarahisar	38.67840	30.69380	179	6
+region	Kémo Prefecture	5.75536	19.31430	179	6
+water	Williston Lake	56.01576	-123.40946	178	6
+region	Elazığ	38.57180	39.37020	177	6
+region	Camagüey	21.36750	-77.93040	176	6
+region	Champasak	14.10930	106.00300	176	6
+region	Kayseri	38.71680	35.92560	176	6
+region	Torngat Mountains	59.27172	-64.13677	176	6
+region	Santiago de Cuba	20.19590	-76.21170	175	6
+region	Great Salt Lake Desert	40.69153	-113.52044	174	6
+region	North Pyongan	40.04652	125.27285	174	6
+region	Chiloé Island	-42.92892	-73.93957	172	6
+region	Mie Prefecture	34.56790	136.38600	172	6
+region	Denizli	37.75390	29.28210	171	6
+region	Khenchela	34.88960	7.02787	169	6
+region	Matanzas	22.61520	-81.18600	169	6
+region	Samar	12.08304	125.12581	169	6
+region	Mardin	37.42820	40.95250	168	6
+region	Oudomxay	20.16100	101.54800	168	6
+region	Xiangkhouang	19.51130	103.46000	168	6
+region	Dinguiraye Prefecture	11.56090	-10.67490	167	6
+region	Fukushima Prefecture	37.41530	140.09900	167	6
+region	Kayah State	19.26580	97.35260	167	6
+region	Leyte	10.99874	124.85692	167	6
+region	Malatya	38.51440	38.18720	167	6
+region	Puerto Rico	18.22963	-66.44428	167	6
+region	Al-Raqqah	36.00670	38.91270	166	6
+region	Aydın	37.72920	27.95730	166	6
+region	Upper Austria	48.23770	13.85600	166	6
+region	Prince Albert Mountains	-76.53072	161.15718	165	6
+water	Garabogazköl	41.39253	53.56452	165	6
+region	Bolshevik Island	78.58817	101.88235	164	6
+region	Enga	-5.48883	143.50500	164	6
+region	Bolu	40.58540	31.68060	163	6
+region	Eskişehir	39.62970	31.08940	163	6
+region	Ishikawa Prefecture	36.56540	136.67700	163	6
+region	Granma	20.32120	-76.83860	162	6
+region	Maekel	14.85800	38.96790	162	6
+region	Miyazaki Prefecture	32.09810	131.28600	162	6
+region	Panay	11.17087	122.52476	162	6
+region	Adıyaman	37.81020	38.33900	161	6
+region	Kedah	5.80958	100.64700	161	6
+region	Mamou Prefecture	10.34420	-11.89340	161	6
+region	of Bougainville	-6.51415	155.51428	161	6
+region	Isabel	-8.12082	159.38064	160	6
+region	Mali Prefecture	12.02180	-12.12220	160	6
+region	Cape Breton Island	46.39701	-60.78910	159	6
+region	Tunceli	39.15190	39.63570	158	6
+region	Bursa	40.13140	29.05930	157	6
+region	Las Tunas	21.02990	-77.07230	157	6
+region	Manisa	38.71150	28.13240	157	6
+region	Beyla Prefecture	8.81391	-8.40726	156	6
+region	Centre	8.58780	1.00462	156	6
+region	Kōchi Prefecture	33.61290	133.44200	156	6
+region	Çorum	40.61490	34.71100	156	6
+region	Kahramanmaraş	37.92780	37.00130	155	6
+region	North Hwanghae	38.59620	126.29700	155	6
+region	Oum El Bouaghi	35.89100	7.00715	155	6
+region	South Hwanghae	38.19143	125.49005	155	6
+region	Yamagata Prefecture	38.40240	140.08400	155	6
+region	Edirne	40.95790	26.46970	154	6
+region	Ehime Prefecture	33.81410	132.91600	154	6
+region	Kara	9.58879	0.82135	154	6
+region	October Revolution Island	79.42872	96.56602	154	6
+region	Aomori Prefecture	40.63850	140.76900	153	6
+region	Eastern Highlands	-6.48410	145.55700	153	6
+region	Epirus	39.63650	20.69250	153	6
+region	Kütahya	39.34710	29.54980	153	6
+region	Shizuoka Prefecture	35.03590	138.30600	153	6
+region	South Moravian	49.10540	16.74840	153	6
+region	Şırnak	37.40470	42.54550	153	6
+water	Itaipu	-24.80300	-54.39718	153	6
+region	Admiralty Mountains	-71.91741	168.97718	151	6
+region	Shimane Prefecture	35.09720	132.60300	151	6
+region	South Bohemian	49.07260	14.55980	151	6
+region	Central Bohemian	49.74980	14.45590	150	6
+region	Karaman	37.22620	33.30260	150	6
+region	South Gyeongsang	35.31920	128.21700	150	6
+region	Thiès	14.69310	-16.86710	150	6
+water	Fort Peck Lake	47.81577	-106.63095	150	6
+region	Attapeu	14.78480	106.86600	149	6
+region	Fatick	14.41926	-16.41699	149	6
+region	Kastamonu	41.51140	33.63560	149	6
+region	Queen Alexandra Range	-84.14990	167.38252	149	6
+region	Gyeonggi	37.25620	127.20500	148	6
+region	Macenta Prefecture	8.54658	-9.31986	148	6
+region	Malaita	-8.63275	160.81307	147	6
+region	Gaoual Prefecture	11.74530	-13.39430	146	6
+region	Gifu Prefecture	35.85220	136.94100	146	6
+region	Kangwon	38.72730	127.52100	146	6
+region	Sekong	15.64140	106.98200	146	6
+region	Mindoro	12.96241	121.11129	145	6
+region	Boké	11.16740	-14.30880	144	6
+region	Indus River Delta	24.38206	67.77084	144	6
+region	Villa Clara	22.60100	-79.95270	143	6
+region	Bitlis	38.39986	42.17159	142	6
+region	Burgenland	47.42810	16.35840	142	6
+region	Guantánamo	20.23580	-74.81120	142	6
+region	Siirt	37.91590	42.22120	142	6
+region	Gaziantep	36.99880	37.24620	141	6
+region	Isparta	37.89230	30.81800	141	6
+region	Komsomolets Island	80.73582	95.37681	141	6
+region	Selangor	3.30780	101.42800	141	6
+region	Diourbel	14.75090	-16.18950	140	6
+region	Salzburg	47.25340	13.01060	140	6
+region	Savanes	10.51360	0.41530	140	6
+region	Western Highlands	-5.77031	144.40400	140	6
+region	Luang Namtha	20.90990	101.14800	139	6
+region	Saïda	34.59170	0.17860	139	6
+region	Télimélé Prefecture	10.91560	-13.31130	139	6
+region	Çankırı	40.70870	33.21420	139	6
+region	Kaffrine	14.23640	-15.20140	138	6
+region	Kissidougou Prefecture	9.25638	-9.89138	138	6
+region	North Chungcheong	36.74760	127.66800	138	6
+region	Tlemcen	34.74310	-1.49045	137	6
+region	Burdur	37.50010	30.16270	136	6
+region	Miyagi Prefecture	38.53070	140.97200	136	6
+region	Guadalcanal	-9.61695	160.20900	135	6
+region	Leizhou Peninsula	21.08938	109.96795	135	6
+region	North Jeolla	35.67900	127.08100	135	6
+region	Sidi Bel Abbès	34.83350	-0.58650	135	6
+region	Hatay	36.48760	36.22840	133	6
+region	Ibaraki Prefecture	36.27730	140.25700	133	6
+region	Kars	40.36710	43.07400	133	6
+region	Médéa	35.89580	2.76411	133	6
+region	South Chungcheong	36.46020	126.87400	133	6
+region	Chiba Prefecture	35.48900	140.31800	131	6
+region	Napier Mountains	-66.65356	54.64961	130	6
+region	Olomouc	49.69280	17.12440	130	6
+region	Plzeň-	49.64580	13.20010	130	6
+region	Hiroshima Prefecture	34.60670	132.85300	129	6
+region	Mascara	35.36250	0.16757	129	6
+region	Kindia	10.05520	-12.72980	128	6
+region	Muş	38.91240	41.90340	128	6
+region	Çanakkale	40.05530	26.82330	128	6
+region	Hakkâri	37.60970	44.08040	127	6
+region	Iğdır	39.81100	44.03170	127	6
+region	Yamaguchi Prefecture	34.21540	131.64500	127	6
+region	Koundara Prefecture	12.35370	-13.18230	126	6
+region	West Macedonia	40.38340	21.45510	126	6
+region	Tottori Prefecture	35.36570	133.81900	125	6
+region	Dabola Prefecture	10.77740	-11.20040	124	6
+region	Ordu	40.83760	37.42290	124	6
+region	Tekirdağ	41.08240	27.45470	124	6
+region	Tipasa	36.52700	2.34141	124	6
+region	Amasya	40.63790	35.76270	123	6
+region	Bingöl	39.07430	40.64600	123	6
+region	Fukui Prefecture	35.92970	136.31600	123	6
+region	Chimbu	-6.27374	144.89400	122	6
+region	Makira-Ulawa	-10.59168	161.87639	122	6
+region	Moravian-Silesian	49.76870	17.96830	122	6
+region	Kumamoto Prefecture	32.58800	130.83400	121	6
+region	Sancti Spíritus	21.96180	-79.38040	121	6
+region	Bokeo	20.30440	100.67200	120	6
+region	Choiseul	-7.01605	156.94953	120	6
+region	Aksaray	38.35660	33.87720	119	6
+region	Kırıkkale	39.90110	33.77800	119	6
+region	Artvin	41.01750	41.83310	118	6
+region	Kırklareli	41.62010	27.49160	118	6
+region	Maritime	6.42521	1.24665	118	6
+region	Ústí nad Labem	50.49960	13.84240	118	6
+region	Nevşehir	38.74150	34.64080	117	6
+region	Niğde	37.89660	34.70930	117	6
+region	Ōita Prefecture	33.20060	131.44900	117	6
+water	Chaunskaya Bay	69.34916	169.67508	117	6
+region	Hyōgo Prefecture	35.06300	134.83700	116	6
+region	Tougué Prefecture	11.45030	-11.46770	116	6
+region	Batman	37.73430	41.42620	115	6
+region	Trabzon	40.79880	39.80340	115	6
+water	Pyhäjärvi	61.60994	23.74175	115	6
+region	Giresun	40.53790	38.60550	113	6
+region	Idlib	35.85280	36.68290	113	6
+region	Sinop	41.58940	34.82260	113	6
+region	West Greece	38.02990	21.72730	111	6
+region	Ardahan	41.18090	42.83420	110	6
+region	Fukuoka Prefecture	33.49060	130.61600	110	6
+region	Pardubice	49.86510	16.27840	110	6
+region	Vysočina	49.40880	15.77210	110	6
+region	Negeri Sembilan	2.70857	102.14900	109	6
+region	As-Suwayda	32.75770	36.91530	108	6
+region	Ciego de Ávila	21.96260	-78.63880	108	6
+region	Kırşehir	39.35480	34.13080	108	6
+region	Sétif	36.05130	5.38428	108	6
+region	Relizane	35.81740	0.82050	107	6
+water	Lake Kyoga	1.47496	33.01662	107	6
+region	Cuyuni-Mazaruni	7.16881	-58.82060	106	6
+region	Guéckédou Prefecture	8.70329	-10.22320	106	6
+region	Kaolack	13.88460	-15.98450	106	6
+region	Koubia Prefecture	11.61620	-11.70740	106	6
+region	Saitama Prefecture	36.01730	139.28700	106	6
+region	Sédhiou	12.88030	-15.61510	106	6
+region	Bordj Bou Arréridj	36.09660	4.66926	105	6
+region	Tochigi Prefecture	36.65930	139.78600	105	6
+region	Daraa	32.86860	36.16980	104	6
+region	Hradec Králové	50.37230	15.88380	104	6
+region	Kocaeli	40.90080	29.93960	104	6
+region	Wakayama Prefecture	33.93000	135.40100	104	6
+region	Aichi Prefecture	34.99730	137.21400	103	6
+region	Bilecik	40.03870	30.20020	103	6
+region	Boffa Prefecture	10.39940	-14.07640	103	6
+region	Manus	-2.07754	146.94938	103	6
+region	Okayama Prefecture	34.85210	133.83100	103	6
+region	Nara Prefecture	34.28150	135.87700	102	6
+region	Tokushima Prefecture	33.85460	134.20000	102	6
+region	Zambezi Delta	-18.46671	36.16327	102	6
+region	Bouïra	36.18840	3.84375	101	6
+region	Dubréka Prefecture	10.11370	-13.46800	101	6
+region	Forécariah Prefecture	9.38543	-13.06240	101	6
+region	Skikda	36.75550	6.81608	101	6
+water	Gouin	48.48136	-74.64252	101	6
+region	Béjaïa	36.61890	4.91591	100	6
+region	Gümüşhane	40.28120	39.35440	100	6
+region	Shiga Prefecture	35.18320	136.09300	100	6
+region	Aïn Defla	36.17350	2.10714	99	6
+region	Ziguinchor	12.86442	-16.35020	98	6
+water	Lake Bienville	55.09233	-72.83685	98	6
+region	Kérouané Prefecture	9.33012	-8.90504	96	6
+region	Tissemsilt	35.73020	1.77868	96	6
+region	Yomou Prefecture	7.61555	-9.08019	96	6
+water	Amadjuak Lake	64.99718	-71.21014	96	6
+water	Teslin Lake	59.89592	-132.33940	96	6
+region	Cienfuegos	22.32530	-80.48310	95	6
+region	Dalaba Prefecture	10.83270	-12.21440	95	6
+region	Pita Prefecture	10.93410	-12.62000	95	6
+region	Guelma	36.43810	7.46291	94	6
+region	Jijel	36.71060	5.95292	94	6
+region	Trinidad	10.36972	-61.23392	94	6
+region	Sakarya	40.65960	30.44390	93	6
+region	Souk Ahras	36.15470	7.84211	93	6
+region	Zlín	49.18370	17.77450	93	6
+region	Blida	36.50300	2.99331	92	6
+region	Chlef	36.23370	1.21078	91	6
+region	Uşak	38.49420	29.36360	91	6
+water	Lake Hammar	30.83112	46.88460	91	6
+water	Pipmuacan	49.62019	-70.40847	91	6
+region	Liberec	50.73390	14.91860	90	6
+region	Oran	35.52080	-0.61001	90	6
+water	Rainy Lake	48.64540	-93.03223	90	6
+region	Attica	38.06260	23.79970	89	6
+region	El Tarf	36.70120	8.14597	89	6
+region	Yamanashi Prefecture	35.61490	138.64500	89	6
+region	Demerara-Mahaica	6.54128	-58.37730	88	6
+region	Karabük	41.23470	32.50670	88	6
+region	Mayabeque	22.87610	-82.02960	88	6
+water	Lake Barlee	-29.15471	119.53598	88	6
+region	Rize	40.94660	40.86910	87	6
+region	Toyama Prefecture	36.59600	137.24600	87	6
+region	Karlovy Vary	50.16010	12.72860	86	6
+region	Scott Mountains	-67.59930	50.28083	86	6
+water	Grand Lake	49.14161	-57.19980	86	6
+region	Bohol	9.85998	124.20552	85	6
+region	Bayburt	40.28590	40.30560	84	6
+region	East Berbice-Corentyne	6.56415	-58.09420	84	6
+water	Lake Rukwa	-7.82486	32.07723	84	6
+region	Nzérékoré Prefecture	8.05075	-8.73838	83	6
+region	Lélouma Prefecture	11.46870	-12.63380	82	6
+region	Tizi Ouzou	36.68140	4.19086	82	6
+region	Vorarlberg	47.26170	9.87375	82	6
+region	Kagawa Prefecture	34.21620	134.00100	81	6
+region	Mila	36.24490	6.13110	81	6
+water	Lake Argyle	-16.37932	128.73269	81	6
+region	Istanbul	41.12850	28.84630	80	6
+region	Kanagawa Prefecture	35.43780	139.34400	80	6
+region	Zonguldak	41.24810	31.82060	80	6
+water	Chapala	20.24470	-102.97734	77	6
+water	Cabonga	47.35119	-76.58366	76	6
+water	Gods Lake	54.76965	-94.24268	76	6
+water	Khyargas Nuur	49.20110	93.20143	73	6
+water	Pyasino	69.64860	87.87112	73	6
+water	Lake Abitibi	48.68322	-79.59062	72	6
+water	Toba	2.78961	98.65093	71	6
+water	Lake Balaton	46.94904	18.00490	70	6
+water	Lake St. Joseph	51.09202	-90.62450	70	6
+region	Cape Chelyuskin	77.41331	104.79949	69	6
+water	Lake Abaya	6.42211	37.96570	69	6
+water	Viedma	-49.55076	-72.81321	69	6
+water	Hjälmaren	59.23442	15.82664	68	6
+water	Tangra Yumco	30.96185	86.51023	67	6
+water	Yamdrok	28.96033	90.87176	66	6
+water	Brokopondo	4.79022	-55.05756	65	6
+water	Island Lake	53.81448	-94.37516	64	6
+water	Chao	31.54047	117.59789	63	6
+water	Lake Eyre South	-29.30310	137.34932	63	6
+water	Yathkyed Lake	62.69747	-97.88703	63	6
+water	Gaoyou	32.78727	119.18917	62	6
+water	Izabal	15.50186	-89.11888	62	6
+water	Hottah Lake	65.11621	-118.51628	60	6
+water	Lake Sevan	40.31362	45.41423	60	6
+water	Storsjön	63.18050	14.35997	60	6
+water	Toktogul	41.80614	72.89934	60	6
+water	Bluenose Lake	68.38641	-119.72771	59	6
+water	Lake Simcoe	44.46533	-79.35804	59	6
+water	Ronge	55.13357	-104.91854	59	6
+water	Akkajaure	67.61393	17.78932	58	6
+water	Lake Te Anau	-45.22584	167.77672	57	6
+water	Black Lake	59.22117	-105.22327	56	6
+water	Lake Chelan	48.06666	-120.34602	56	6
+water	Lake Naococane	52.86270	-70.67182	56	6
+water	Lake Managua	12.35714	-86.39843	55	6
+water	Big Trout Lake	53.77313	-89.99453	54	6
+water	Lake Wakatipu	-44.98555	168.44927	54	6
+water	Ang Laren	31.54785	83.11925	53	6
+water	Ayakum	37.56871	89.39446	53	6
+water	Constance	47.61879	9.41375	53	6
+water	Lower Arrow Lake	49.55504	-118.13393	51	6
+water	Nam Ngum Dam	18.56583	102.68845	50	6
+water	Gatun	9.18968	-79.89883	48	6
+water	Split Lake	56.14807	-96.18190	46	6
+water	Kubenskoe	59.69476	39.38258	45	6
+water	Lake Beloye	60.20008	37.62636	45	6
+water	Trout Lake	60.51693	-121.31106	43	6
+water	Lake Wanaka	-44.43970	169.14889	42	6
+water	Tumba	-0.81822	18.01966	41	6
+water	Umbozero Lake	67.65647	34.41809	41	6
+water	Amistad	29.53396	-101.18969	40	6
+water	Lake Manyara	-3.58421	35.81039	40	6
+water	Lake Pend Oreille	48.18571	-116.33942	40	6
+water	Lower Red Lake	47.96830	-95.06826	40	6
+water	Baskatong	46.79562	-75.79397	39	6
+water	Gyaring	34.93172	97.25591	39	6
+water	Siletiteniz	53.27844	73.25136	39	6
+water	Goose Lake	41.96782	-120.40824	38	6
+water	Pyramid Lake	40.07541	-119.58410	38	6
+water	Upper Red Lake	48.13233	-94.79408	38	6
+water	Engozero	65.74796	33.51514	37	6
+water	Hoh Xil Hu	35.58853	91.17917	37	6
+water	Buir	47.82913	117.70634	36	6
+water	Kulundinskoe	52.98522	79.56707	36	6
+water	Lake Hawea	-44.52974	169.27646	36	6
+water	Utah Lake	40.25481	-111.79486	36	6
+water	Võrtsjärv	58.29198	26.04932	35	6
+water	Ngoring	34.91267	97.71073	34	6
+water	Ubinskoye Lake	55.46873	80.07205	34	6
+water	Bear Lake	42.01353	-111.35184	32	6
+water	Colville Lake	67.17589	-125.98703	32	6
+water	Nansi	34.59400	117.23037	32	6
+water	Trout Lake	51.16516	-93.30133	32	6
+water	Lake Pukaki	-44.05984	170.17290	31	6
+water	Leech Lake	47.15826	-94.39828	31	6
+water	Mille Lacs	48.84641	-90.42951	31	6
+water	Mogotoyevo	72.03190	149.12119	31	6
+water	Malheur Lake	43.33699	-118.79346	30	6
+water	Futou Lake	30.03189	114.20507	29	6
+water	Puma Yumco	28.57490	90.40514	29	6
+water	Rakshastal	30.67353	81.23397	29	6
+water	Grand Lake	45.96137	-66.02211	28	6
+water	Lake Winnipesaukee	43.63123	-71.34387	28	6
+water	Mille Lacs Lake	46.24663	-93.67437	28	6
+region	Eastern Desert	24.49409	34.01538	955	7
+region	Tell Atlas	35.23141	-0.04020	872	7
+region	Karoo	-30.37301	21.93379	847	7
+region	Tihāmah	18.42019	41.84357	809	7
+region	Libyan Plateau	30.75103	24.59388	805	7
+region	Hamada de Tinrhert	29.71393	11.32648	789	7
+region	Serra do Espinho	-16.40295	-48.51469	777	7
+region	Bodélé Depression	16.63598	16.55390	732	7
+region	Chota Nagpur Plateau	23.59353	82.29478	730	7
+region	King Christian IX Land	69.07584	-30.96083	729	7
+region	Ogo Mountains	10.33462	46.21365	728	7
+water	Savu Sea	-9.56412	122.03699	728	7
+region	Volga Upland	53.02240	46.21138	721	7
+region	Chaine des Mongos	8.88465	22.47395	656	7
+water	Flores Sea	-7.43000	119.32985	652	7
+region	Barisan Mountains	-2.84217	102.08992	637	7
+region	Blue Ridge Mountains	36.20791	-82.00038	622	7
+region	Cassiar Mountains	59.26588	-129.74691	620	7
+region	Skeleton Coast	-20.08487	13.15882	618	7
+region	Serra dos Gradaús	-8.04351	-50.91114	593	7
+region	Barkly Tableland	-17.37731	136.43895	589	7
+region	Aoukâr	16.61992	-9.22976	587	7
+region	Maoke Mountains	-3.86096	138.08552	583	7
+region	Pakaraima Mountains	4.00037	-62.62801	564	7
+region	Ivory Coast	5.26719	-4.99196	557	7
+region	Wild Coast	-31.60535	29.27018	556	7
+region	Great Karoo	-32.76415	22.76354	554	7
+region	Grain Coast	5.51680	-9.45401	552	7
+region	Tuwayq Mountains	22.30259	46.36307	551	7
+region	Serra Dourada	-14.09020	-49.94860	549	7
+region	MacDonnell Ranges	-23.47890	133.08038	539	7
+region	Chalbi Desert	2.58094	37.87934	538	7
+region	Llano Estacado	33.77029	-102.92347	532	7
+region	King Christian X Land	71.36780	-28.56853	529	7
+region	Serengeti	-2.59167	34.45954	524	7
+region	Danakil Desert	12.59604	41.61580	520	7
+region	Sulaiman Mountains	31.23768	69.96659	517	7
+region	Khentii Mountains	48.82520	109.02607	513	7
+region	Darling Range	-31.60174	116.28967	511	7
+region	An Nafud	29.02475	42.36081	509	7
+region	Maasai Steppe	-5.34902	35.66066	504	7
+region	Hasa Plain	27.80539	48.19054	498	7
+region	Levant	35.51224	35.97978	494	7
+region	King Frederick VI Coast	62.81424	-43.08561	491	7
+region	North-Estonian Coastal Plain	56.34333	22.81539	488	7
+region	Serra do Cachimbo	-8.06473	-56.31613	486	7
+region	Tagant Region	18.58886	-11.56688	479	7
+region	Devon Island	75.02637	-87.53916	478	7
+region	Gezira	13.95140	33.00864	474	7
+region	Paropamisus Mountains	34.76636	64.08912	472	7
+water	George VI Sound	-72.95337	-73.26790	472	7
+region	Bitterroot Range	45.77828	-114.27075	468	7
+region	Jabal Abyad Plateau	18.31988	25.90687	465	7
+region	Plateau du Tademaït	28.94657	2.16304	460	7
+region	Kopet Dag	37.79365	58.24789	457	7
+region	Cordillera de Mérida	9.28809	-70.30883	451	7
+region	King Frederick VIII Land	79.42443	-21.48030	450	7
+region	Mount Nyangani	-19.07143	33.04501	447	7
+region	Fouta Djallon	11.06083	-12.40474	442	7
+region	Al Hajar Mountains	23.32589	57.13924	441	7
+region	Great Hungarian Plain	46.58621	20.07371	441	7
+region	Marrah Mountains	14.27100	24.96202	440	7
+region	Slave Coast	6.50259	2.81576	429	7
+region	Borborema Plateau	-7.53936	-37.22268	424	7
+region	Dzhugdzhur Mountains	56.85670	137.23351	424	7
+region	Karas Mountains	-27.24207	18.98973	419	7
+region	Jabal Nafüsah	32.21736	13.18708	418	7
+region	Karatau Mountains	43.78948	68.57804	412	7
+region	Tumuc-Humac Mountains	2.30085	-54.84513	407	7
+region	Serra da Ibiapaba	-4.96410	-41.02444	406	7
+region	Southern Carpathians	45.38598	24.17079	398	7
+region	Flinders Ranges	-32.19800	138.57381	395	7
+region	Gold Coast	5.94281	0.52260	395	7
+region	Finnish Lakeland	62.19056	27.10530	394	7
+water	Alboran Sea	35.95799	-3.43364	393	7
+water	Gulf of Tomini	-0.57734	121.00817	388	7
+region	Dasht-e Kavir	34.77562	55.48169	386	7
+region	Spitsbergen	78.81213	17.96113	386	7
+region	Serra de Curupira	1.61412	-64.93872	378	7
+water	Halmahera Sea	-0.62189	129.33229	377	7
+region	Guinea Highlands	8.37778	-8.81963	375	7
+region	Akchâr	20.72694	-12.57168	368	7
+region	Tatra Mountains	49.53280	19.98584	366	7
+water	Bratsk	55.90032	101.82747	362	7
+region	Erg Iguidi	27.90594	-3.06855	360	7
+region	Central Makran Range	26.80099	64.38287	359	7
+region	Axel Heiberg Island	79.75251	-90.87202	356	7
+region	Simpson Desert	-25.31756	137.35786	356	7
+region	Hamersley Range	-22.18712	117.53342	355	7
+region	Gilf Kebir	24.14448	26.47578	354	7
+region	Chapada do Araripe	-7.25209	-40.37121	353	7
+region	Flores	-8.66475	120.94950	352	7
+region	Serra da Capivara	-8.69033	-42.92063	352	7
+water	Hecate Strait	53.50162	-131.17847	349	7
+region	Owen Stanley Range	-9.20842	147.98111	348	7
+region	Chukotka Mountains	68.09526	177.00069	346	7
+region	Dasht-e Margo	31.36891	62.89904	346	7
+region	Pindus	40.19641	20.55871	340	7
+region	Ouachita Mountains	34.66946	-93.88959	338	7
+region	Taurus mountains	36.90085	33.29871	336	7
+region	Darling Downs	-27.35207	149.87403	332	7
+region	Southampton Island	64.51670	-84.47036	332	7
+region	Melville Island	75.61737	-112.88883	331	7
+region	Kirthar Mountains	26.96996	66.95532	326	7
+region	Seward Peninsula	65.68563	-165.03277	325	7
+region	Massif Central	44.85309	3.04010	324	7
+water	Bohol Sea	8.88151	124.10135	324	7
+region	Momskiy Khrebet	66.43789	145.91055	317	7
+region	Sundarbans	22.48990	88.96378	317	7
+water	Bali Sea	-7.85233	115.91276	314	7
+region	Cuchilla Grande	-33.62964	-54.71536	310	7
+region	Rif	34.67511	-4.56998	304	7
+region	Dnieper Upland	48.65078	31.36457	302	7
+region	Wilhelmina Mountains	3.23508	-56.11450	302	7
+region	Ahmar Mountains	9.20115	41.72498	300	7
+region	King Wilhelm Land	74.73229	-22.51122	300	7
+region	Stavropol Upland	45.27311	43.19776	298	7
+region	Suntar-Khayata Range	61.97666	142.13173	298	7
+region	Strzelecki Desert	-29.76965	141.50202	296	7
+region	Acarai Mountains	1.40636	-58.77297	294	7
+region	Tanami Desert	-19.65130	131.65718	294	7
+region	Al Jabal Al Akhdar	32.47923	21.07073	292	7
+region	Taz Peninsula	67.47282	75.90165	292	7
+region	Registan Desert	30.73967	65.09385	291	7
+water	Queen Charlotte Sound	52.01279	-129.46291	291	7
+region	Front Range	39.70408	-105.60614	289	7
+region	Brittany	48.02545	-2.43591	286	7
+region	Prince of Wales Island	72.40193	-99.80096	285	7
+region	French Riviera	44.00152	7.75709	284	7
+region	Ogilvie Mountains	64.32242	-137.45314	281	7
+region	Aravalli Range	25.85520	73.31184	279	7
+region	Caribou Mountains	59.42826	-114.97615	275	7
+region	Klamath Mountains	41.43075	-123.24491	274	7
+region	Marajó	-0.89839	-49.66953	268	7
+region	Boothia Peninsula	70.56359	-94.23595	263	7
+region	Adirondack Mountains	43.97153	-74.55623	262	7
+region	Peary Land	82.29398	-34.30693	261	7
+water	Marajó Bay	-0.73088	-48.34812	261	7
+region	Sumbawa	-8.77439	117.44275	260	7
+region	Birch Mountains	57.99863	-113.09738	257	7
+region	Calabria	39.15986	16.40884	253	7
+region	Normandy	48.90510	-0.40593	249	7
+region	Australian Alps	-36.67796	148.16875	246	7
+region	Azov Upland	47.79835	37.18653	246	7
+region	Mogollon Rim	34.28461	-110.51035	243	7
+water	Sibuyan Sea	12.88977	122.39379	237	7
+region	Big Bend	30.13545	-103.68544	235	7
+region	Kotelny	75.26279	140.25249	235	7
+region	Yam-Alin	53.24447	134.80582	234	7
+region	Sudetes	50.75306	16.19692	233	7
+region	Dau Peninsula	1.08497	109.79734	231	7
+region	Kashmir Valley	33.24949	76.30720	230	7
+region	Thurston Island	-72.27488	-98.66812	230	7
+water	Peacock Sound	-72.67411	-100.24896	230	7
+water	Patos Lagoon	-31.20543	-51.37004	228	7
+region	Salar de Uyuni	-20.24944	-67.39303	225	7
+region	Vosges Mountains	48.59949	7.04734	223	7
+region	Jameson Land	71.72305	-24.31019	222	7
+water	Prince Albert Sound	70.42361	-115.46105	222	7
+water	Uummannaq fjord	71.00630	-52.72232	222	7
+region	Hardangervidda	60.09189	8.03590	217	7
+region	Taygonos	61.68609	161.29545	217	7
+region	Selwyn Mountains	-20.76745	140.17079	216	7
+region	Kenai Peninsula	60.37376	-149.58073	215	7
+region	Central Brahui Range	29.38546	66.95674	213	7
+water	Prince of Wales Strait	72.07559	-119.43103	213	7
+region	Cruach nam Miseag	56.62571	-4.06218	212	7
+water	Vilyuy	62.97413	111.65886	211	7
+region	Guajira Peninsula	12.00674	-71.68929	210	7
+region	Wrangell Mountains	62.09710	-143.53916	209	7
+region	Bureinsky Ridge	51.40629	134.40058	205	7
+region	Sumba	-9.83320	120.16339	205	7
+region	Meta Incognita Peninsula	62.71093	-68.26262	204	7
+water	Buli Bay	0.72844	128.99607	204	7
+region	Negev	30.67533	34.88028	202	7
+region	Crown Prince Christian Land	81.13412	-16.15927	199	7
+region	Fiordland	-45.14072	167.35659	197	7
+water	Hamilton Inlet	53.68400	-59.64568	197	7
+region	Salmon River Mountains	44.85230	-115.11541	196	7
+region	Atherton Tableland	-17.38580	145.24501	187	7
+region	Bangka Island	-2.00859	105.91575	187	7
+region	Nordaustlandet	79.88190	24.21522	182	7
+region	Kanin Peninsula	68.04058	45.13172	181	7
+region	Cambrian Mountains	52.43174	-3.58078	180	7
+region	Jura Mountains	47.08741	6.52191	179	7
+region	Dampier Peninsula	-17.29199	122.82165	178	7
+region	Eighty Mile Beach	-19.68235	121.02303	177	7
+region	Long Island	40.79935	-73.32877	176	7
+water	Gulf of Aqaba	28.53998	34.66423	176	7
+water	Tucuruí Dam	-4.60197	-49.48963	176	7
+region	Canisteo Peninsula	-74.11993	-100.26338	174	7
+region	King Peninsula	-73.20711	-99.70539	170	7
+region	Ore Mountains	50.42557	12.69330	169	7
+region	Buckland Tableland	-24.51580	147.60807	168	7
+water	Palk Strait	9.77629	79.51189	165	7
+water	Hadley Bay	72.30794	-108.17622	163	7
+water	Strait of Tartary	52.85288	141.54125	163	7
+region	Gregory Range	-18.52024	142.62794	162	7
+water	Prince William Sound	60.62671	-147.26332	162	7
+region	Finnmarksvidda	69.06458	25.07496	157	7
+water	Eclipse Sound	72.57976	-79.12721	156	7
+region	Böhmerwald	49.12281	13.23414	154	7
+region	Mount Lebanon Range	33.87303	35.83387	153	7
+water	Baía de São Marcos	-2.35645	-43.92574	152	7
+water	Murchison Sound	77.62214	-71.28461	152	7
+region	Madura Island	-7.03605	113.35597	150	7
+water	Davao Gulf	6.56308	125.83265	150	7
+region	Black Hills	44.12869	-103.90965	149	7
+region	Kolepom	-7.93255	138.31973	147	7
+water	Sognefjord	61.18548	6.62810	147	7
+region	Kodiak Island	57.39891	-153.41523	145	7
+region	Maya Mountains	16.72300	-88.84054	145	7
+region	Wahiba Sands	21.78370	58.73255	145	7
+water	Pamlico Sound	35.15728	-76.21904	145	7
+region	Kangaroo Island	-35.81603	137.27550	143	7
+region	Ardennes	49.94111	5.15882	142	7
+region	Riiser-Larsen Peninsula	-69.42719	33.78002	139	7
+region	South Georgia	-54.23629	-36.94415	139	7
+region	Buru	-3.44443	126.63448	135	7
+region	Foxe Peninsula	64.85327	-76.76186	135	7
+region	Nyeboe Land	81.74528	-56.02809	135	7
+region	Vatnajökull	64.45335	-16.75960	135	7
+water	Delaware Bay	39.12194	-75.26699	134	7
+water	Fury and Hecla Strait	69.87836	-83.34072	134	7
+region	Harz	51.69688	10.55006	133	7
+region	New Siberia	75.09041	148.15160	133	7
+water	Trondheimsfjord	63.71992	9.24475	133	7
+water	Long Island Sound	41.09801	-72.93052	132	7
+region	Blue Mountains	-33.43487	150.26878	131	7
+region	Executive Committee Range	-77.07153	-126.01778	131	7
+region	Socotra	12.48904	53.91349	130	7
+region	Martin Peninsula	-74.36013	-114.36357	129	7
+water	Khantayskoye	68.31047	90.15867	129	7
+region	East Falkland	-51.67774	-58.65415	128	7
+region	Zealand	55.46337	11.67726	128	7
+water	Hall Basin	81.62368	-63.27753	128	7
+region	Melville Island	-11.58011	130.91171	127	7
+region	Roosevelt Island	-79.28184	-162.01474	125	7
+water	Kennedy Channel	80.91615	-65.92352	125	7
+region	Adelaide Island	-67.22132	-68.40959	123	7
+water	Dmitry Laptev Strait	73.01152	141.87129	123	7
+water	Kentucky Lake	36.35978	-88.09148	121	7
+region	Choiseul Island	-7.01537	156.94752	118	7
+region	Fraser Island	-25.25361	153.16797	117	7
+region	West Falkland	-51.59616	-59.87284	117	7
+region	Azuero Peninsula	7.72467	-80.57067	115	7
+region	Disko Island	69.81502	-53.30675	115	7
+water	Liddon Gulf	74.94857	-114.03965	115	7
+region	Vesterålen	68.71957	15.69995	113	7
+water	Strait of Belle Isle	51.79950	-55.79955	113	7
+region	Siple Island	-73.59302	-126.13794	112	7
+region	Wetar	-7.80766	126.30635	112	7
+region	Gotland	57.48908	18.48669	111	7
+region	Bear Peninsula	-74.64205	-111.06840	110	7
+region	Biak	-0.93407	135.95003	110	7
+region	Taliabu	-1.79473	124.71881	110	7
+water	Point Lake	65.34333	-113.57717	110	7
+water	Tsugaru Strait	41.46362	140.61543	110	7
+region	Edgeøya	77.76030	23.03303	109	7
+water	Lama	69.42846	89.37734	109	7
+region	Latady Island	-70.86358	-74.92518	108	7
+region	Nias	1.08693	97.56648	108	7
+water	Albemarle Sound	36.07120	-76.02100	108	7
+water	Bay of Mecklenburg	54.36304	11.63709	107	7
+water	Cook Strait	-41.44012	174.46895	106	7
+region	Grand Bahama	26.65622	-78.44383	104	7
+water	Lake Francis Case	43.39300	-99.12316	104	7
+region	Manus Island	-2.07949	146.95507	101	7
+water	Engineer Souza Dias Dam	-20.07426	-50.99122	100	7
+water	Massachusetts Bay	41.98459	-70.37445	99	7
+region	Cobourg Peninsula	-11.35571	132.35209	97	7
+region	Siberut	-1.28757	98.86456	97	7
+region	Coromandel Peninsula	-37.00052	175.67345	96	7
+region	Lombok	-8.53968	116.35833	96	7
+water	Qiongzhou Strait	20.18163	110.41015	95	7
+water	Três Marias Dam	-18.65315	-45.20071	95	7
+region	Zemlya Georga	80.62526	50.07745	94	7
+region	Mallorca	39.63566	2.95491	93	7
+region	Carney Island	-74.02298	-121.67664	92	7
+region	Jones Mountains	-73.59107	-93.77080	91	7
+water	Wadden Sea	53.16570	5.15396	91	7
+water	Antongil Bay	-15.90209	49.90279	90	7
+region	Wrangel Island	71.26319	-178.74777	89	7
+water	Keta	68.72800	90.29748	89	7
+water	San Francisco Bay	37.66878	-122.27326	88	7
+region	Cape Zhelaniya	76.60895	68.18281	87	7
+region	Spaatz Island	-73.26676	-75.16694	87	7
+water	Øresund	55.72096	12.75993	87	7
+region	Kolguyev Island	69.12297	49.20933	86	7
+region	North Island Volcanic Plateau	-39.25215	175.65863	86	7
+region	Saaremaa	58.40367	22.43150	86	7
+region	Vaygach Island	70.10421	59.26136	86	7
+region	Alor	-8.29004	124.74389	85	7
+region	Simeulue	2.71412	95.93046	83	7
+region	Musandam Peninsula	25.98705	56.26945	82	7
+region	Absheron peninsula	40.44812	49.78846	81	7
+region	Billiton	-2.85369	107.95302	81	7
+region	Zanzibar Archipelago	-6.09080	39.33650	81	7
+water	Aylmer Lake	64.08537	-108.49719	81	7
+water	Wholdaia Lake	60.77352	-104.32888	81	7
+water	Île-à-la-Crosse	55.43383	-107.88436	81	7
+region	Karaginsky Island	58.91931	164.04452	80	7
+region	Taitailei	-46.52948	-75.33641	80	7
+region	Noto Peninsula	37.32061	137.03022	78	7
+region	Pyagina Peninsula	59.30781	154.67687	78	7
+region	Ross Island	-77.53096	167.14306	77	7
+region	Tenerife	28.25095	-16.59648	77	7
+region	Koni Peninsula	59.01043	151.68553	75	7
+region	Marlborough Sounds	-41.17255	173.69818	75	7
+water	Lake Imandra	67.57339	33.05140	75	7
+water	Gulf of Urabá	8.33945	-76.90912	73	7
+water	Kinbasket Lake	52.12119	-118.43505	73	7
+water	Wheeler Lake	34.75064	-87.27085	73	7
+region	Chuk-to	33.37737	126.57578	71	7
+region	Farwell Island	-72.79994	-91.15752	71	7
+region	Joinville Island	-63.22359	-55.84481	71	7
+region	King George Island	-61.99587	-58.02715	71	7
+water	Serebryansk	68.59489	35.40244	71	7
+water	Tengiz	50.31379	68.93548	71	7
+water	Bermen	53.62719	-68.75333	70	7
+region	Groote Eylandt	-13.98544	136.59593	68	7
+region	Anvers Island	-64.60839	-63.67335	67	7
+region	Livingston Island	-62.65856	-60.17472	67	7
+region	Kemp Peninsula	-72.97932	-61.03296	66	7
+water	Lake Clark	60.27159	-154.26785	66	7
+region	Fletcher Peninsula	-72.91383	-88.73858	65	7
+region	Lesbos	39.23651	26.11441	65	7
+region	Upolu	-13.92701	-171.79033	64	7
+region	Ayon Island	69.79361	168.66997	63	7
+region	Morotai	2.29606	128.43638	63	7
+region	Natuna Besar	4.01566	108.20072	63	7
+region	Stewart Island / Rakiura	-47.04004	167.88838	63	7
+region	Hearst Island	-69.44618	-62.04364	62	7
+region	James Ross Island	-64.15747	-57.63664	61	7
+region	South Pagai	-3.01683	100.34475	61	7
+water	Caniapiscau	54.11541	-69.76558	61	7
+region	Bioko	3.44904	8.69248	60	7
+region	Flinders Island	-39.99447	148.06554	60	7
+region	King Island	-39.85020	143.98971	60	7
+region	Molokaʻi	21.13672	-156.98074	60	7
+water	Bab-el-Mandeb	13.02063	43.37436	59	7
+water	Biwa	35.31357	136.14678	58	7
+water	Falcon Lake	26.68739	-99.19951	55	7
+water	Femund	62.11900	11.84051	55	7
+water	Darnley Bay	69.54915	-123.73459	54	7
+water	Pangong Tso	33.72502	78.71018	51	7
+water	Aishihik Lake	61.50054	-137.20151	48	7
+water	Dardanelles	40.08451	26.32274	48	7
+water	Colhué Huapí	-45.55231	-68.76640	47	7
+water	Kushmurun	52.68041	64.78780	47	7
+water	Monterey Bay	36.81176	-121.93754	47	7
+water	Chardara Reservoir	41.12487	68.18283	46	7
+water	Clinton-Colden Lake	63.90938	-107.47096	46	7
+water	Tehek Lake	64.93053	-95.66988	44	7
+water	J. Strom Thurmond Lake	33.82711	-82.35256	43	7
+water	Upper Klamath Lake	42.39700	-121.87528	43	7
+water	Uddjaure	66.00277	17.79429	42	7
+water	Krasnoye	64.49580	174.46285	37	7
+water	Dozois	47.49142	-77.20995	35	7
+water	Lake George	29.29937	-81.60827	35	7
+water	Chiputneticook Lakes	45.68189	-67.74428	34	7
+water	Lake Skadar	42.19230	19.29456	33	7
+water	Storavan	65.72973	18.18916	33	7
+water	Franklin Bay	69.55623	-125.42593	31	7
+water	Lake Havasu	34.42438	-114.27885	31	7
+water	Lake Habbaniyah	33.32350	43.40894	29	7
+water	Shasta Lake	40.77627	-122.29433	29	7
+water	Loch Ness	57.30446	-4.44725	28	7
+water	Kara Strait	70.72374	57.59653	15	7
+region	Kaokoland	-17.69808	12.09007	839	8
+region	Jabal Bin Ghunaymah	23.49153	14.66871	493	8
+region	Lebombo Mountains	-25.92230	32.06085	485	8
+region	Witwatersrand	-25.50741	27.11931	416	8
+region	Wasatch Range	41.20062	-111.54303	377	8
+region	Khomas Highland	-22.76936	16.38192	359	8
+region	Ennedi Plateau	16.97425	22.62611	349	8
+region	Mbang Mountains	7.84393	14.04066	295	8
+region	Haruj	27.40782	17.37505	259	8
+water	Kama	58.88261	56.23695	249	8
+water	Samar Sea	11.94715	124.34670	229	8
+water	Dampier Strait	-0.64678	131.07089	225	8
+water	Tsimlyansk	47.74485	42.38337	219	8
+region	Jabal as Sawdä’	29.15830	15.88356	216	8
+water	Queen Charlotte Strait	50.66302	-126.92838	216	8
+region	Moyen Atlas	33.58230	-4.45924	210	8
+region	Makgadikgadi Pans	-20.62715	25.38545	209	8
+water	Cahora Bassa	-15.66498	31.68542	205	8
+region	Anticosti Island	49.48137	-62.99424	201	8
+water	Visayan Sea	11.59355	123.53915	200	8
+water	Krasnoyarsk	54.36671	91.68011	197	8
+region	Loma Mountains	8.79534	-11.05868	193	8
+water	Volgograd	51.28884	45.84163	192	8
+region	Jos Plateau	9.82386	8.97235	189	8
+water	Canal do Sul	-0.09654	-50.02926	182	8
+water	Aberdeen Lake	64.57118	-99.45042	180	8
+water	Kao Bay	1.76711	128.28485	172	8
+water	Smith Sound	51.95963	-127.90059	172	8
+water	Wager Bay	65.56894	-89.01700	172	8
+water	Aydar	40.92004	67.01719	164	8
+region	St. Lawrence Island	63.34245	-169.94042	154	8
+region	Horn Plateau	62.26652	-119.20821	151	8
+region	Sea Islands	32.86277	-79.75571	148	8
+water	Tayabas Bay	13.52048	121.52031	148	8
+water	Zeya	54.38683	127.69326	148	8
+region	Wellington Island	-49.12749	-74.67498	146	8
+water	Bathurst Inlet	67.23514	-107.77846	145	8
+water	Inútil Bay	-53.57344	-70.06364	141	8
+water	Cheboksary	56.26992	46.24777	140	8
+region	Rwenzori Mountains	0.46301	30.03525	139	8
+water	Novosibirsk	54.60481	82.47337	133	8
+region	Etosha pan	-18.72241	16.45686	132	8
+water	Kossou	7.69094	-5.64739	130	8
+water	Poopó	-18.90042	-67.00958	130	8
+water	Rincón del Bonete	-32.72080	-56.08786	130	8
+region	Darien Gap	8.02748	-77.54425	129	8
+water	Gorky	57.36734	43.18167	125	8
+water	Saratov	52.89639	48.53247	125	8
+water	Votkinsk	57.28328	54.99850	123	8
+region	Prince Charles Island	67.78373	-76.18330	120	8
+region	Nicoya Peninsula	10.15722	-85.51441	117	8
+water	Engineer Sérgio Motta Dam	-21.83081	-52.23630	115	8
+water	Lake Carnegie	-26.09519	122.24894	112	8
+water	Lake Diefenbaker	50.87021	-106.99124	111	8
+water	Lake Moore	-30.16444	117.48623	110	8
+water	Seno Skyring	-52.74973	-72.49488	109	8
+water	Minto Inlet	71.29841	-117.46065	108	8
+water	Robeson Channel	82.12400	-60.24636	108	8
+water	Ust-Ilimsk	57.21177	103.24383	108	8
+water	Guri	7.08853	-62.90933	107	8
+water	Lake Amadeus	-24.76260	130.90211	107	8
+water	Keban Dam	38.88791	39.03211	106	8
+water	Cordova Bay	54.84693	-132.50516	104	8
+region	Andros	24.74569	-78.03519	100	8
+region	Nunivak Island	60.11599	-166.44059	100	8
+water	Nonacho Lake	61.73182	-109.35546	97	8
+water	Angostura Dam	16.10292	-92.51562	95	8
+region	Kunashir Island	44.38078	146.15995	93	8
+water	Seno Otway	-53.06253	-71.65217	93	8
+water	Torneträsk	68.38389	18.80605	93	8
+water	Dongting	28.88595	112.56817	92	8
+water	Husky Lakes	69.18294	-132.65250	92	8
+water	Lagoa do Erepecur	-1.53308	-56.28529	92	8
+water	Buyo	6.57894	-7.01269	90	8
+water	El Infiernillo Dam	18.60494	-101.71811	89	8
+water	Nizhnekamsk	55.87853	52.68103	89	8
+water	Lake Kwania	1.75387	32.71352	88	8
+water	O'Higgins/San Martín	-48.86109	-72.70065	86	8
+water	Kapchagay	43.83760	77.56884	85	8
+water	São Simão Dam	-18.66272	-50.25157	85	8
+water	Goldsmith Channel	73.21924	-106.28635	84	8
+water	Kaliningrad	55.11358	21.03105	82	8
+water	Kostroma	57.88851	40.62285	80	8
+region	Black Rock Desert	41.15778	-118.76812	79	8
+water	Lake Everard	-31.39231	135.12253	79	8
+water	Hirakud Dam	21.58846	83.84985	76	8
+water	Baird Inlet	60.80697	-164.11349	75	8
+water	Matochkin Strait	73.30588	55.90341	75	8
+water	Guba Gusinaya	71.84634	145.76087	74	8
+water	Wynniatt Bay	72.72599	-110.80369	74	8
+region	Bering Island	55.02279	166.23201	73	8
+water	Srinakarin Dam	14.57724	99.05031	73	8
+water	Upper Arrow Lake	50.43220	-117.91827	73	8
+water	Khar	48.08403	93.22674	72	8
+water	Richard Collinson Inlet	72.89830	-113.74991	71	8
+water	Lake Carey	-29.02846	122.28149	70	8
+water	Lake Mogotoyevo	72.31722	145.12883	70	8
+region	Mawson Peninsula	-68.67563	154.17614	69	8
+water	Kyiv	50.79709	30.47466	69	8
+water	Mingachevir	40.94011	46.66065	69	8
+water	Tarbela Dam	34.16453	72.83118	68	8
+water	Lake Eyasi	-3.61988	35.07936	67	8
+water	Atatürk Dam	37.55530	38.54335	66	8
+water	Lake Pontchartrain	30.19185	-90.09512	66	8
+region	Rennell Island	-11.60061	160.19246	65	8
+water	Danjiangkou Shuiku	32.70420	111.54384	65	8
+water	Kaptai Lake	22.83770	92.24545	64	8
+water	Karakaya Dam Lake	38.48242	38.49409	64	8
+water	Kluane Lake	61.14839	-138.49226	64	8
+water	Assad	35.87545	38.43395	63	8
+water	Ivankovo	56.79227	36.96664	63	8
+region	Grande Comore	-11.68051	43.32113	61	8
+water	Napaktulik	66.41528	-112.99284	61	8
+water	Stora Lulevatten	67.22493	19.16516	60	8
+water	Long Lake	49.48239	-86.90410	59	8
+water	Ezequiel Ramos Mexía	-39.52105	-69.05988	56	8
+water	Roseires Reservoir	11.61934	34.38466	56	8
+water	Sandy Lake	53.02926	-92.97453	56	8
+water	Selwyn Lake	60.08957	-104.45921	56	8
+water	Qiandao Lake	29.56407	118.95156	55	8
+water	Lynx Lake	62.33933	-106.08839	54	8
+water	Sherman Basin	67.82625	-97.68637	54	8
+water	Lake Natron	-2.31191	36.04183	53	8
+water	Szczecin Lagoon	53.80462	14.19397	51	8
+water	Teletskoe	51.60534	87.66673	51	8
+water	Como	45.89881	8.56918	50	8
+water	Franklin D. Roosevelt Lake	48.52331	-118.16622	50	8
+water	Garda	45.54497	10.63954	50	8
+water	Nagarjuna Sagar Dam	16.53286	79.21670	50	8
+water	Lake Sasykkol	46.58073	80.94852	49	8
+water	Kayrakkum	40.31921	70.16368	48	8
+water	Bloemhof Dam	-27.73170	25.73479	47	8
+water	Ogoki	50.67620	-88.26061	47	8
+water	Chew Bahir	4.68374	36.83928	46	8
+water	Moosehead Lake	45.59632	-69.63833	46	8
+water	Ossokmanuan Lake	53.28881	-64.70608	46	8
+water	Sipiwesk Lake	55.15256	-97.53937	46	8
+water	Petenwell Lake	44.09881	-90.00519	45	8
+water	Washburn Lake	70.07399	-107.62053	45	8
+water	Lake Texoma	33.89559	-96.65761	44	8
+water	Flaming Gorge	41.05051	-109.54561	43	8
+water	Gobind Sagar	31.38122	76.52226	43	8
+water	Kerr	36.59071	-78.48220	43	8
+water	Tathlina Lake	60.54287	-117.56414	43	8
+water	Beyşehir	37.74880	31.54026	42	8
+water	Vaal Dam	-27.01358	28.18480	42	8
+water	Lake Péribonca	50.11331	-71.25550	41	8
+water	Miguel Alemán	18.19552	-96.49749	41	8
+water	Xinfengjiang	23.81756	114.59564	40	8
+water	Virihaure	67.38014	16.52193	37	8
+water	Uglich	57.28087	37.89497	36	8
+water	Whitefish Lake	62.73425	-106.81402	36	8
+water	Øyeren	59.82786	11.19813	36	8
+water	Lake Débo	15.34418	-4.11853	35	8
+water	Tobin Lake	53.61810	-103.50085	35	8
+water	Canyon Ferry Lake	46.46789	-111.52513	34	8
+water	Kemijärvi	66.62653	27.58560	34	8
+water	Siljan	60.86387	14.76514	34	8
+water	Lake C.W. McConaughy	41.25106	-101.74462	31	8
+water	Lake Hume	-36.19181	147.07995	31	8
+water	Lake Mohave	35.45190	-114.65115	31	8
+water	La Boquilla Dam	27.52430	-105.50243	30	8
+water	Lake Seminole	30.78566	-84.78797	30	8
+water	Lake Chamo	5.84535	37.65130	29	8
+water	Lake Dunstan	-45.00030	169.23261	29	8
+water	American Falls Reservoir	42.98384	-112.68716	28	8
+water	Trinity Lake	40.85693	-122.75777	28	8
+region	Somerset Island	73.40106	-93.00129	240	9
+region	Prince Patrick Island	76.91333	-118.90483	188	9
+region	Bathurst Island	75.92508	-98.67688	183	9
+region	King William Island	69.16106	-97.45176	163	9
+region	Bylot Island	73.24262	-78.50392	149	9
+water	Garry Lake	65.92775	-100.29023	144	9
+water	Nueltin Lake	60.22790	-99.41792	144	9
+water	Canal do Norte	0.31522	-50.57466	139	9
+water	Contwoyto Lake	65.47625	-110.40404	136	9
+water	Mai-Ndombe	-2.18273	18.35876	126	9
+water	Bariri	-21.38536	-49.60881	124	9
+water	Lagoa dos Bois	-21.06912	-45.76324	120	9
+water	Seul	50.33428	-92.49261	118	9
+region	Unimak Island	54.82094	-163.92858	117	9
+water	Outardes-4 Reservoir	50.14845	-69.18513	115	9
+region	Cornwallis Island	75.13538	-94.91864	109	9
+water	Ragay Gulf	13.38921	122.86214	105	9
+water	Água Vermelha	-19.86196	-50.09545	104	9
+region	Coats Island	62.49921	-83.14090	101	9
+water	Surigao Strait	10.16688	125.36134	98	9
+water	Capivara Dam	-22.79021	-50.99571	97	9
+water	Itumbiara Dam	-18.28800	-48.89071	94	9
+water	Lesser Slave Lake	55.46132	-115.64441	94	9
+water	Toledo Bend	31.28227	-93.65604	94	9
+region	Mansel Island	62.00518	-79.81428	90	9
+region	Akimiski Island	53.01288	-81.33159	88	9
+water	Dyupkun	68.15211	92.64226	85	9
+water	Leyte Gulf	10.79146	125.31249	85	9
+region	Atka Island	52.16153	-174.28711	84	9
+water	Bali Strait	-8.55947	114.73590	84	9
+water	Vivi	66.72712	93.93077	83	9
+water	Mjøsa	60.73614	10.96906	80	9
+water	Lake Payne	59.45877	-74.30254	79	9
+water	Minto	57.32078	-74.72858	79	9
+region	Fuerteventura	28.37579	-14.04079	77	9
+water	Randijaure	66.85210	18.78969	76	9
+water	Paduskoye More	68.53759	31.11747	75	9
+water	Barra Bonita	-23.24634	-49.05056	71	9
+water	Lake Wells	-26.96204	123.32653	68	9
+water	Chavantes Dam	-23.30079	-49.67385	66	9
+water	Lake Foxen	59.36148	11.86709	65	9
+region	Réunion	-21.11675	55.53594	63	9
+water	Lake Ballard	-29.41559	120.74491	62	9
+water	Lake Cowan	-31.87889	121.92150	62	9
+water	Barra Bonita Reservoir	-22.56252	-48.43469	59	9
+water	Bras d'Or Lake	45.84917	-60.80614	57	9
+water	Lac Chavigny	58.20756	-75.16121	53	9
+water	Nahuel Huapi	-40.90166	-71.53262	53	9
+water	Nezahualcóyotl reservoir	17.13308	-93.58748	53	9
+water	Zeta Lake	70.98392	-106.49096	53	9
+water	Canal Perigoso	0.10615	-49.65726	52	9
+water	Geren Cuo	31.09111	88.44347	52	9
+water	Lake Barkley	36.89609	-87.99860	52	9
+water	Lake Novillo	29.16866	-109.60893	51	9
+water	Lake Neale	-24.29302	129.97121	49	9
+water	Tungabhadra Reservoir	15.22536	76.20472	49	9
+water	Eğirdir	38.00547	30.88202	48	9
+water	Gandhi Sagar Dam	24.41521	75.48477	48	9
+water	Walter F. George	31.73735	-85.11544	47	9
+water	Lake Kipawa	46.94703	-79.00460	46	9
+water	Storuman	65.24151	16.74829	46	9
+water	Bay	14.34202	121.20885	45	9
+water	Gariep Dam	-30.66653	25.67215	45	9
+water	Lake Gaston	36.52231	-77.89345	45	9
+water	Mbakaou	6.37257	12.81382	45	9
+water	Ozero Agata	67.21204	92.86711	45	9
+water	Burrendong	-32.68919	149.15445	44	9
+water	Porttipahta	68.09141	26.64849	44	9
+water	Lake Plétipi	51.69225	-70.13399	43	9
+water	Masinga Dam	-0.87857	37.45958	43	9
+water	Leushinsky Tuman	59.72425	65.33456	42	9
+water	Ayan	69.16318	93.99533	41	9
+water	Glubokoe	69.35342	89.80949	41	9
+water	Lokka	67.93719	27.59292	41	9
+water	Ozero Tembenchi	66.74063	95.10576	41	9
+water	Rupanco	-40.81301	-72.51650	41	9
+water	Lake Murray	-7.02723	141.52919	40	9
+water	Musters	-45.42284	-69.18480	40	9
+water	Chesuncook Lake	46.08156	-69.38077	39	9
+water	Hoh Sai Hu	35.76300	92.88471	39	9
+water	Lake Goongarrie	-29.75701	121.49276	39	9
+water	Onangué	-0.93474	10.05407	39	9
+water	Ozero Sobach'ye	69.06744	91.31863	39	9
+water	Snåsavatnet	64.17175	11.95766	39	9
+water	Lake Ebinur	44.88086	82.95886	38	9
+water	Supung Lake	40.50337	125.00833	38	9
+water	Hartwell Lake	34.39910	-82.85918	37	9
+water	Lumajangdong	34.03884	81.64107	37	9
+water	Ozero Severnoye	67.37149	92.34096	37	9
+water	Markakol	48.75413	85.75899	36	9
+water	Upemba	-8.63012	26.40564	36	9
+water	Alaotra	-17.40704	48.56039	35	9
+water	Bolmen	56.91924	13.69666	35	9
+water	Khashm el-Girba Dam	14.86788	35.89802	35	9
+water	Lake Marion	33.46999	-80.31462	35	9
+water	Lake Sidney Lanier	34.31738	-83.92722	35	9
+water	Minnitaki Lake	50.04931	-91.91751	35	9
+water	North Caribou Lake	52.82199	-90.73573	35	9
+water	Big Rideau Lake	44.74365	-76.24037	34	9
+water	Álvaro Obregón Dam	27.89111	-109.83844	34	9
+water	Elsen Nur	35.22822	92.15602	33	9
+water	Ngangzi Co	31.04262	87.11061	33	9
+water	Vanderkloof Dam	-30.04122	24.81538	33	9
+water	Grande	-2.24951	-54.27671	32	9
+water	Laguna Rogaguado	-12.94251	-65.53215	32	9
+water	Lake Cheshi	-8.69025	29.75492	32	9
+water	Qarasor Lake	49.83074	75.28694	32	9
+water	Sangiin Dalai	49.19080	99.07965	32	9
+water	Ubol Ratana	16.77824	102.54543	32	9
+water	Umfreville Lake	50.31481	-94.97240	32	9
+water	Chernokurinskoe	52.47081	81.30272	31	9
+water	Hornavan	66.33877	17.32285	31	9
+water	Labaz	72.30903	99.55151	31	9
+water	Lake Murray	34.06261	-81.32255	31	9
+water	Sirikit Dam	17.87918	100.47024	31	9
+water	Kenohan Jempang	-0.22710	116.46107	30	9
+water	Lake Gordon	-42.71750	146.17921	30	9
+water	Lake Pedder	-42.96471	146.25843	30	9
+water	Lake Rentenue	-10.91020	27.03526	30	9
+water	Røssvatnet	65.76804	14.01518	30	9
+water	Derg	52.93860	-8.31762	29	9
+water	Guozha	35.04402	81.03742	29	9
+water	Huiten Nur	35.56679	91.93102	29	9
+water	Ozero Ergipskiy Sor	60.70065	69.10024	29	9
+water	Valencia	10.18570	-67.74231	29	9
+water	Chagan	45.23467	124.30773	28	9
+water	Great Bitter Lake	30.33959	32.38545	28	9
+water	Lake Meredith	35.61199	-101.68488	28	9
+water	Pathfinder	42.42856	-106.89435	28	9
+water	Songhua	43.64675	126.78837	28	9
+water	Stanley	11.90479	77.83621	28	9
+water	Wuchang	30.26905	116.68292	28	9
