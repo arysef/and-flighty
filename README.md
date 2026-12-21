@@ -37,14 +37,17 @@ Treat the token and the entire diagnostic archive as private. The session can re
 
 ### Connect and check your trips
 
-1. On Android, open **Airframe** while online. From **My Flights**, tap **Sample trips** to open Settings.
-2. Scroll to **Library**, select **My trips**, then tap **Connect Flighty**.
-3. Enter your own authorized token in **Flighty session token**. Leave **Flighty user ID (optional)** blank unless Airframe asks for the matching ID.
-4. Tap **Connect Flighty**. After **Flighty connected** appears, check a known trip in **My Flights** or **Passport** before editing anything. Synced changes also affect your other devices.
+To get your credentials: 
+1. Open Flighty and select any flight.
+2. Scroll to the very bottom of the flight details.
+3. Press and hold “Report Data Issue” for about one second.
+4. Select an email app. 
+5. Look for CloudKit-Debug-Log.txt in the email draft.
+6. Use the token from "Current token" 
 
-If you don't have a token, you can still [use a local log or import a CSV](#try-it). A CSV is a snapshot and won't sync changes with Flighty.
+If you don't have a token, you can still [use a local log or import a CSV](#try-it). A CSV is a snapshot and won't sync changes with Flighty. This method is only recommended for testing, not actual use. 
 
-If your session expires, open **Settings → Library → My trips → Flighty connected**, enter a new authorized token for the same account and tap **Renew connection**. Airframe cannot renew a session automatically.
+If your session expires, open **Settings → Library → My trips → Flighty connected**, enter a new authorized token for the same account and tap **Renew connection**. Airframe cannot renew a session automatically. It appears sessions currently last the length of the subscription. 
 
 ## Connected features
 
