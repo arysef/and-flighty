@@ -4,6 +4,8 @@ Flighty client for Android, works best with a Flighty Pro subscription
 
 **Airframe** is an unofficial Android client built with Kotlin and Jetpack Compose. It runs on Android 9 and newer. You can explore the app with sample trips, keep a local flight log, or connect an existing Flighty session.
 
+**Using your Flighty account?** Read [Connect Flighty](#connect-flighty) before building. Live sync requires a session token even if you already have Flighty Pro.
+
 ## Try it
 
 A new install opens **Sample trips**. Open an active flight, pull the flight sheet down to reveal the globe, then pinch or double-tap and drag to zoom. Select an airport to see the terminal and any mapped gate. Open **Passport** to explore routes, aircraft and travel statistics by year.
@@ -25,9 +27,28 @@ For a personal release, run `./tools/build-personal.sh` with OpenSSL, JDK `keyto
 
 **Keep your signing key.** On the first run the script creates `.local/airframe.p12` and `.local/key.pass`. Back up both securely. To update an existing installation from a fresh checkout, restore the original pair before building. A newly generated key cannot update that installation.
 
+## Connect Flighty
+
+### Where the session token came from
+
+For the original Android setup, the account owner reported finding their own session token in the diagnostic logs exported from Flighty on their iPhone. That setup used Flighty 4.12.4. Other versions may omit or redact the token. Airframe cannot issue a token, sign in through iCloud or import a log archive.
+
+Treat the token and the entire diagnostic archive as private. The session can read and change trips on your account. Keep both out of Git, issue reports, chats and screenshots. Never enter an Apple password, device passcode or purchase receipt in Airframe.
+
+### Connect and check your trips
+
+1. On Android, open **Airframe** while online. From **My Flights**, tap **Sample trips** to open Settings.
+2. Scroll to **Library**, select **My trips**, then tap **Connect Flighty**.
+3. Enter your own authorized token in **Flighty session token**. Leave **Flighty user ID (optional)** blank unless Airframe asks for the matching ID.
+4. Tap **Connect Flighty**. After **Flighty connected** appears, check a known trip in **My Flights** or **Passport** before editing anything. Synced changes also affect your other devices.
+
+If you don't have a token, you can still [use a local log or import a CSV](#try-it). A CSV is a snapshot and won't sync changes with Flighty.
+
+If your session expires, open **Settings → Library → My trips → Flighty connected**, enter a new authorized token for the same account and tap **Renew connection**. Airframe cannot renew a session automatically.
+
 ## Connected features
 
-Choose **Settings → Library → My trips → Connect Flighty**. The app requires a valid session authorized for this client. A Pro subscription alone does not supply that session. Airframe has no built-in Flighty sign-in or automatic session renewal. Access can stop if the session expires or the service changes.
+Live account testing used Flighty Pro. Airframe displays the subscription status reported by Flighty. Which data and actions the service makes available to a free account remains unverified.
 
 - **My Flights and Friends** use the connected account for schedules, predictions and shared flights. Edits to synced trips can change your account across devices. The app queues changes locally and reports unresolved saves in Settings.
 - **Calendar Sync** can import bookings from a calendar visible on Android, including Google Calendar. Select **Import Flights**, choose the source, review the preview and tap **Start import**. Leave export and deletion sync off for read-only calendar access. Airframe does not read your inbox.
